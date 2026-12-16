@@ -402,3 +402,76 @@ def predict(code, setup, expr):
     if _is_num(v):
         v = float(v)
     return {"error": None, "value": v if isinstance(v, (int, float, str, bool)) else repr(v), "report": report}
+
+
+# --------------------------------------------------------------------------- shared loaders
+def _e164(number):
+    if not isinstance(number, str) or number.strip() == "":
+        return None
+    n = number.strip().replace(" ", "")
+    if n.endswith(".0"):
+        n = n[:-2]
+    if n.startswith("+"):
+        return n
+    if n.startswith("00"):
+        return "+" + n[2:]
+    if n.startswith("0"):
+        return "+31" + n[1:]
+    if n.startswith("31"):
+        return "+" + n
+    return "+31" + n          # provider C lost the leading zero of the other party
+
+
+_CALLS_CACHE = {}
+
+
+def load_calls(data="data"):
+    """Cached wrapper: building the table takes a few seconds, so it is done once per session."""
+    if data not in _CALLS_CACHE:
+        _CALLS_CACHE[data] = _build_calls(data)
+    return _CALLS_CACHE[data].copy()
+
+
+def _build_calls(data="data"):
+    """The three providers' records in one table (the method of 'Three providers, one table').
+
+    Columns: provider, target, other, direction, start_local (naive, Dutch time), duration_s,
+    event_type (voice/sms/data), cell_id, imei. Provider B's duplicate delivery is removed.
+    """
+    import pandas as pd
+    a = pd.read_csv(f"{data}/cdr_provider_a.csv", dtype=str)
+    out = a["a_number"] == a["target"]
+    A = pd.DataFrame({
+        "provider": "A", "target": a["target"],
+        "other": a["b_number"].where(out, a["a_number"]),
+        "direction": out.map({True: "out", False: "in"}),
+        "start_local": pd.to_datetime(a["start_local"]),
+        "duration_s": a["duration_s"].astype(int), "event_type": a["event_type"],
+        "cell_id": a["cell_id"].astype(int), "imei": a["imei"],
+    })
+    b = pd.read_csv(f"{data}/cdr_provider_b.csv", sep=";", dtype=str).drop_duplicates()
+    start = pd.to_datetime(b["START_UTC"], utc=True)
+    end = pd.to_datetime(b["END_UTC"], utc=True)
+    ob = b["DIRECTION"] == "O"
+    B = pd.DataFrame({
+        "provider": "B", "target": b["TARGET_MSISDN"].map(_e164),
+        "other": b["B_NR"].where(ob, b["A_NR"]).map(_e164),
+        "direction": ob.map({True: "out", False: "in"}),
+        "start_local": start.dt.tz_convert("Europe/Amsterdam").dt.tz_localize(None),
+        "duration_s": (end - start).dt.total_seconds().astype(int),
+        "event_type": b["TYPE"].map({"MOC/MTC": "voice", "SMS": "sms", "GPRS": "data"}),
+        "cell_id": b["CELL_START"].astype(int), "imei": b["IMEI"],
+    })
+    c = pd.read_excel(f"{data}/cdr_provider_c.xlsx", skiprows=4, dtype=str)
+    c = c[c["Datum"].notna()]
+    C = pd.DataFrame({
+        "provider": "C", "target": c["Doelnummer"].map(_e164),
+        "other": c["Andere partij"].map(_e164),
+        "direction": c["Richting"].map({"uitgaand": "out", "inkomend": "in"}),
+        "start_local": pd.to_datetime(c["Datum"] + " " + c["Tijd"], format="%d-%m-%Y %H:%M:%S"),
+        "duration_s": c["Duur (sec)"].astype(int),
+        "event_type": c["Soort"].map({"spraak": "voice", "sms": "sms", "data": "data"}),
+        "cell_id": c["Celid"].astype(int), "imei": c["IMEI"],
+    })
+    calls = pd.concat([A, B, C], ignore_index=True)
+    return calls.sort_values(["start_local", "target"]).reset_index(drop=True)

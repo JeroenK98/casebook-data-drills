@@ -166,6 +166,8 @@ def build_companies(rng, addresses: pd.DataFrame, persons: pd.DataFrame):
         word = str(rng.choice(COMPANY_WORDS))
         trade, code = COMPANY_TRADES[int(rng.integers(0, len(COMPANY_TRADES)))]
         form = str(rng.choice(LEGAL_FORMS))
+        if trade == "Holding" and form == "Holding B.V.":
+            form = "B.V."
         if form == "Eenmanszaak":
             name = f"{word} {trade}"
         else:
