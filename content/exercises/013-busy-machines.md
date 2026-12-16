@@ -9,6 +9,17 @@ data: [terminal_events.csv]
 skills: [COUNT DISTINCT, LIKE]
 minutes: 15
 ---
+## New
+
+`LIKE` matches text against a pattern: `%` stands for any run of characters (also none), `_` for exactly one.
+
+```sql
+SELECT * FROM manifests WHERE goods_description LIKE '%banana%'   -- contains "banana"
+SELECT * FROM manifests WHERE container LIKE 'KZRU%'              -- starts with KZRU
+```
+
+In SQLite `LIKE` ignores the case of letters A to Z. Watch out with short patterns: `'%cs%'` also matches words that merely contain those letters.
+
 ## Task
 
 The terminal's maintenance team asks: *how many different containers did each straddle carrier handle in April 2026?* Straddle carriers are the equipment whose code starts with `SC`. Handling means an event of type `stack` or `stack move`.

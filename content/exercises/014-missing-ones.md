@@ -12,6 +12,17 @@ prompt: What is the value of total?
 expr: total
 answer: 4
 ---
+## New
+
+`df.loc[rows, column]` selects by *labels* and conditions, where `.iloc` selects by position:
+
+```python
+reg.loc[reg["colour"] == "black", "plate"]       # plates of black vehicles
+reg.loc[reg["colour"] == "black", "colour"] = "zwart"   # change those values
+```
+
+This exercise is about what `groupby` does with rows whose group value is missing: predict before you run.
+
 ## Task
 
 Predict the value of `total` before you run the code.

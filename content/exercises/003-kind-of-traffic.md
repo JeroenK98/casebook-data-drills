@@ -9,6 +9,24 @@ data: [cdr_provider_a.csv]
 skills: [value_counts, boolean filters, mean]
 minutes: 15
 ---
+## New
+
+**Selecting rows.** A condition on a column gives True or False per row; put it inside `df[...]` to keep the True rows:
+
+```python
+port = cams[cams["road_to"] == "J_PORT"]     # == compares; = would assign
+```
+
+**Counting values.** `value_counts()` counts how often each value occurs, most frequent first. The mean of True/False is the share of Trues:
+
+```python
+cams["road_to"].value_counts()
+(cams["road_to"] == "J_PORT").mean()          # share between 0 and 1
+round(0.123456, 3)                            # 0.123
+```
+
+**Reading numbers as text.** `dtype={"target": str}` tells `read_csv` to keep that column as text. A phone number read as a number loses its `+` and any leading zero, and then no longer matches. The `{...}` is a *dictionary*: column name → type. See [Python and pandas from zero](#/reference/00a-python-from-zero).
+
 ## Task
 
 Before analysing a number, you want to know how it is used: mostly calls, mostly text messages, or mostly mobile data?

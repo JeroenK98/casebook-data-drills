@@ -9,6 +9,20 @@ data: [cdr_provider_a.csv]
 skills: [to_datetime, dt.hour, conditions across midnight]
 minutes: 20
 ---
+## New
+
+**Text to datetime.** `pd.to_datetime(column)` converts text such as `2026-03-01 05:17:19` into real datetimes, so `.dt.hour` works.
+
+**Two conditions.** Combine them with `&` (and) or `|` (or), with brackets around each part, because Python would otherwise read them in the wrong order:
+
+```python
+t = pd.to_datetime(reads["timestamp"])
+early = reads[(t.dt.hour >= 5) & (t.dt.hour < 7)]
+night = reads[(t.dt.hour >= 23) | (t.dt.hour < 6)]     # night crosses midnight: OR
+```
+
+`and` / `or` (the words) do not work on whole columns; use the symbols.
+
 ## Task
 
 Phase II starts: from here on, the data is less tidy and the code a little longer.

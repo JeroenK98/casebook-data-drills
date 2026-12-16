@@ -9,6 +9,29 @@ data: [cdr_provider_a.csv]
 skills: [read_csv, shape, nunique]
 minutes: 15
 ---
+## New
+
+Python runs your script from top to bottom. `import pandas as pd` loads **pandas**, the library for tables, under the short name `pd`.
+
+```python
+import pandas as pd
+
+cams = pd.read_csv("data/anpr_cameras.csv")   # read a CSV file into a table (a DataFrame)
+print(cams.shape)          # (rows, columns)
+print(cams.head())         # the first five rows
+len(cams)                  # number of rows
+cams["road_to"]            # one column, by its name in quotes
+cams["road_to"].nunique()  # how many different values in that column
+```
+
+Text columns have a `.str` part with text tools. `.str[:10]` takes the first ten characters of every value: for a time like `2026-01-01 06:01:27` that is the date. Comparing a column with a value gives True/False per row, and `.sum()` counts the Trues:
+
+```python
+(cams["road_to"] == "J_PORT").sum()            # how many cameras face the port
+```
+
+`n_rows = ...` gives a result a name; the checker looks for these names. More in [Python and pandas from zero](#/reference/00a-python-from-zero).
+
 ## Task
 
 Provider A has delivered the call records of the numbers that were requested from it. Before doing anything else, an analyst gets a feel for the size and shape of a delivery.

@@ -79,6 +79,7 @@ def parse_exercise(path):
     ex = dict(meta)
     ex["slug"] = path.stem
     ex["task"] = sec.get("Task", [""])[0]
+    ex["new"] = sec.get("New", [""])[0]
     ex["setup"] = code_of(sec["Setup"][0]) if "Setup" in sec else ""
     ex["starter"] = code_of(sec["Starter"][0]) if "Starter" in sec else ""
     ex["solution"] = code_of(sec["Solution"][0]) if "Solution" in sec else ""

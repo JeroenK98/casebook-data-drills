@@ -9,6 +9,21 @@ data: [manifests.csv]
 skills: [GROUP BY two columns, HAVING, COUNT DISTINCT]
 minutes: 20
 ---
+## New
+
+`COUNT(DISTINCT col)` counts *different* values, where `COUNT(*)` counts rows. `SELECT DISTINCT` removes duplicate result rows.
+
+```sql
+SELECT shipper,
+       COUNT(*)                        AS n_rows,
+       COUNT(DISTINCT container)       AS n_containers,
+       COUNT(DISTINCT origin_country)  AS n_countries
+FROM manifests
+GROUP BY shipper
+```
+
+One container can appear on several rows (several voyages), so the two counts differ. Which one answers the question is the whole exercise.
+
 ## Task
 
 A port analyst wants an overview of imports by origin and container type. Using the `manifests` table, count the **containers** per `origin_country` and `container_type`.

@@ -9,6 +9,21 @@ data: [cdr_provider_a.csv]
 skills: [GROUP BY, COUNT, HAVING]
 minutes: 20
 ---
+## New
+
+**Counting per group.** `GROUP BY` makes one result row per value; `COUNT(*)` counts the rows in each group; `AS` names the result column:
+
+```sql
+SELECT origin_country, COUNT(*) AS n
+FROM manifests
+WHERE container_type IN ('45R1', '22R1')     -- IN: one of several values (reefers)
+GROUP BY origin_country
+HAVING COUNT(*) >= 100                        -- keep only groups with at least 100 rows
+ORDER BY n DESC, origin_country               -- ties: alphabetical
+```
+
+`WHERE` filters rows *before* grouping, `HAVING` filters groups *after*. See [SQL from zero](#/reference/00b-sql-from-zero).
+
 ## Task
 
 The most frequent contacts of a number are usually its inner circle. For target `+31609876972`, find the numbers it **contacted itself** (outgoing voice calls and SMS, so the target is the `a_number`) at least 25 times.

@@ -9,6 +9,22 @@ data: [cdr_provider_a.csv]
 skills: [SELECT, WHERE, ORDER BY]
 minutes: 15
 ---
+## New
+
+Your first SQL. A query asks a table for rows and columns, in this order:
+
+```sql
+SELECT container, origin_country, declared_gross_kg   -- which columns (* = all)
+FROM manifests                                         -- which table
+WHERE origin_country = 'EC'                            -- which rows
+  AND declared_gross_kg > 25000                        -- more conditions with AND
+ORDER BY declared_gross_kg DESC                        -- sort; DESC = highest first
+```
+
+Text goes between single quotes, numbers without. Start with `SELECT * FROM cdr LIMIT 10` to see the table, then add one condition at a time and press Run after each.
+
+Where does `cdr` come from? The code under *Prepared before your code runs* in the Data tab reads the CSV file and puts it in a small database as table `cdr`; your query runs on that, and its result becomes `result`. Full explanation in [SQL from zero](#/reference/00b-sql-from-zero).
+
 ## Task
 
 A colleague asks: *which long phone calls did `+31600712569` make or receive?* "Long" means more than five minutes.

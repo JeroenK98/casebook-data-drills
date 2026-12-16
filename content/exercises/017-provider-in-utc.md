@@ -9,6 +9,18 @@ data: [cdr_provider_b.csv]
 skills: [read_csv sep, UTC timestamps, tz_convert]
 minutes: 25
 ---
+## New
+
+**Time zones.** A datetime without a zone is *naive*: pandas does not know whether 08:00 is UTC or Dutch time. `tz_localize` says which zone the clock times are in; `tz_convert` translates them to another zone:
+
+```python
+t = pd.to_datetime(df["START_UTC"])
+t = t.dt.tz_localize("UTC").dt.tz_convert("Europe/Amsterdam")
+t.dt.hour          # now the local hour
+```
+
+The Netherlands is UTC+1 in winter and UTC+2 in summer; the conversion knows on which date the clocks change. Also new here: `read_csv(..., sep=";")` for files separated by semicolons. See the reference note on dates and time zones.
+
 ## Task
 
 Provider B delivers its records in its own format: separated by semicolons, with times in UTC (look at the [codebook](#/data/cdr_provider_b)).

@@ -295,7 +295,7 @@ A detailed list of all 90 exercises (title, type, datasets, skills, typical erro
 │   ├── build.py              writes every dataset, the codebooks' catalog and ground_truth.json
 │   └── validate.py           checks that every storyline can be recovered
 ├── content/
-│   ├── syllabus.md           all 90 exercises in one overview
+│   ├── syllabus.md           all exercises in one overview
 │   ├── exercises/NNN-slug.md one file per exercise: front matter plus sections
 │   │                         (Task, Setup, Starter, Solution, Check, Wrong: ..., Hints, Explanation,
 │   │                          and Model answer / Checklist for writing exercises)
@@ -372,6 +372,8 @@ The feedback moment after step 8 is not a hard stop: I keep building unless told
 - **ANPR period.** 1 March to 20 April 2026, to keep the file size down.
 - **Realism additions.** Reissued phone numbers (one number changes owner in March, several contacts had an earlier owner), rest days after night shifts, tracker logs that match the pings, multi-line chat messages, container numbers written in three different ways.
 - **Case files.** A: the night of 16 April (four sessions). B: the fruit importer (three). C: one person, four numbers (four). The final report in C covers storylines 1, 2, 3 and 5.
+
+- **Teaching what is used (added after the first week of use).** The first SQL exercise assumed SQL was already known. Every exercise that uses a Python or SQL feature for the first time now opens with a box *New in this exercise* (a `## New` section): what the feature does, a small example on other data, and a link. Two notes start the Reference tab: *Python and pandas from zero* and *SQL from zero*. Two exercises were added, so the course has 92: *SQL from Python* (21: build the database yourself, `read_sql_query`) and *A query with parameters* (40: a function around a query, `?` parameters, why pasting values into SQL is dangerous). Exercises are renumbered in course order; cross-references now use titles.
 
 ## 12. Status
 

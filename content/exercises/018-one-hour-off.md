@@ -9,6 +9,19 @@ data: [cdr_provider_b.csv]
 skills: [tz_localize, tz_convert]
 minutes: 15
 ---
+## New
+
+**Text tools.** `.str` gives text methods for a whole column: `.str.replace("+", "", regex=False)`, `.str.strip()`, `.str.upper()`, `.str.zfill(2)`, `.str[:10]`.
+
+**Whole division and remainder.** `//` divides and drops the fraction, `%` gives the remainder:
+
+```python
+125 // 60     # 2  (whole minutes)
+125 % 60      # 5  (seconds left over)
+```
+
+This is a *Fix* exercise: the script runs and looks right. Run it, look at what it produces, and compare with what you would expect before changing anything.
+
 ## Task
 
 A colleague needed the number of events per **local** calendar day for target `31605681757` in the week of 23 to 29 March 2026. The script runs, the numbers look reasonable, and they are wrong.

@@ -9,6 +9,19 @@ data: [cdr_provider_a.csv]
 skills: [groupby, size, idxmax, sort_values]
 minutes: 20
 ---
+## New
+
+**Grouping in pandas.** `groupby` splits the table by a column; `.size()` counts rows per group. The result has the group values as its *index* (row labels); `reset_index(name="n")` turns that back into a normal column:
+
+```python
+per_road = cams.groupby("road_to").size().reset_index(name="n")
+per_road = per_road.sort_values("n", ascending=False)    # highest first
+per_road.iloc[0]          # the first row, by position
+per_road.iloc[0]["n"]     # one value from it
+```
+
+**New columns.** `df["day"] = df["start_local"].str[:10]` adds a column. When you add a column to a selection of rows, take a `.copy()` of the selection first, or pandas warns that you may be changing the original. Sorting on two columns: `sort_values(["n", "day"], ascending=[False, True])`.
+
 ## Task
 
 Activity that suddenly goes up or down is often the first thing worth a closer look. For target `+31609876972`, count the events **per calendar day**.

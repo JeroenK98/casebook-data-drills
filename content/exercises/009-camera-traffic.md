@@ -9,6 +9,21 @@ data: [anpr_reads.csv]
 skills: [to_datetime, dt.hour, groupby on two keys]
 minutes: 25
 ---
+## New
+
+**Real dates and times.** `parse_dates=["timestamp"]` reads a column as datetimes instead of text. Then `.dt` gives the parts:
+
+```python
+reads = pd.read_csv("data/anpr_reads.csv", parse_dates=["timestamp"])
+reads["timestamp"].dt.hour        # 0-23
+reads["timestamp"].dt.date        # the calendar day
+reads["timestamp"].dt.dayofweek   # Monday = 0
+```
+
+**Grouping on two columns** gives one row per combination: `reads.groupby(["camera_id", "lane"]).size()`.
+
+**Keeping the first row per group.** Sort so the row you want comes first, then `drop_duplicates("camera_id")` keeps the first row of each camera and drops the rest. `reset_index(drop=True)` renumbers the rows 0, 1, 2, ...
+
 ## Task
 
 To judge whether a car passing a camera at 03:00 is unusual, you first need to know how busy that camera normally is at that hour.

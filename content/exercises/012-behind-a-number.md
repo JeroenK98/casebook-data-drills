@@ -9,6 +9,26 @@ data: [subscriptions.csv]
 skills: [isna, groupby, agg, missing values]
 minutes: 20
 ---
+## New
+
+**Missing values.** An empty cell in a CSV file becomes `NaN` (not a number): pandas' "no value". `.isna()` gives True where a value is missing, `.notna()` the reverse:
+
+```python
+reg = pd.read_csv("data/vehicle_register.csv", dtype=str)
+reg["keeper_id"].isna().sum()     # how many have no keeper
+```
+
+**Several summaries per group at once** with `.agg`, each as *new name = (column, function)*:
+
+```python
+reg.groupby("vehicle_type").agg(
+    n=("plate", "size"),                # rows per group
+    n_colours=("colour", "nunique"),    # different values
+).reset_index()
+```
+
+Summing a True/False column counts the Trues, so `("unregistered", "sum")` counts the missing ones.
+
 ## Task
 
 Prepaid SIM cards can be bought without registering a name. Per provider, how many subscriptions have **no registered owner**?

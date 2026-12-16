@@ -239,7 +239,7 @@ async function viewExercise(main, idStr) {
           ${ex.type !== "brief" && ex.type !== "predict" ? `<button data-t="solution">Solution</button>` : ""}
           <button data-t="notes">Notes</button>
         </div>
-        <div class="tabpanel active prose" data-p="task">${md(ex.task)}</div>
+        <div class="tabpanel active prose" data-p="task">${ex.new ? `<details class="newbox" open><summary class="sc">New in this exercise</summary>${md(ex.new)}</details>` : ""}${md(ex.task)}</div>
         <div class="tabpanel prose" data-p="data">${dataPanel(ex, catalog)}</div>
         <div class="tabpanel prose" data-p="hints"></div>
         <div class="tabpanel prose" data-p="solution"></div>

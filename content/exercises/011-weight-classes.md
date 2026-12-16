@@ -9,6 +9,23 @@ data: [manifests.csv]
 skills: [CASE WHEN, ranges]
 minutes: 20
 ---
+## New
+
+`MIN()`, `MAX()`, `AVG()` and `SUM()` summarise a column, per group or over the whole table. `CASE` makes a new value from conditions, like *if ... then ... else*:
+
+```sql
+SELECT container,
+       declared_gross_kg,
+       CASE
+         WHEN declared_gross_kg < 10000 THEN 'light'
+         WHEN declared_gross_kg < 25000 THEN 'medium'
+         ELSE 'heavy'
+       END AS weight_class
+FROM manifests
+```
+
+The first `WHEN` that is true wins, so the order of the conditions matters. You can `GROUP BY` the new column by repeating the `CASE` expression or by its alias (SQLite allows the alias).
+
 ## Task
 
 For a report on terminal operations, containers are put in weight classes by their **declared gross weight**:

@@ -9,6 +9,18 @@ data: [cdr_provider_a.csv]
 skills: [strftime, CASE, date functions]
 minutes: 20
 ---
+## New
+
+SQLite stores times as text. `strftime(format, time)` takes parts out of it:
+
+```sql
+SELECT strftime('%H', start_local) AS hour,     -- '00' to '23', as text
+       strftime('%w', start_local) AS weekday   -- '0' to '6', as text
+FROM cdr
+```
+
+`CAST(x AS INTEGER)` turns such text into a number, so you can compare and sort it as a number: `CAST(strftime('%H', start_local) AS INTEGER) >= 23`. Check in the [SQLite documentation](https://www.sqlite.org/lang_datefunc.html) which day `%w` starts with.
+
 ## Task
 
 Is a number used differently at weekends? SQLite has no date type, but its `strftime` function works on ISO text dates.
