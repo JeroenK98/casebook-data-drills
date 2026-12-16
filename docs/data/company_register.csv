@@ -1,0 +1,602 @@
+register_number,name,legal_form,former_name,registered_on,dissolved_on,activity_code,address_id
+70001986,Veldhaven Container Terminal B.V.,B.V.,,1998-08-01,,5222,101931
+70002736,Fruitkade Terminals B.V.,B.V.,,2005-07-01,,5224,101934
+70010619,Westwal Warehousing B.V.,B.V.,,2004-01-01,,5210,101911
+70013120,Noordkust Logistics B.V.,B.V.,,1988-07-01,,5210,101911
+70021880,Delta Distributie B.V.,B.V.,,1992-11-01,,5210,101911
+70027924,Bakboord Bouw B.V.,B.V.,,1996-08-17,,4120,101781
+70031520,Kompas Beveiliging B.V.,B.V.,,2013-04-06,,8010,101804
+70039216,Ankerpunt Bouw Holding B.V.,Holding B.V.,,2010-06-14,2017-01-04,4120,101820
+70045039,Oostvaart Bouw B.V.,B.V.,,1995-08-19,2000-12-02,4120,101697
+70051467,Rietland Verhuur B.V.,B.V.,,2022-10-01,,7711,101887
+70058809,Westwal Transport B.V.,B.V.,,1992-05-18,,4941,101679
+70063101,Getij Bouw B.V.,B.V.,,2008-11-08,,4120,101801
+70071338,Boeiput Food Service B.V.,B.V.,,2014-04-02,,5629,101834
+70074821,Meeuwhoek Fresh Trading B.V.,B.V.,,2018-01-19,,4631,101690
+70082109,Ankerpunt Food Service Holding B.V.,Holding B.V.,,2022-03-02,,5629,101839
+70090919,Kreekhof Expeditie V.O.F.,V.O.F.,,2020-04-19,,5229,101779
+70093865,Boeiput Autobedrijf B.V.,B.V.,,2020-10-07,,4511,101663
+70099106,Zeewind Expeditie B.V.,B.V.,,2021-01-21,,5229,101683
+70100187,Slikkenburg Beveiliging B.V.,B.V.,,2007-07-17,,8010,101662
+70102804,Westwal Fresh Trading B.V.,B.V.,,1996-04-01,,4631,101723
+70104642,Kreekhof Administratie Holding B.V.,Holding B.V.,,1994-11-22,,6920,101667
+70108392,Meeuwhoek Schoonmaak B.V.,B.V.,,1993-12-17,,8121,101799
+70109618,Slikkenburg Installatietechniek Holding B.V.,Holding B.V.,,2002-04-12,,4322,101733
+70116891,Meeuwhoek Bouw,Eenmanszaak,,2012-12-02,,4120,101815
+70117176,Lichtschip Food Service,Eenmanszaak,,2025-05-07,,5629,101857
+70124536,Ankerpunt Schoonmaak,Eenmanszaak,,2020-03-25,,8121,101891
+70125374,Bakboord Visgroothandel V.O.F.,V.O.F.,,2008-08-01,,4638,101751
+70133002,Duinrand Groenten en Fruit B.V.,B.V.,,1998-04-01,,4631,101906
+70133878,Kompas Logistics B.V.,B.V.,,2011-11-17,,5229,101715
+70136256,Polderland Verhuur B.V.,B.V.,,1991-04-01,,7711,101784
+70137574,Oostvaart Food Service B.V.,B.V.,,2016-04-14,,5629,101894
+70137988,Veldkade Transport B.V.,B.V.,,1995-12-01,1997-01-23,4941,101757
+70144013,Ankerpunt Bouw V.O.F.,V.O.F.,,2001-07-13,,4120,101882
+70149493,Duinrand Koeltransport Holding B.V.,Holding B.V.,,2021-08-22,,4941,101792
+70153664,Oostvaart Visgroothandel,Eenmanszaak,,2023-10-27,,4638,101752
+70158520,Oostvaart Consultancy B.V.,B.V.,,1998-08-20,,7022,101936
+70159970,Bakboord Transport V.O.F.,V.O.F.,,2025-07-21,,4941,101700
+70166531,Delta Logistics,Eenmanszaak,,1996-04-11,,5229,101652
+70173062,Boeiput Vastgoed,Eenmanszaak,,1999-01-22,,6820,101770
+70174894,Ankerpunt Verhuur Holding B.V.,Holding B.V.,,1994-06-20,,7711,101737
+70175698,Kompas Vastgoed B.V.,B.V.,,2022-01-20,,6820,101738
+70182005,Polderland Koeltransport B.V.,B.V.,,2014-02-10,,4941,101682
+70188082,Westwal Bouw Holding B.V.,Holding B.V.,,2018-06-04,,4120,101723
+70190542,Getij Cafetaria,Eenmanszaak,,2006-11-06,,5610,101876
+70197774,Kompas Vastgoed Holding B.V.,Holding B.V.,,2010-09-10,,6820,101684
+70200316,Stuurboord Koeltransport B.V.,B.V.,,2025-11-24,,4941,101811
+70201955,Havenzicht Import & Export B.V.,B.V.,,2008-07-04,,4690,101819
+70208900,Getij Logistics Holding B.V.,Holding B.V.,,2011-12-08,,5229,101936
+70217015,Getij Groenten en Fruit B.V.,B.V.,,1998-05-24,,4631,101851
+70223929,Tijlijn Koeltransport V.O.F.,V.O.F.,,2013-06-14,,4941,101669
+70227442,Kreekhof Vastgoed,Eenmanszaak,,2007-02-17,,6820,101765
+70232683,Boeiput Administratie V.O.F.,V.O.F.,,1996-01-19,,6920,101665
+70235704,Kustlijn Vastgoed,Eenmanszaak,,1990-05-24,,6820,101922
+70238332,Meeuwhoek Administratie B.V.,B.V.,,2018-04-22,,6920,101881
+70242511,Kompas Installatietechniek B.V.,B.V.,,1995-05-25,,4322,101815
+70247909,Getij Visgroothandel Holding B.V.,Holding B.V.,,2022-08-09,,4638,101678
+70249753,Tijlijn Bouw B.V.,B.V.,,2014-02-17,,4120,101680
+70256823,Polderland Holding,Eenmanszaak,,2025-04-17,,6420,101935
+70262770,Polderland Autobedrijf,Eenmanszaak,,2025-01-08,,4511,101936
+70270723,Tijlijn Administratie B.V.,B.V.,,2011-06-02,,6920,101791
+70277703,Rietland Vastgoed B.V.,B.V.,,2019-12-16,,6820,101770
+70285853,Baken Bouw B.V.,B.V.,,2000-11-02,,4120,101668
+70291412,Veldkade Expeditie B.V.,B.V.,,2011-06-22,,5229,101693
+70294996,Tijlijn Transport,Eenmanszaak,,2015-05-06,,4941,101732
+70301700,Getij Visgroothandel B.V.,B.V.,,2003-09-14,,4638,101850
+70304489,Rietland Bouw V.O.F.,V.O.F.,,2002-09-21,,4120,101714
+70306388,Zandplaat Transport B.V.,B.V.,,2006-03-05,,4941,101831
+70311801,Slikkenburg Holding B.V.,B.V.,,2004-08-12,,6420,101825
+70311909,Kustlijn Visgroothandel,Eenmanszaak,,1993-08-06,,4638,101661
+70320409,Meeuwhoek Groenten en Fruit Holding B.V.,Holding B.V.,,1998-09-05,,4631,101926
+70327266,Meeuwhoek Visgroothandel V.O.F.,V.O.F.,,2024-02-06,,4638,101847
+70331136,Noordkust Beveiliging,Eenmanszaak,,2015-07-23,,8010,101809
+70340015,Baken Groenten en Fruit B.V.,B.V.,,2003-12-12,,4631,101871
+70348706,Noordkust Schoonmaak B.V.,B.V.,,1994-09-27,,8121,101915
+70354556,Meeuwhoek Schoonmaak Holding B.V.,Holding B.V.,,2015-08-08,,8121,101728
+70361432,Getij Koeltransport B.V.,B.V.,,2010-04-27,,4941,101713
+70363453,Meeuwhoek Koeltransport,Eenmanszaak,,2017-02-09,,4941,101776
+70365095,Getij Import & Export B.V.,B.V.,,2003-08-11,,4690,101904
+70367273,Getij Cafetaria B.V.,B.V.,,2015-06-06,2021-04-19,5610,101853
+70374570,Meeuwhoek Import & Export B.V.,B.V.,,1990-02-19,,4690,101873
+70379690,Delta Food Service Holding B.V.,Holding B.V.,,2011-01-08,,5629,101839
+70387487,Ankerpunt Cafetaria B.V.,B.V.,,2022-03-18,,5610,101657
+70388220,Zeewind Koeltransport,Eenmanszaak,,2020-02-20,2025-07-30,4941,101799
+70393853,Noordkust Import & Export B.V.,B.V.,,2014-02-24,,4690,101656
+70396882,Oostvaart Import & Export Holding B.V.,Holding B.V.,,1991-08-25,,4690,101803
+70398980,Stuurboord Administratie,Eenmanszaak,,1995-11-27,,6920,101854
+70402909,Westwal Koeltransport B.V.,B.V.,,1995-04-08,,4941,101874
+70408644,Kustlijn Import & Export Holding B.V.,Holding B.V.,,1997-04-04,2001-07-12,4690,101790
+70411948,Bakboord Consultancy V.O.F.,V.O.F.,,2005-03-18,,7022,101845
+70416750,Stuurboord Administratie B.V.,B.V.,,2019-12-25,,6920,101852
+70420163,Zeewind Consultancy,Eenmanszaak,,1995-11-05,,7022,101901
+70425088,Noordkust Verhuur Holding B.V.,Holding B.V.,,2009-01-08,,7711,101750
+70428310,Kreekhof Holding V.O.F.,V.O.F.,,1993-07-18,,6420,101903
+70430618,Ankerpunt Autobedrijf B.V.,B.V.,,2019-08-20,,4511,101870
+70433922,Rietland Visgroothandel B.V.,B.V.,,1999-01-14,,4638,101812
+70438373,Stuurboord Visgroothandel B.V.,B.V.,,1995-05-20,,4638,101923
+70443986,Stuurboord Holding B.V.,B.V.,,2023-12-24,,6420,101793
+70445249,Slikkenburg Autobedrijf,Eenmanszaak,,2007-02-17,,4511,101757
+70452973,Baken Bouw V.O.F.,V.O.F.,,1994-12-09,,4120,101917
+70458766,Baken Bouw Holding B.V.,Holding B.V.,,2011-12-21,,4120,101911
+70465528,Zeewind Logistics B.V.,B.V.,,2018-06-11,,5229,101679
+70470824,Lichtschip Cafetaria B.V.,B.V.,,2017-04-07,,5610,101746
+70479381,Zeewind Holding,Eenmanszaak,,2019-11-01,,6420,101740
+70483730,Tijlijn Logistics V.O.F.,V.O.F.,,2020-04-26,,5229,101707
+70489915,Zandplaat Visgroothandel B.V.,B.V.,,2013-10-20,,4638,101765
+70493156,Oostvaart Fresh Trading,Eenmanszaak,,2022-03-22,,4631,101678
+70500736,Ankerpunt Expeditie V.O.F.,V.O.F.,,2025-08-16,,5229,101710
+70508609,Duinrand Expeditie B.V.,B.V.,,2013-03-20,,5229,101898
+70511023,Tijlijn Logistics B.V.,B.V.,,1999-07-27,,5229,101655
+70512604,Veldkade Installatietechniek,Eenmanszaak,,2004-11-24,,4322,101932
+70513596,Duinrand Food Service Holding B.V.,Holding B.V.,,1990-09-19,,5629,101863
+70516842,Getij Consultancy,Eenmanszaak,,2017-07-12,,7022,101878
+70519948,Delta Autobedrijf V.O.F.,V.O.F.,,2002-11-01,,4511,101936
+70521509,Delta Beveiliging B.V.,B.V.,,1991-09-12,,8010,101870
+70523223,Boeiput Groenten en Fruit B.V.,B.V.,,2003-11-16,,4631,101732
+70528466,Veldkade Cafetaria B.V.,B.V.,,2023-10-11,,5610,101701
+70528891,Ankerpunt Holding Holding B.V.,Holding B.V.,,2010-01-08,,6420,101733
+70534241,Zandplaat Administratie B.V.,B.V.,,1996-06-06,,6920,101869
+70540455,Zeewind Verhuur V.O.F.,V.O.F.,,2015-02-13,,7711,101849
+70546352,Delta Autobedrijf Holding B.V.,Holding B.V.,,2015-06-09,,4511,101912
+70550016,Meeuwhoek Import & Export V.O.F.,V.O.F.,,1994-12-13,2000-07-27,4690,101780
+70553809,Slikkenburg Koeltransport B.V.,B.V.,,2012-09-12,,4941,101845
+70557114,Meeuwhoek Expeditie B.V.,B.V.,,1993-08-25,,5229,101848
+70562440,Lichtschip Administratie,Eenmanszaak,,2009-11-23,2013-02-09,6920,101919
+70567126,Veldkade Food Service Holding B.V.,Holding B.V.,,2018-01-25,,5629,101759
+70573105,Delta Autobedrijf,Eenmanszaak,,2024-10-07,,4511,101689
+70575253,Noordkust Consultancy B.V.,B.V.,,1992-09-14,,7022,101859
+70577755,Kustlijn Vastgoed Holding B.V.,Holding B.V.,,1990-12-21,,6820,101920
+70579644,Bakboord Schoonmaak,Eenmanszaak,,2008-07-08,,8121,101745
+70585072,Slikkenburg Consultancy B.V.,B.V.,,1994-10-20,,7022,101704
+70585197,Baken Installatietechniek B.V.,B.V.,,2021-11-25,,4322,101872
+70588174,Zandplaat Groenten en Fruit,Eenmanszaak,,2000-11-04,,4631,101821
+70590616,Lichtschip Vastgoed B.V.,B.V.,,1991-11-09,,6820,101788
+70597936,Kustlijn Koeltransport B.V.,B.V.,,2023-03-21,,4941,101899
+70603583,Kompas Verhuur V.O.F.,V.O.F.,,2019-04-20,,7711,101715
+70609922,Slikkenburg Import & Export B.V.,B.V.,,2010-01-23,,4690,101910
+70615236,Ankerpunt Koeltransport,Eenmanszaak,,2025-12-14,,4941,101652
+70616375,Delta Logistics B.V.,B.V.,,1995-03-04,,5229,101751
+70622850,Zeewind Holding B.V.,B.V.,,2011-11-24,,6420,101742
+70630249,Meeuwhoek Vastgoed V.O.F.,V.O.F.,,2013-12-08,,6820,101821
+70633282,Westwal Import & Export V.O.F.,V.O.F.,,1998-08-07,,4690,101847
+70637572,Getij Transport,Eenmanszaak,,2003-02-17,,4941,101807
+70642753,Lichtschip Expeditie V.O.F.,V.O.F.,,2007-12-12,,5229,101840
+70645577,Meeuwhoek Bouw B.V.,B.V.,,1998-12-17,,4120,101664
+70646638,Boeiput Visgroothandel,Eenmanszaak,,2005-08-07,,4638,101936
+70650165,Kompas Autobedrijf V.O.F.,V.O.F.,,2002-08-16,,4511,101936
+70656434,Kreekhof Food Service B.V.,B.V.,,2007-08-20,,5629,101693
+70660635,Havenzicht Groenten en Fruit B.V.,B.V.,,2016-07-11,,4631,101921
+70667878,Oostvaart Koeltransport B.V.,B.V.,,1995-05-26,,4941,101659
+70673640,Boeiput Installatietechniek B.V.,B.V.,,2001-02-24,,4322,101688
+70675953,Meeuwhoek Food Service Holding B.V.,Holding B.V.,,2004-02-25,,5629,101930
+70683972,Stuurboord Logistics V.O.F.,V.O.F.,,2019-01-15,,5229,101911
+70688595,Bakboord Visgroothandel B.V.,B.V.,,2012-07-19,,4638,101689
+70692878,Boeiput Verhuur V.O.F.,V.O.F.,,1999-06-22,,7711,101696
+70698940,Tijlijn Visgroothandel B.V.,B.V.,,2003-05-03,2004-12-24,4638,101936
+70699710,Getij Expeditie B.V.,B.V.,,1999-02-16,,5229,101876
+70707403,Noordkust Consultancy V.O.F.,V.O.F.,,1990-02-11,,7022,101756
+70708001,Baken Holding B.V.,B.V.,,2019-06-04,,6420,101844
+70714392,Lichtschip Autobedrijf,Eenmanszaak,,2016-12-16,,4511,101739
+70717784,Havenzicht Import & Export V.O.F.,V.O.F.,,1991-05-19,,4690,101902
+70722243,Getij Autobedrijf,Eenmanszaak,,2012-11-18,2016-11-12,4511,101872
+70726915,Veldkade Bouw B.V.,B.V.,,2013-07-20,,4120,101793
+70732452,Ankerpunt Food Service V.O.F.,V.O.F.,,2009-08-17,,5629,101887
+70740231,Polderland Transport B.V.,B.V.,,2019-10-12,,4941,101849
+70740832,Boeiput Administratie,Eenmanszaak,,2014-02-21,,6920,101936
+70745535,Veldkade Beveiliging Holding B.V.,Holding B.V.,,2014-10-11,,8010,101802
+70754356,Bakboord Fresh Trading,Eenmanszaak,,1995-09-16,,4631,101679
+70759692,Slikkenburg Koeltransport Holding B.V.,Holding B.V.,,2008-11-18,,4941,101652
+70763884,Kreekhof Logistics,Eenmanszaak,,2006-06-01,2008-03-15,5229,101919
+70770721,Stuurboord Visgroothandel,Eenmanszaak,,2012-07-15,,4638,101795
+70771479,Baken Beveiliging B.V.,B.V.,,2021-03-06,,8010,101661
+70776307,Boeiput Koeltransport Holding B.V.,Holding B.V.,,2024-05-23,,4941,101857
+70785126,Meeuwhoek Koeltransport B.V.,B.V.,,2011-04-20,,4941,101914
+70792985,Zandplaat Installatietechniek Holding B.V.,Holding B.V.,,2019-03-11,,4322,101878
+70798861,Kompas Visgroothandel,Eenmanszaak,,2000-11-10,,4638,101713
+70804002,Westwal Consultancy,Eenmanszaak,,2011-05-05,,7022,101795
+70808999,Zeewind Groenten en Fruit Holding B.V.,Holding B.V.,,1998-12-27,,4631,101674
+70815661,Kreekhof Food Service V.O.F.,V.O.F.,,2022-03-02,,5629,101751
+70815836,Veldkade Autobedrijf B.V.,B.V.,,2020-06-25,,4511,101849
+70821364,Ankerpunt Installatietechniek B.V.,B.V.,,2019-05-25,,4322,101876
+70830092,Delta Schoonmaak,Eenmanszaak,,2008-10-25,,8121,101842
+70838730,Kreekhof Installatietechniek B.V.,B.V.,,2018-10-07,,4322,101841
+70846969,Havenzicht Bouw B.V.,B.V.,,2013-06-06,,4120,101933
+70851335,Bakboord Food Service Holding B.V.,Holding B.V.,,2007-08-04,,5629,101751
+70852098,Bakboord Groenten en Fruit Holding B.V.,Holding B.V.,,2021-09-07,,4631,101826
+70852728,Duinrand Import & Export V.O.F.,V.O.F.,,1995-07-01,,4690,101794
+70859590,Oostvaart Autobedrijf B.V.,B.V.,,2022-11-20,,4511,101865
+70868216,Zeewind Koeltransport B.V.,B.V.,,2008-02-12,,4941,101758
+70876558,Westwal Logistics Holding B.V.,Holding B.V.,,2002-05-19,,5229,101832
+70882150,Delta Consultancy B.V.,B.V.,,2010-09-18,,7022,101741
+70885622,Noordkust Koeltransport,Eenmanszaak,,2012-05-25,,4941,101775
+70890389,Lichtschip Transport Holding B.V.,Holding B.V.,,2018-09-20,,4941,101845
+70893507,Delta Cafetaria Holding B.V.,Holding B.V.,,2009-09-22,,5610,101745
+70894609,Kustlijn Beveiliging,Eenmanszaak,,2019-07-01,,8010,101718
+70902384,Zandplaat Koeltransport,Eenmanszaak,,2020-12-12,,4941,101895
+70905238,Veldkade Administratie B.V.,B.V.,,2015-07-19,,6920,101829
+70910426,Lichtschip Vastgoed V.O.F.,V.O.F.,,2017-09-18,,6820,101916
+70912547,Baken Vastgoed V.O.F.,V.O.F.,,2020-07-07,,6820,101936
+70916311,Polderland Installatietechniek,Eenmanszaak,,2016-12-23,,4322,101745
+70925165,Delta Verhuur V.O.F.,V.O.F.,,1998-10-20,,7711,101773
+70932605,Kompas Groenten en Fruit B.V.,B.V.,,2020-02-24,,4631,101860
+70938665,Oostvaart Visgroothandel B.V.,B.V.,,2007-01-27,,4638,101693
+70940717,Noordkust Food Service V.O.F.,V.O.F.,,2008-02-01,,5629,101819
+70942707,Stuurboord Schoonmaak B.V.,B.V.,,2015-12-27,,8121,101788
+70947167,Zeewind Bouw B.V.,B.V.,,1990-04-19,,4120,101755
+70951555,Kustlijn Verhuur Holding B.V.,Holding B.V.,,2009-03-25,,7711,101750
+70959507,Kreekhof Visgroothandel,Eenmanszaak,,1998-06-18,,4638,101668
+70963787,Kustlijn Cafetaria B.V.,B.V.,,2008-11-21,,5610,101891
+70967953,Rietland Installatietechniek Holding B.V.,Holding B.V.,,1991-11-02,,4322,101745
+70975069,Boeiput Food Service,Eenmanszaak,,2002-04-11,,5629,101782
+70982798,Bakboord Administratie B.V.,B.V.,,2011-03-07,,6920,101864
+70989305,Delta Transport V.O.F.,V.O.F.,,2001-08-09,,4941,101839
+70993557,Veldkade Import & Export B.V.,B.V.,,2006-08-01,,4690,101679
+70993875,Meeuwhoek Consultancy V.O.F.,V.O.F.,,2021-11-03,,7022,101662
+71001954,Kreekhof Beveiliging B.V.,B.V.,,2024-06-20,,8010,101817
+71007979,Kreekhof Installatietechniek Holding B.V.,Holding B.V.,,2017-05-07,,4322,101936
+71009396,Zandplaat Bouw B.V.,B.V.,,1996-03-06,,4120,101877
+71012486,Zeewind Bouw Holding B.V.,Holding B.V.,,2020-08-19,,4120,101684
+71016215,Havenzicht Food Service,Eenmanszaak,,2018-07-13,,5629,101880
+71024633,Veldkade Visgroothandel,Eenmanszaak,,1992-12-24,,4638,101814
+71028621,Zandplaat Transport Holding B.V.,Holding B.V.,,2012-03-02,,4941,101904
+71030674,Slikkenburg Verhuur B.V.,B.V.,,1991-01-05,,7711,101733
+71038863,Boeiput Schoonmaak Holding B.V.,Holding B.V.,,2021-03-16,,8121,101666
+71044334,Kompas Fresh Trading Holding B.V.,Holding B.V.,,2024-01-18,,4631,101814
+71049034,Bakboord Food Service B.V.,B.V.,,2010-08-16,,5629,101827
+71057232,Kustlijn Administratie,Eenmanszaak,,2021-01-03,,6920,101776
+71058788,Bakboord Holding B.V.,B.V.,,1994-06-23,,6420,101930
+71065194,Boeiput Visgroothandel B.V.,B.V.,,1998-03-07,,4638,101847
+71066257,Rietland Bouw,Eenmanszaak,,1999-12-22,,4120,101936
+71073345,Lichtschip Installatietechniek,Eenmanszaak,,2013-10-08,,4322,101787
+71079570,Zandplaat Groenten en Fruit B.V.,B.V.,,2017-05-02,2019-12-28,4631,101904
+71082561,Zeewind Consultancy B.V.,B.V.,,1999-09-03,,7022,101746
+71086414,Tijlijn Vastgoed B.V.,B.V.,,2013-08-13,,6820,101754
+71094619,Havenzicht Koeltransport B.V.,B.V.,,2002-08-07,,4941,101829
+71098184,Getij Vastgoed B.V.,B.V.,,1996-11-04,,6820,101931
+71098961,Lichtschip Logistics V.O.F.,V.O.F.,,2020-12-03,,5229,101725
+71103524,Duinrand Fresh Trading B.V.,B.V.,,2016-05-16,,4631,101891
+71110112,Westwal Logistics B.V.,B.V.,,2003-03-25,,5229,101838
+71116013,Meeuwhoek Autobedrijf,Eenmanszaak,,2006-09-10,,4511,101838
+71120687,Meeuwhoek Beveiliging Holding B.V.,Holding B.V.,,1999-02-10,,8010,101863
+71121277,Westwal Food Service V.O.F.,V.O.F.,,2010-12-02,,5629,101743
+71129758,Havenzicht Cafetaria V.O.F.,V.O.F.,,2011-11-03,,5610,101936
+71133655,Getij Expeditie V.O.F.,V.O.F.,,2002-06-11,,5229,101855
+71139060,Stuurboord Import & Export Holding B.V.,Holding B.V.,,2007-01-21,2011-10-30,4690,101778
+71147484,Tijlijn Cafetaria B.V.,B.V.,,1995-06-01,,5610,101901
+71150443,Boeiput Administratie B.V.,B.V.,,1991-09-25,,6920,101656
+71150926,Polderland Import & Export B.V.,B.V.,,2015-06-20,,4690,101753
+71159322,Westwal Transport V.O.F.,V.O.F.,,2009-04-04,,4941,101936
+71160121,Noordkust Administratie,Eenmanszaak,,2005-03-15,,6920,101672
+71166923,Delta Administratie B.V.,B.V.,,2012-06-16,,6920,101681
+71174379,Duinrand Fresh Trading Holding B.V.,Holding B.V.,,2025-02-21,,4631,101711
+71178396,Lichtschip Import & Export B.V.,B.V.,,2014-08-18,,4690,101881
+71184348,Stuurboord Bouw B.V.,B.V.,,2017-04-10,,4120,101931
+71185041,Baken Vastgoed B.V.,B.V.,,1994-08-13,1999-10-17,6820,101772
+71188572,Noordkust Groenten en Fruit B.V.,B.V.,,2011-12-27,,4631,101824
+71192246,Rietland Bouw B.V.,B.V.,,2012-04-08,,4120,101896
+71198721,Zeewind Beveiliging B.V.,B.V.,,1990-03-19,,8010,101900
+71206467,Zandplaat Logistics,Eenmanszaak,,2017-03-15,,5229,101838
+71213351,Meeuwhoek Food Service,Eenmanszaak,,2009-01-01,,5629,101908
+71217646,Baken Cafetaria B.V.,B.V.,,2006-09-01,,5610,101876
+71223445,Westwal Visgroothandel B.V.,B.V.,,1997-05-22,,4638,101856
+71228598,Duinrand Logistics,Eenmanszaak,,2020-10-16,,5229,101716
+71232886,Noordkust Bouw,Eenmanszaak,,2018-10-09,,4120,101831
+71235567,Havenzicht Consultancy V.O.F.,V.O.F.,,2017-04-25,2022-02-08,7022,101702
+71239140,Ankerpunt Bouw,Eenmanszaak,,2003-08-06,,4120,101936
+71242788,Duinrand Transport B.V.,B.V.,,2010-10-19,,4941,101831
+71250266,Zandplaat Bouw,Eenmanszaak,,1992-11-07,,4120,101881
+71250712,Meeuwhoek Verhuur B.V.,B.V.,,2010-05-08,2017-11-02,7711,101925
+71254887,Bakboord Fresh Trading Holding B.V.,Holding B.V.,,2013-07-25,,4631,101875
+71261231,Oostvaart Fresh Trading B.V.,B.V.,,2022-12-25,,4631,101918
+71264983,Lichtschip Bouw B.V.,B.V.,,1997-09-10,,4120,101936
+71270852,Veldkade Installatietechniek B.V.,B.V.,,2017-07-15,,4322,101718
+71271994,Boeiput Consultancy B.V.,B.V.,,2017-09-10,,7022,101771
+71274665,Bakboord Administratie,Eenmanszaak,,2020-05-12,,6920,101666
+71278297,Kreekhof Logistics B.V.,B.V.,,2014-07-21,,5229,101675
+71281754,Kustlijn Schoonmaak V.O.F.,V.O.F.,,2011-08-06,,8121,101858
+71288696,Westwal Cafetaria B.V.,B.V.,,2002-07-17,,5610,101803
+71289971,Kustlijn Verhuur B.V.,B.V.,,2015-10-04,,7711,101889
+71294126,Polderland Cafetaria Holding B.V.,Holding B.V.,,2002-04-15,2006-07-06,5610,101885
+71301740,Stuurboord Consultancy,Eenmanszaak,,1998-02-09,,7022,101729
+71307321,Boeiput Fresh Trading Holding B.V.,Holding B.V.,,2024-02-11,,4631,101741
+71316097,Slikkenburg Expeditie B.V.,B.V.,,1999-07-16,,5229,101694
+71320426,Kreekhof Verhuur B.V.,B.V.,,2015-08-17,,7711,101912
+71320632,Havenzicht Beveiliging B.V.,B.V.,,2017-10-23,,8010,101814
+71322718,Zeewind Visgroothandel B.V.,B.V.,,2007-02-06,,4638,101747
+71327451,Zandplaat Expeditie B.V.,B.V.,,1998-01-14,,5229,101853
+71336270,Baken Autobedrijf B.V.,B.V.,,2014-08-23,,4511,101909
+71341522,Rietland Fresh Trading B.V.,B.V.,,2002-02-01,,4631,101767
+71346195,Stuurboord Expeditie V.O.F.,V.O.F.,,2005-05-09,,5229,101916
+71346261,Kompas Import & Export B.V.,B.V.,,2020-08-06,,4690,101719
+71350103,Kompas Cafetaria Holding B.V.,Holding B.V.,,1995-09-03,,5610,101759
+71359042,Zandplaat Koeltransport B.V.,B.V.,,2012-01-05,,4941,101870
+71363655,Bakboord Schoonmaak B.V.,B.V.,,2024-09-16,,8121,101662
+71365488,Veldkade Fresh Trading B.V.,B.V.,,2016-12-27,,4631,101854
+71366256,Stuurboord Expeditie Holding B.V.,Holding B.V.,,2010-06-22,,5229,101780
+71370475,Rietland Autobedrijf B.V.,B.V.,,2022-06-22,,4511,101842
+71373721,Bakboord Vastgoed B.V.,B.V.,,2010-09-10,,6820,101936
+71378017,Duinrand Koeltransport V.O.F.,V.O.F.,,2014-05-09,,4941,101820
+71382318,Bakboord Expeditie B.V.,B.V.,,1997-12-14,,5229,101656
+71390825,Getij Schoonmaak,Eenmanszaak,,2017-09-03,,8121,101929
+71397192,Duinrand Logistics V.O.F.,V.O.F.,,1992-03-04,,5229,101898
+71402158,Rietland Transport Holding B.V.,Holding B.V.,,2014-11-23,2022-12-28,4941,101900
+71406363,Oostvaart Holding B.V.,B.V.,,2014-11-07,,6420,101758
+71412741,Slikkenburg Vastgoed,Eenmanszaak,,2010-10-07,,6820,101900
+71418417,Polderland Vastgoed B.V.,B.V.,,1993-03-10,,6820,101883
+71426819,Kustlijn Vastgoed B.V.,B.V.,,2021-07-13,,6820,101771
+71433138,Slikkenburg Beveiliging,Eenmanszaak,,2023-09-19,,8010,101755
+71433573,Zandplaat Expeditie V.O.F.,V.O.F.,,1997-06-12,,5229,101724
+71440049,Kompas Bouw B.V.,B.V.,,2025-10-25,,4120,101932
+71448837,Baken Schoonmaak B.V.,B.V.,,1997-11-22,,8121,101735
+71456151,Polderland Groenten en Fruit V.O.F.,V.O.F.,,2007-04-26,,4631,101791
+71461207,Westwal Consultancy V.O.F.,V.O.F.,,2023-07-01,,7022,101877
+71468507,Lichtschip Beveiliging B.V.,B.V.,,1992-07-01,,8010,101773
+71476255,Kustlijn Import & Export V.O.F.,V.O.F.,,2019-01-19,,4690,101936
+71482914,Zandplaat Import & Export Holding B.V.,Holding B.V.,,2012-02-17,,4690,101698
+71486185,Zeewind Cafetaria Holding B.V.,Holding B.V.,,1998-07-24,2002-11-14,5610,101843
+71492450,Veldkade Vastgoed Holding B.V.,Holding B.V.,,1997-07-13,,6820,101671
+71500296,Polderland Consultancy Holding B.V.,Holding B.V.,,2011-01-06,,7022,101890
+71502700,Lichtschip Autobedrijf Holding B.V.,Holding B.V.,,1999-01-07,,4511,101936
+71507228,Oostvaart Schoonmaak B.V.,B.V.,,2018-12-04,,8121,101797
+71513157,Duinrand Bouw,Eenmanszaak,,2010-04-27,,4120,101921
+71517835,Lichtschip Koeltransport B.V.,B.V.,,1990-05-25,,4941,101680
+71521914,Meeuwhoek Cafetaria,Eenmanszaak,,2019-07-07,,5610,101689
+71523607,Boeiput Bouw V.O.F.,V.O.F.,,2002-04-16,,4120,101819
+71530341,Havenzicht Administratie Holding B.V.,Holding B.V.,,2010-07-20,2011-10-27,6920,101917
+71531725,Stuurboord Autobedrijf,Eenmanszaak,,1992-08-21,,4511,101698
+71533600,Kreekhof Autobedrijf B.V.,B.V.,,2004-05-15,,4511,101878
+71542579,Boeiput Cafetaria Holding B.V.,Holding B.V.,,2009-09-17,,5610,101894
+71549775,Getij Holding Holding B.V.,Holding B.V.,,2001-01-05,,6420,101833
+71553455,Bakboord Transport B.V.,B.V.,,1992-08-13,,4941,101661
+71558764,Kompas Holding V.O.F.,V.O.F.,,2000-01-25,2008-01-10,6420,101795
+71560633,Veldkade Vastgoed B.V.,B.V.,,2011-09-14,,6820,101897
+71562714,Duinrand Verhuur B.V.,B.V.,,1992-04-24,,7711,101784
+71568752,Kustlijn Holding B.V.,B.V.,,1994-10-21,,6420,101713
+71574736,Rietland Installatietechniek V.O.F.,V.O.F.,,2009-03-21,,4322,101728
+71583710,Noordkust Visgroothandel V.O.F.,V.O.F.,,2020-09-16,,4638,101785
+71591153,Lichtschip Verhuur B.V.,B.V.,,1998-02-05,,7711,101686
+71595740,Slikkenburg Logistics Holding B.V.,Holding B.V.,,2018-07-23,,5229,101917
+71596225,Westwal Groenten en Fruit Holding B.V.,Holding B.V.,,1994-09-20,,4631,101816
+71603928,Polderland Visgroothandel V.O.F.,V.O.F.,,2019-07-02,,4638,101703
+71611948,Slikkenburg Vastgoed Holding B.V.,Holding B.V.,,2019-01-12,,6820,101922
+71613168,Ankerpunt Groenten en Fruit B.V.,B.V.,,1998-01-21,,4631,101694
+71618250,Kustlijn Consultancy Holding B.V.,Holding B.V.,,2013-02-17,,7022,101888
+71622766,Westwal Vastgoed,Eenmanszaak,,2017-02-14,,6820,101843
+71627219,Noordkust Expeditie,Eenmanszaak,,2007-02-11,,5229,101673
+71627912,Kustlijn Beveiliging Holding B.V.,Holding B.V.,,2025-01-08,,8010,101823
+71630210,Tijlijn Installatietechniek,Eenmanszaak,,2017-10-20,,4322,101669
+71634616,Lichtschip Consultancy B.V.,B.V.,,2001-12-02,,7022,101861
+71639085,Ankerpunt Beveiliging B.V.,B.V.,,1999-06-05,,8010,101738
+71639254,Boeiput Vastgoed B.V.,B.V.,,2019-07-02,,6820,101936
+71641641,Bakboord Cafetaria V.O.F.,V.O.F.,,2017-10-02,,5610,101712
+71649087,Tijlijn Beveiliging,Eenmanszaak,,1995-02-22,,8010,101898
+71654181,Polderland Transport Holding B.V.,Holding B.V.,,2022-05-03,,4941,101742
+71659512,Veldkade Beveiliging V.O.F.,V.O.F.,,2017-03-11,,8010,101681
+71663928,Kustlijn Autobedrijf B.V.,B.V.,,2011-04-20,,4511,101936
+71664913,Polderland Schoonmaak Holding B.V.,Holding B.V.,,2023-03-10,,8121,101869
+71671097,Westwal Logistics V.O.F.,V.O.F.,,2007-01-03,,5229,101722
+71676647,Noordkust Food Service B.V.,B.V.,,2007-12-07,,5629,101936
+71678631,Zandplaat Fresh Trading V.O.F.,V.O.F.,,2016-04-18,,4631,101824
+71682008,Kreekhof Import & Export B.V.,B.V.,,1996-05-24,,4690,101917
+71687576,Rietland Holding Holding B.V.,Holding B.V.,,2000-09-22,,6420,101936
+71691647,Boeiput Bouw Holding B.V.,Holding B.V.,,1995-01-14,,4120,101722
+71694302,Oostvaart Beveiliging B.V.,B.V.,,2011-07-11,,8010,101829
+71695311,Kustlijn Food Service B.V.,B.V.,,2017-10-02,,5629,101706
+71697530,Boeiput Fresh Trading,Eenmanszaak,,2014-07-11,,4631,101936
+71704952,Kreekhof Vastgoed Holding B.V.,Holding B.V.,,1993-12-06,,6820,101859
+71712927,Noordkust Holding B.V.,B.V.,,2025-04-04,,6420,101831
+71714030,Ankerpunt Verhuur,Eenmanszaak,,2008-11-12,,7711,101914
+71715980,Meeuwhoek Visgroothandel B.V.,B.V.,,2024-12-04,,4638,101898
+71723549,Zandplaat Cafetaria B.V.,B.V.,,2002-07-14,,5610,101894
+71727338,Zandplaat Schoonmaak B.V.,B.V.,,2010-06-18,,8121,101717
+71730998,Rietland Verhuur,Eenmanszaak,,1994-06-22,1998-07-11,7711,101739
+71739548,Kustlijn Consultancy,Eenmanszaak,,2008-02-25,,7022,101719
+71739752,Noordkust Import & Export V.O.F.,V.O.F.,,2018-11-11,,4690,101895
+71745839,Getij Schoonmaak Holding B.V.,Holding B.V.,,1992-12-04,,8121,101736
+71751900,Noordkust Verhuur B.V.,B.V.,,2009-06-10,,7711,101751
+71753375,Boeiput Expeditie,Eenmanszaak,,2024-09-12,,5229,101712
+71755865,Baken Schoonmaak Holding B.V.,Holding B.V.,,2010-02-23,,8121,101741
+71758558,Rietland Schoonmaak B.V.,B.V.,,2015-08-08,,8121,101725
+71762378,Oostvaart Cafetaria V.O.F.,V.O.F.,,1999-06-09,,5610,101936
+71765990,Kreekhof Vastgoed V.O.F.,V.O.F.,,2018-09-03,,6820,101727
+71768188,Noordkust Beveiliging B.V.,B.V.,,1993-01-20,,8010,101731
+71776261,Tijlijn Schoonmaak B.V.,B.V.,,2023-08-03,,8121,101742
+71783154,Rietland Bouw Holding B.V.,Holding B.V.,,2003-06-08,,4120,101936
+71783814,Havenzicht Import & Export,Eenmanszaak,,2002-04-22,,4690,101730
+71786120,Rietland Koeltransport B.V.,B.V.,,2018-05-03,,4941,101764
+71792030,Tijlijn Food Service B.V.,B.V.,,2007-11-08,,5629,101704
+71794230,Baken Consultancy V.O.F.,V.O.F.,,2006-12-12,2013-10-03,7022,101732
+71798180,Boeiput Schoonmaak,Eenmanszaak,,2024-04-09,,8121,101760
+71801302,Zeewind Expeditie V.O.F.,V.O.F.,,2014-11-03,,5229,101698
+71806825,Oostvaart Import & Export B.V.,B.V.,,2015-01-08,,4690,101921
+71811941,Meeuwhoek Vastgoed,Eenmanszaak,,1992-03-04,,6820,101870
+71818073,Ankerpunt Fresh Trading B.V.,B.V.,,1998-01-23,,4631,101886
+71822959,Noordkust Installatietechniek B.V.,B.V.,,1990-02-23,,4322,101764
+71831440,Stuurboord Installatietechniek B.V.,B.V.,,2012-05-15,,4322,101900
+71838529,Delta Verhuur,Eenmanszaak,,2019-11-18,,7711,101936
+71843518,Getij Cafetaria,Eenmanszaak,,1993-03-11,,5610,101936
+71851988,Duinrand Cafetaria,Eenmanszaak,,1994-11-03,,5610,101823
+71854991,Stuurboord Installatietechniek Holding B.V.,Holding B.V.,,1997-09-25,,4322,101936
+71859557,Kompas Administratie Holding B.V.,Holding B.V.,,2009-10-15,,6920,101703
+71859883,Havenzicht Groenten en Fruit,Eenmanszaak,,2003-12-26,,4631,101748
+71865496,Boeiput Koeltransport B.V.,B.V.,,1993-11-14,,4941,101755
+71870104,Baken Logistics V.O.F.,V.O.F.,,2010-08-11,,5229,101677
+71871282,Tijlijn Expeditie V.O.F.,V.O.F.,,1999-01-13,,5229,101893
+71873193,Baken Holding,Eenmanszaak,,2010-06-23,,6420,101852
+71875950,Westwal Vastgoed B.V.,B.V.,,1999-09-22,,6820,101936
+71882020,Kustlijn Transport B.V.,B.V.,,2020-01-21,,4941,101936
+71890621,Polderland Administratie V.O.F.,V.O.F.,,2011-06-10,,6920,101716
+71898440,Rietland Groenten en Fruit B.V.,B.V.,,2021-07-20,,4631,101713
+71904966,Zeewind Transport B.V.,B.V.,,1994-12-01,,4941,101727
+71910239,Baken Koeltransport V.O.F.,V.O.F.,,2003-10-23,,4941,101788
+71911830,Delta Beveiliging,Eenmanszaak,,2020-10-26,,8010,101930
+71913031,Lichtschip Vastgoed Holding B.V.,Holding B.V.,,2020-11-27,,6820,101911
+71918518,Westwal Installatietechniek B.V.,B.V.,,2003-04-17,,4322,101902
+71927364,Kreekhof Autobedrijf,Eenmanszaak,,2003-07-08,,4511,101747
+71927558,Stuurboord Expeditie B.V.,B.V.,,1999-05-16,,5229,101684
+71928031,Lichtschip Logistics B.V.,B.V.,,2020-11-01,,5229,101685
+71934355,Bakboord Fresh Trading B.V.,B.V.,,1998-12-14,,4631,101745
+71934718,Ankerpunt Import & Export B.V.,B.V.,,1993-03-19,1996-05-03,4690,101732
+71936744,Slikkenburg Verhuur,Eenmanszaak,,2005-02-17,,7711,101892
+71945462,Slikkenburg Cafetaria,Eenmanszaak,,2017-09-24,,5610,101878
+71954164,Oostvaart Fresh Trading V.O.F.,V.O.F.,,2020-03-19,,4631,101936
+71954204,Stuurboord Koeltransport V.O.F.,V.O.F.,,2024-12-24,,4941,101757
+71958788,Westwal Verhuur B.V.,B.V.,,2005-05-22,,7711,101748
+71962197,Kompas Administratie B.V.,B.V.,,2015-04-18,,6920,101671
+71962742,Getij Fresh Trading B.V.,B.V.,,2023-02-24,,4631,101674
+71971008,Duinrand Holding B.V.,B.V.,,2008-05-26,,6420,101794
+71976753,Westwal Koeltransport Holding B.V.,Holding B.V.,,1995-05-21,,4941,101673
+71984928,Kustlijn Administratie B.V.,B.V.,,1996-05-08,,6920,101747
+71993777,Slikkenburg Bouw B.V.,B.V.,,2012-12-03,,4120,101730
+71997560,Oostvaart Consultancy V.O.F.,V.O.F.,,2000-01-23,,7022,101670
+72003779,Duinrand Logistics B.V.,B.V.,,2009-11-17,,5229,101744
+72008943,Zandplaat Vastgoed B.V.,B.V.,,2018-04-19,2019-07-15,6820,101901
+72011406,Tijlijn Consultancy V.O.F.,V.O.F.,,2009-07-01,,7022,101891
+72014512,Kreekhof Vastgoed B.V.,B.V.,,2013-02-18,,6820,101936
+72023104,Havenzicht Expeditie B.V.,B.V.,,2013-08-08,,5229,101700
+72026920,Westwal Expeditie B.V.,B.V.,,2005-04-08,,5229,101897
+72035892,Duinrand Visgroothandel,Eenmanszaak,,2025-05-19,,4638,101906
+72044176,Westwal Administratie,Eenmanszaak,,2013-01-03,,6920,101882
+72053110,Havenzicht Schoonmaak V.O.F.,V.O.F.,,2015-06-02,,8121,101936
+72057994,Bakboord Bouw V.O.F.,V.O.F.,,2016-05-24,,4120,101725
+72063101,Westwal Groenten en Fruit B.V.,B.V.,,1998-03-20,,4631,101729
+72067458,Zandplaat Autobedrijf V.O.F.,V.O.F.,,2008-05-14,,4511,101686
+72075898,Zeewind Food Service Holding B.V.,Holding B.V.,,1995-06-20,,5629,101664
+72076582,Oostvaart Installatietechniek V.O.F.,V.O.F.,,2010-06-13,,4322,101825
+72085081,Stuurboord Cafetaria Holding B.V.,Holding B.V.,,2009-12-01,,5610,101739
+72085695,Kustlijn Consultancy V.O.F.,V.O.F.,,1996-02-08,,7022,101698
+72087290,Delta Bouw Holding B.V.,Holding B.V.,,2023-01-14,,4120,101903
+72089081,Veldkade Bouw V.O.F.,V.O.F.,,2016-04-10,,4120,101740
+72093010,Tijlijn Import & Export B.V.,B.V.,,2024-12-13,,4690,101755
+72101167,Kustlijn Verhuur V.O.F.,V.O.F.,,2016-08-23,,7711,101728
+72102163,Tijlijn Fresh Trading B.V.,B.V.,,1998-03-25,,4631,101799
+72108458,Bakboord Verhuur B.V.,B.V.,,2016-05-15,,7711,101742
+72113478,Delta Import & Export Holding B.V.,Holding B.V.,,2021-03-16,,4690,101884
+72113963,Lichtschip Expeditie B.V.,B.V.,,1995-01-20,,5229,101703
+72114351,Kreekhof Transport B.V.,B.V.,,2014-06-05,,4941,101735
+72115320,Oostvaart Groenten en Fruit Holding B.V.,Holding B.V.,,1993-09-04,,4631,101936
+72118850,Tijlijn Cafetaria V.O.F.,V.O.F.,,2000-06-12,,5610,101836
+72123125,Lichtschip Autobedrijf B.V.,B.V.,,1997-12-02,,4511,101844
+72125980,Kustlijn Koeltransport Holding B.V.,Holding B.V.,,2022-06-01,,4941,101803
+72129507,Delta Food Service V.O.F.,V.O.F.,,2008-04-12,2009-07-25,5629,101903
+72134245,Oostvaart Holding,Eenmanszaak,,2022-04-23,,6420,101837
+72137057,Meeuwhoek Bouw Holding B.V.,Holding B.V.,,2004-10-05,,4120,101936
+72142769,Kustlijn Autobedrijf,Eenmanszaak,,2010-02-07,,4511,101881
+72149880,Delta Holding B.V.,B.V.,,2001-02-02,,6420,101867
+72157453,Duinrand Visgroothandel Holding B.V.,Holding B.V.,,1995-04-21,,4638,101908
+72163578,Noordkust Installatietechniek Holding B.V.,Holding B.V.,,2018-07-20,,4322,101720
+72167377,Kustlijn Schoonmaak B.V.,B.V.,,2023-06-21,,8121,101663
+72175939,Zandplaat Fresh Trading B.V.,B.V.,,2001-12-13,,4631,101920
+72182425,Kreekhof Fresh Trading Holding B.V.,Holding B.V.,,2016-03-11,,4631,101660
+72189929,Kompas Schoonmaak B.V.,B.V.,,2007-08-18,,8121,101818
+72196263,Zeewind Import & Export B.V.,B.V.,,2006-05-19,,4690,101694
+72197181,Kompas Consultancy B.V.,B.V.,,2016-04-02,,7022,101779
+72200582,Oostvaart Groenten en Fruit B.V.,B.V.,,1993-04-22,,4631,101852
+72204740,Duinrand Administratie,Eenmanszaak,,1999-08-17,,6920,101668
+72211105,Stuurboord Groenten en Fruit B.V.,B.V.,,2001-06-22,,4631,101884
+72213375,Havenzicht Holding B.V.,B.V.,,1994-07-06,,6420,101657
+72214859,Zeewind Beveiliging Holding B.V.,Holding B.V.,,2003-02-18,,8010,101883
+72218723,Kustlijn Bouw,Eenmanszaak,,2013-01-12,,4120,101936
+72222752,Oostvaart Verhuur V.O.F.,V.O.F.,,2015-10-07,,7711,101760
+72227566,Zandplaat Beveiliging B.V.,B.V.,,1999-03-24,,8010,101829
+72234329,Delta Autobedrijf B.V.,B.V.,,1993-10-15,,4511,101670
+72234845,Meeuwhoek Visgroothandel,Eenmanszaak,,1993-10-21,,4638,101911
+72240977,Getij Logistics B.V.,B.V.,,2004-08-13,,5229,101818
+72248674,Oostvaart Cafetaria B.V.,B.V.,,2012-03-07,2015-06-11,5610,101654
+72249860,Kustlijn Installatietechniek B.V.,B.V.,,2022-12-20,,4322,101888
+72252963,Slikkenburg Visgroothandel V.O.F.,V.O.F.,,2013-05-07,,4638,101825
+72261711,Duinrand Expeditie,Eenmanszaak,,2007-06-09,,5229,101784
+72265651,Havenzicht Autobedrijf B.V.,B.V.,,1995-01-17,,4511,101755
+72272952,Kustlijn Groenten en Fruit,Eenmanszaak,,2023-02-20,,4631,101735
+72274941,Westwal Import & Export,Eenmanszaak,,2003-11-27,,4690,101670
+72279269,Getij Import & Export Holding B.V.,Holding B.V.,,2018-03-26,,4690,101668
+72280020,Westwal Groenten en Fruit,Eenmanszaak,,1991-06-13,,4631,101751
+72282228,Westwal Transport Holding B.V.,Holding B.V.,,1990-02-21,1993-07-17,4941,101700
+72282890,Kompas Bouw Holding B.V.,Holding B.V.,,2025-06-16,,4120,101756
+72284936,Stuurboord Consultancy B.V.,B.V.,,1993-05-07,,7022,101842
+72286209,Zandplaat Autobedrijf B.V.,B.V.,,2012-10-22,,4511,101690
+72291517,Duinrand Vastgoed B.V.,B.V.,,2007-04-02,,6820,101936
+72295146,Noordkust Visgroothandel B.V.,B.V.,,2025-03-17,,4638,101684
+72300823,Lichtschip Installatietechniek Holding B.V.,Holding B.V.,,2016-01-26,2021-01-16,4322,101663
+72300858,Ankerpunt Installatietechniek Holding B.V.,Holding B.V.,,1990-12-19,,4322,101655
+72306911,Oostvaart Consultancy,Eenmanszaak,,2009-11-11,,7022,101891
+72307463,Zeewind Verhuur,Eenmanszaak,,2023-01-12,,7711,101670
+72315153,Meeuwhoek Logistics B.V.,B.V.,,1998-08-01,,5229,101782
+72321374,Delta Installatietechniek B.V.,B.V.,,2003-11-16,,4322,101736
+72326210,Boeiput Consultancy,Eenmanszaak,,1991-04-13,,7022,101876
+72328053,Polderland Beveiliging B.V.,B.V.,,2019-02-05,,8010,101909
+72334230,Zandplaat Beveiliging V.O.F.,V.O.F.,,2013-10-01,,8010,101801
+72338777,Zandplaat Logistics B.V.,B.V.,,2013-08-08,,5229,101936
+72340172,Lichtschip Import & Export,Eenmanszaak,,2016-09-10,,4690,101907
+72341868,Bakboord Beveiliging B.V.,B.V.,,2023-04-20,,8010,101891
+72347479,Kustlijn Transport Holding B.V.,Holding B.V.,,2017-04-09,,4941,101709
+72351357,Noordkust Bouw Holding B.V.,Holding B.V.,,1991-02-20,,4120,101683
+72358886,Kustlijn Fresh Trading B.V.,B.V.,,1995-03-25,,4631,101879
+72366404,Polderland Holding V.O.F.,V.O.F.,,1994-12-04,,6420,101815
+72371827,Oostvaart Bouw,Eenmanszaak,,2010-05-11,,4120,101906
+72378186,Stuurboord Transport B.V.,B.V.,,1998-06-14,,4941,101936
+72381775,Veldkade Consultancy V.O.F.,V.O.F.,,1994-05-27,,7022,101750
+72382220,Meeuwhoek Verhuur V.O.F.,V.O.F.,,2009-12-26,,7711,101815
+72384296,Baken Administratie,Eenmanszaak,,1991-12-12,,6920,101761
+72389663,Westwal Consultancy B.V.,B.V.,,2003-02-22,,7022,101801
+72397562,Westwal Beveiliging B.V.,B.V.,,1998-06-03,,8010,101780
+72404864,Kreekhof Fresh Trading B.V.,B.V.,,1992-12-15,1997-11-15,4631,101687
+72405735,Veldkade Food Service V.O.F.,V.O.F.,,2013-02-19,,5629,101880
+72413320,Duinrand Schoonmaak B.V.,B.V.,,2005-11-21,,8121,101777
+72418143,Kreekhof Koeltransport B.V.,B.V.,,2004-02-17,,4941,101724
+72425662,Bakboord Visgroothandel Holding B.V.,Holding B.V.,,2018-01-08,,4638,101930
+72430036,Noordkust Expeditie B.V.,B.V.,,1991-08-19,,5229,101747
+72432224,Delta Cafetaria,Eenmanszaak,,2013-12-26,,5610,101777
+72439587,Ankerpunt Administratie B.V.,B.V.,,2024-09-18,,6920,101936
+72446368,Getij Verhuur B.V.,B.V.,,2009-02-14,,7711,101694
+72449460,Tijlijn Koeltransport B.V.,B.V.,,2018-06-10,,4941,101930
+72456770,Slikkenburg Import & Export V.O.F.,V.O.F.,,2018-03-07,,4690,101936
+72462221,Tijlijn Autobedrijf B.V.,B.V.,,2023-06-15,,4511,101796
+72465004,Havenzicht Food Service B.V.,B.V.,,2012-01-05,,5629,101772
+72465032,Getij Food Service V.O.F.,V.O.F.,,2015-05-27,,5629,101721
+72472061,Westwal Import & Export B.V.,B.V.,,1996-12-14,,4690,101802
+72476451,Lichtschip Cafetaria Holding B.V.,Holding B.V.,,2013-05-17,,5610,101870
+72485019,Veldkade Holding,Eenmanszaak,,2005-08-23,,6420,101936
+72490462,Getij Installatietechniek B.V.,B.V.,,1998-03-06,,4322,101718
+72491243,Kustlijn Cafetaria,Eenmanszaak,,1995-12-10,,5610,101660
+72495099,Stuurboord Koeltransport,Eenmanszaak,,2025-12-25,,4941,101686
+72502244,Ankerpunt Fresh Trading V.O.F.,V.O.F.,,2019-01-09,,4631,101703
+72503564,Zandplaat Verhuur V.O.F.,V.O.F.,,1993-01-19,,7711,101907
+72511930,Ankerpunt Vastgoed Holding B.V.,Holding B.V.,,2024-03-27,,6820,101697
+72518684,Bakboord Consultancy,Eenmanszaak,,2021-09-26,,7022,101910
+72520168,Stuurboord Holding V.O.F.,V.O.F.,,2003-10-20,,6420,101667
+72527580,Havenzicht Installatietechniek B.V.,B.V.,,1991-07-19,,4322,101774
+72531488,Rietland Expeditie,Eenmanszaak,,2010-07-16,,5229,101818
+72540325,Kustlijn Bouw B.V.,B.V.,,2010-04-04,,4120,101743
+72541812,Stuurboord Import & Export V.O.F.,V.O.F.,,2023-10-08,,4690,101688
+72545557,Kreekhof Consultancy Holding B.V.,Holding B.V.,,1991-10-19,,7022,101730
+72548929,Oostvaart Expeditie B.V.,B.V.,,1993-06-25,,5229,101914
+72555059,Delta Koeltransport B.V.,B.V.,,1999-03-21,,4941,101936
+72555328,Westwal Verhuur V.O.F.,V.O.F.,,1995-03-26,,7711,101830
+72558358,Baken Koeltransport B.V.,B.V.,,1992-10-25,,4941,101848
+72565534,Zandplaat Food Service B.V.,B.V.,,2002-09-18,,5629,101936
+72573595,Stuurboord Verhuur V.O.F.,V.O.F.,,2018-10-05,2021-12-11,7711,101735
+72580074,Duinrand Bouw B.V.,B.V.,,2003-03-15,,4120,101821
+72581632,Duinrand Import & Export,Eenmanszaak,,1996-07-27,,4690,101741
+72587938,Zeewind Vastgoed V.O.F.,V.O.F.,,1990-10-25,,6820,101833
+72595502,Kreekhof Transport Holding B.V.,Holding B.V.,,2006-03-20,,4941,101757
+72602883,Kreekhof Expeditie B.V.,B.V.,,2005-06-19,,5229,101912
+72609031,Veldkade Bouw Holding B.V.,Holding B.V.,,1996-08-11,,4120,101794
+72614813,Bakboord Transport,Eenmanszaak,,2025-09-23,,4941,101651
+72614926,Rietland Logistics B.V.,B.V.,,2001-09-09,,5229,101896
+72619975,Zeewind Autobedrijf,Eenmanszaak,,2017-03-06,,4511,101862
+72625836,Baken Import & Export V.O.F.,V.O.F.,,2007-12-26,,4690,101936
+72630111,Getij Fresh Trading,Eenmanszaak,,1991-08-08,,4631,101781
+72633165,Rietland Verhuur B.V.,B.V.,,2005-07-04,,7711,101864
+72638999,Zandplaat Consultancy B.V.,B.V.,,2018-01-01,,7022,101791
+72645651,Oostvaart Schoonmaak V.O.F.,V.O.F.,,2024-03-16,,8121,101833
+72650771,Kompas Groenten en Fruit V.O.F.,V.O.F.,,1994-07-10,,4631,101908
+72651307,Zeewind Logistics Holding B.V.,Holding B.V.,,2020-09-02,,5229,101936
+72654804,Polderland Groenten en Fruit,Eenmanszaak,,2017-04-22,,4631,101758
+72660277,Noordkust Vastgoed V.O.F.,V.O.F.,,2011-10-24,,6820,101698
+72667197,Havenzicht Transport B.V.,B.V.,,1995-03-14,,4941,101758
+72667304,Rietland Cafetaria V.O.F.,V.O.F.,,1999-11-10,,5610,101902
+72673505,Delta Administratie,Eenmanszaak,,2007-11-06,,6920,101936
+72675781,Rietland Holding V.O.F.,V.O.F.,,2021-05-21,,6420,101856
+72682558,Duinrand Visgroothandel V.O.F.,V.O.F.,,2016-10-27,,4638,101932
+72690550,Noordkust Fresh Trading,Eenmanszaak,,2021-12-14,,4631,101700
+72699532,Kompas Koeltransport B.V.,B.V.,,1999-05-21,,4941,101873
+72700403,Slikkenburg Koeltransport,Eenmanszaak,,2014-01-04,,4941,101771
+72706890,Oostvaart Fresh Trading Holding B.V.,Holding B.V.,,2016-09-20,,4631,101884
+72714938,Polderland Groenten en Fruit B.V.,B.V.,,2003-07-04,,4631,101676
+72721506,Tijlijn Transport B.V.,B.V.,,2002-06-13,,4941,101868
+72726623,Kreekhof Beveiliging V.O.F.,V.O.F.,,1992-10-03,,8010,101751
+72731133,Delta Koeltransport Holding B.V.,Holding B.V.,,1992-05-02,,4941,101669
+72736733,Ankerpunt Schoonmaak B.V.,B.V.,,2003-11-27,,8121,101787
+72744135,Delta Vastgoed V.O.F.,V.O.F.,,2001-07-18,,6820,101779
+72753105,Bakboord Verhuur Holding B.V.,Holding B.V.,,1992-06-16,,7711,101719
+72757338,Westwal Schoonmaak V.O.F.,V.O.F.,,1993-05-25,,8121,101666
+72757417,Duinrand Vastgoed,Eenmanszaak,,2003-08-02,,6820,101747
+72763012,Baken Import & Export B.V.,B.V.,,2014-08-22,,4690,101844
+72766538,Zeewind Cafetaria B.V.,B.V.,,2022-10-18,,5610,101755
+72772028,Ankerpunt Koeltransport B.V.,B.V.,,2022-09-22,,4941,101822
+72779188,Westwal Expeditie V.O.F.,V.O.F.,,2002-09-26,,5229,101845
+72782757,Baken Food Service V.O.F.,V.O.F.,,2000-05-07,,5629,101936
+72790766,Polderland Administratie B.V.,B.V.,,2012-01-23,2018-09-28,6920,101835
+72794893,Kreekhof Fresh Trading B.V.,B.V.,Kreekhof Holding B.V.,2025-10-14,,4631,101936

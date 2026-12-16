@@ -286,7 +286,7 @@ def build_port(w: World, s: Story):
                                                                     position=p, equipment=eq, operator_badge=op, work_order=w_o,
                                                                     logged_at=(ts + timedelta(seconds=float(lag))).replace(microsecond=0),
                                                                     terminal=term))
-        rec("discharge", t, f"{r.vessel.upper()[:6]}-BAY{int(rng.integers(1, 40)):02d}", eq_crane,
+        rec("discharge", t, f"{r.vessel.upper().replace(' ', '')[:6]}-BAY{int(rng.integers(1, 40)):02d}", eq_crane,
             str(rng.choice(crane_ops)) if term == "VCT" else str(rng.choice(fruit_ops)), wo_next(), rng.exponential(20))
         t2 = t + timedelta(minutes=float(rng.uniform(3, 40)))
         block = str(rng.choice(blocks_reef if reefer else blocks_dry)) if term == "VCT" else f"F{int(rng.integers(1, 5))}"

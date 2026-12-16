@@ -149,6 +149,12 @@ def build_story(w: World) -> Story:
     w.companies.at[rent, "key"] = "RENTAL"
     s.rental_company = str(w.companies.at[rent, "register_number"])
 
+    for key in ("LEGIT", "SNACK", "RENTAL"):
+        reg_k = w.companies.loc[w.companies.key == key, "register_number"].iloc[0]
+        if (w.accounts.holder_id == reg_k).sum() == 0:
+            w.accounts = pd.concat([w.accounts, pd.DataFrame([dict(iban=w._new_iban("B"), bank="B", holder_type="company",
+                                    holder_id=reg_k, opened=date(2012, 5, 1), closed=None)])], ignore_index=True)
+
     # officers: every company gets 1-2 officers; the nominee sits on many boards, mostly at Havenhuis
     _build_officers(w, s, rng)
 

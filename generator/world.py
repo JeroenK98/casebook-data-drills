@@ -433,7 +433,7 @@ def build_accounts(rng, persons, companies):
         rows.append(dict(iban=iban(bank), bank=bank, holder_type="person", holder_id=pid,
                          opened=date(int(rng.integers(2000, 2026)), int(rng.integers(1, 13)), 1), closed=None))
     for c in companies.itertuples():
-        if rng.random() < 0.92:
+        if rng.random() < 0.92 or c.key:
             bank = "A" if rng.random() < 0.5 else "B"
             opened = max(c.founded, date(2000, 1, 1)) + timedelta(days=int(rng.integers(0, 60)))
             rows.append(dict(iban=iban(bank), bank=bank, holder_type="company", holder_id=c.register_number,

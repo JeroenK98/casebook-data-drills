@@ -207,11 +207,15 @@ def camera_positions():
 CAMERA_POS = camera_positions()
 
 
+from functools import lru_cache
+
+
+@lru_cache(maxsize=None)
 def route(a: str, b: str):
     """Shortest route between two road nodes as a list of nodes."""
     if a == b:
-        return [a]
-    return nx.shortest_path(ROADS, a, b, weight="minutes")
+        return (a,)
+    return tuple(nx.shortest_path(ROADS, a, b, weight="minutes"))
 
 
 # --------------------------------------------------------------------------- identifiers

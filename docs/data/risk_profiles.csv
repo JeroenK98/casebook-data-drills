@@ -1,0 +1,20 @@
+origin_country,goods_category,risk_level
+EC,fresh fruit,high
+CO,fresh fruit,high
+CR,fresh fruit,high
+PE,fresh fruit,medium
+DO,fresh fruit,high
+SR,frozen fish,medium
+EC,frozen fish,high
+BR,any,medium
+UY,frozen meat,low
+CI,cocoa,medium
+GH,cocoa,medium
+TG,any,medium
+CN,any,low
+SG,any,low
+ES,any,low
+ZA,fresh fruit,medium
+CL,fresh fruit,medium
+CO,coffee,medium
+EC,cut flowers,medium

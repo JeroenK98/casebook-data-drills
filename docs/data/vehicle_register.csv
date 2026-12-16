@@ -1,0 +1,1700 @@
+plate,make,model,colour,vehicle_type,keeper_type,keeper_id,keeper_since,first_registration
+0-ABL-50,Kordo,Traveller,beige,passenger car,person,P01952,2020-03-01,2020-03-01
+0-AKH-73,Tellan,Touring,silver,passenger car,person,P00091,2018-12-01,2018-08-01
+0-ARD-43,Vanta,Arro,grey,passenger car,person,P00088,2023-02-01,2020-03-01
+0-ARN-28,Kordo,Traveller,blue,truck,company,71301740,2024-08-01,2024-08-01
+0-AVR-67,Moltz,Cargo,blue,van,company,70285853,2017-07-01,2014-12-01
+0-DAH-41,Saro,S1,grey,passenger car,person,P01506,2019-06-01,2008-03-01
+0-EDF-49,Breva,Sport,grey,passenger car,person,P01672,2024-01-01,2012-07-01
+0-EFL-27,Saro,S4 Hybrid,black,passenger car,person,P00453,2021-12-01,2018-08-01
+0-EFL-73,Tellan,Urban,grey,passenger car,person,P02368,2023-12-01,2015-06-01
+0-FIV-82,Vanta,Civo,white,passenger car,person,P01450,2022-01-01,2015-10-01
+0-GOZ-21,Tellan,Urban,black,passenger car,person,P02031,2022-08-01,2012-04-01
+0-HEL-60,Kordo,K5,silver,passenger car,person,P00899,2023-07-01,2022-12-01
+0-HOR-80,Breva,Familia,blue,passenger car,person,P01581,2021-09-01,2021-09-01
+0-IBP-02,Kordo,Traveller,grey,passenger car,person,P01994,2020-04-01,2020-04-01
+0-IDL-17,Saro,S4 Hybrid,grey,passenger car,person,P02186,2025-11-01,2011-01-01
+0-IHJ-09,Tellan,Urban,silver,passenger car,person,P01410,2025-03-01,2021-08-01
+0-IKZ-58,Kordo,Traveller,black,passenger car,person,P01171,2015-05-01,2015-05-01
+0-ILZ-03,Vanta,Civo,beige,passenger car,person,P01274,2018-01-01,2014-08-01
+0-IPX-34,Moltz,Cargo,blue,truck,company,72548929,2023-01-01,2023-01-01
+0-ISZ-93,Kordo,K3,white,passenger car,person,P01487,2021-08-01,2012-03-01
+0-ITK-66,Tellan,Touring,silver,passenger car,person,P00693,2018-05-01,2018-05-01
+0-JUZ-25,Vanta,Civo,black,passenger car,person,P00742,2019-06-01,2014-12-01
+0-LAP-70,Vanta,Arro,white,passenger car,person,P01028,2019-06-01,2019-06-01
+0-NQG-86,Vanta,Civo,white,passenger car,person,P00883,2024-02-01,2018-07-01
+0-NUV-74,Kordo,Traveller,grey,van,company,72548929,2024-04-01,2021-12-01
+0-OXT-58,Tellan,Urban,grey,passenger car,person,P00440,2021-04-01,2018-06-01
+0-OXX-17,Saro,S4 Hybrid,black,passenger car,person,P02114,2017-09-01,2009-12-01
+0-PAR-20,Saro,SUV 7,silver,passenger car,person,P01067,2025-02-01,2010-06-01
+0-QBT-36,Tellan,Touring,blue,passenger car,person,P00465,2022-10-01,2022-10-01
+0-QJT-66,Kordo,K5,grey,passenger car,person,P01296,2025-01-01,2025-01-01
+0-QPR-65,Breva,Mini,white,passenger car,person,P02185,2018-01-01,2018-01-01
+0-ROP-57,Kordo,Traveller,white,van,company,72123125,2023-02-01,2018-10-01
+0-SAV-21,Vanta,Arro,grey,passenger car,person,P00968,2025-06-01,2008-11-01
+0-SEK-49,Kordo,K3,blue,passenger car,person,P01238,2017-08-01,2012-06-01
+0-UJK-87,Breva,Familia,black,passenger car,person,P01269,2015-03-01,2015-03-01
+0-UJT-26,Vanta,Civo,grey,passenger car,person,P00774,2024-04-01,2021-07-01
+0-UNK-16,Tellan,Touring,green,passenger car,person,P02397,2020-02-01,2016-09-01
+0-VEH-43,Kordo,K5,grey,passenger car,person,P00340,2024-08-01,2012-06-01
+0-XOJ-85,Breva,Familia,silver,passenger car,person,P00601,2023-09-01,2011-12-01
+0-ZAJ-68,Kordo,Traveller,white,van,company,71768188,2025-02-01,2025-02-01
+0-ZOS-15,Moltz,Cargo,white,truck,company,72449460,2016-11-01,2016-11-01
+00-BNU-7,Moltz,Cargo,white,van,company,72076582,2025-10-01,2020-03-01
+00-JQG-9,Kordo,Traveller,white,truck,company,71595740,2022-07-01,2014-06-01
+00-PXI-2,Vanta,Civo,white,passenger car,person,P00750,2023-08-01,2008-01-01
+00-QGS-8,Vanta,Arro,red,passenger car,person,P01780,2021-05-01,2020-01-01
+00-RSA-6,Vanta,Arro,silver,passenger car,person,P02141,2025-10-01,2016-12-01
+01-HFI-0,Breva,Familia,black,passenger car,person,P00444,2020-11-01,2012-04-01
+01-RLU-2,Saro,SUV 7,grey,passenger car,person,P01840,2021-09-01,2021-09-01
+01-RSO-1,Vanta,Arro,blue,passenger car,person,P01712,2023-12-01,2016-12-01
+01-ZAB-4,Tellan,Touring,red,passenger car,person,P01655,2023-09-01,2023-09-01
+02-EDG-1,Tellan,Urban,grey,passenger car,person,P01195,2025-11-01,2025-11-01
+02-GHQ-0,Kordo,Traveller,grey,van,company,72197181,2025-10-01,2025-10-01
+02-IKP-6,Breva,Familia,green,passenger car,person,P01104,2025-02-01,2016-03-01
+02-RFI-9,Saro,S4 Hybrid,green,passenger car,person,P01807,2019-12-01,2014-03-01
+02-SQV-1,Vanta,Civo,white,passenger car,person,P00931,2023-11-01,2015-04-01
+02-TRQ-3,Moltz,Cargo,white,van,company,71962742,2019-11-01,2012-10-01
+02-VAP-8,Vanta,Stella Estate,silver,passenger car,person,P01946,2017-10-01,2017-10-01
+03-BKU-8,Saro,SUV 7,silver,passenger car,person,P02164,2020-02-01,2020-02-01
+03-FAZ-7,Kordo,Traveller,grey,van,company,72614813,2022-10-01,2022-10-01
+03-URV-2,Breva,Familia,white,passenger car,person,P00179,2015-04-01,2010-06-01
+03-VQL-0,Moltz,Cargo,grey,van,company,72651307,2025-05-01,2025-05-01
+04-BGO-7,Breva,Mini,grey,passenger car,person,P01225,2018-11-01,2018-11-01
+04-FSO-5,Vanta,Stella Estate,red,passenger car,person,P00474,2018-08-01,2018-08-01
+04-REN-7,Kordo,K5,green,passenger car,person,P01823,2025-06-01,2025-06-01
+04-VGI-9,Saro,SUV 7,black,passenger car,person,P01355,2019-03-01,2019-03-01
+04-ZQN-3,Vanta,Arro,silver,passenger car,person,P00775,2023-11-01,2023-11-01
+05-DOV-8,Kordo,Traveller,white,van,company,70291412,2021-03-01,2021-03-01
+05-VIJ-0,Saro,S4 Hybrid,blue,passenger car,person,P00502,2023-10-01,2009-10-01
+05-XIN-2,Saro,S4 Hybrid,black,passenger car,person,P00741,2019-05-01,2017-04-01
+06-FUP-1,Breva,Sport,white,passenger car,person,P00065,2017-03-01,2010-12-01
+06-PIT-5,Kordo,Traveller,white,van,company,71274665,2022-05-01,2022-05-01
+06-QTV-1,Breva,Mini,green,passenger car,person,P01027,2025-11-01,2025-11-01
+06-UTB-2,Vanta,Civo,white,passenger car,person,P01367,2023-12-01,2023-12-01
+07-IBG-6,Vanta,Arro,red,passenger car,person,P01742,2022-11-01,2013-02-01
+07-JUS-7,Kordo,K3,grey,passenger car,person,P00521,2017-11-01,2017-11-01
+07-QXG-5,Saro,S1,grey,passenger car,person,P01806,2025-10-01,2023-12-01
+07-TFU-7,Kordo,K3,silver,passenger car,person,P01926,2021-06-01,2008-02-01
+07-VUX-5,Breva,Sport,silver,passenger car,person,P01705,2025-10-01,2021-03-01
+08-IHL-5,Tellan,Urban,silver,passenger car,person,P02454,2021-12-01,2021-12-01
+08-ZDO-5,Breva,Familia,blue,passenger car,person,P01366,2020-03-01,2020-03-01
+09-UGD-1,Vanta,Arro,white,passenger car,person,P01395,2017-03-01,2017-03-01
+09-XEV-1,Saro,S1,red,passenger car,person,P00407,2015-07-01,2015-07-01
+1-AFT-47,Moltz,Cargo L,blue,van,company,71346195,2025-12-01,2023-02-01
+1-AJK-66,Breva,Mini,grey,passenger car,person,P00335,2023-01-01,2023-01-01
+1-AJR-05,Breva,Sport,silver,passenger car,person,P01463,2021-12-01,2021-12-01
+1-ARR-59,Breva,Sport,silver,passenger car,person,P01855,2022-12-01,2020-04-01
+1-BQP-30,Vanta,Civo,white,passenger car,person,P00122,2025-02-01,2010-10-01
+1-EBJ-32,Breva,Mini,grey,passenger car,person,P01676,2023-03-01,2023-03-01
+1-ETG-82,Tellan,Touring,black,passenger car,person,P00333,2022-05-01,2018-03-01
+1-EZS-84,Vanta,Arro,white,passenger car,person,P01520,2023-05-01,2023-05-01
+1-FQN-26,Breva,Sport,black,passenger car,person,P00378,2025-09-01,2025-09-01
+1-HIJ-34,Vanta,Stella Estate,white,passenger car,person,P00372,2023-10-01,2023-10-01
+1-HIN-24,Tellan,Touring,red,passenger car,person,P02075,2014-05-01,2014-05-01
+1-HOL-91,Vanta,Arro,green,passenger car,person,P01971,2022-03-01,2020-02-01
+1-ILR-24,Vanta,Stella Estate,red,passenger car,person,P00429,2023-02-01,2023-02-01
+1-IRR-98,Vanta,Arro,black,passenger car,person,P01769,2023-06-01,2023-06-01
+1-JUK-18,Breva,Sport,silver,passenger car,person,P02308,2025-03-01,2023-02-01
+1-JUZ-22,Tellan,Urban,blue,passenger car,person,P00498,2017-07-01,2017-07-01
+1-KIR-34,Vanta,Civo,black,passenger car,person,P00426,2014-01-01,2011-10-01
+1-LES-22,Tellan,Touring,grey,passenger car,person,P02160,2023-04-01,2016-12-01
+1-LQV-75,Tellan,Urban,grey,passenger car,person,P01790,2016-12-01,2016-12-01
+1-NIB-36,Moltz,Cargo L,grey,truck,company,70483730,2024-12-01,2024-12-01
+1-NIB-66,Vanta,Arro,blue,passenger car,person,P01066,2022-09-01,2013-04-01
+1-NQB-43,Tellan,Touring,red,passenger car,person,P02500,2021-01-01,2012-10-01
+1-OBB-05,Kordo,K3,white,passenger car,person,P00620,2023-07-01,2023-07-01
+1-OHH-43,Vanta,Civo,beige,passenger car,person,P00743,2025-10-01,2025-10-01
+1-OLK-35,Breva,Mini,green,passenger car,person,P00251,2025-09-01,2025-09-01
+1-OLN-52,Saro,SUV 7,white,passenger car,person,P00348,2024-12-01,2024-12-01
+1-PAJ-56,Kordo,K5,grey,passenger car,person,P02389,2023-05-01,2008-08-01
+1-PIZ-99,Vanta,Civo,silver,passenger car,person,P02236,2020-08-01,2015-12-01
+1-POX-31,Tellan,Urban,black,passenger car,person,P01935,2023-01-01,2023-01-01
+1-QDS-44,Kordo,K3,black,passenger car,person,P02089,2025-01-01,2025-01-01
+1-QGK-89,Kordo,K5,grey,passenger car,person,P02144,2023-11-01,2023-11-01
+1-QHP-65,Moltz,Cargo L,blue,van,company,72282228,2019-10-01,2013-12-01
+1-QRG-10,Moltz,Cargo L,blue,van,company,70667878,2025-05-01,2018-10-01
+1-QTD-14,Tellan,Urban,black,passenger car,person,P02123,2020-01-01,2009-12-01
+1-QTL-18,Moltz,Cargo L,white,van,company,72699532,2022-10-01,2022-10-01
+1-RUG-76,Moltz,Cargo,grey,truck,company,70763884,2023-11-01,2023-11-01
+1-SIZ-93,Vanta,Civo,black,passenger car,person,P00352,2025-03-01,2017-08-01
+1-SON-15,Kordo,K3,beige,passenger car,person,P02170,2017-03-01,2017-03-01
+1-SOT-97,Moltz,Cargo L,grey,van,company,71664913,2024-09-01,2024-09-01
+1-SQL-92,Kordo,Traveller,grey,van,company,72700403,2021-04-01,2021-04-01
+1-TAJ-97,Saro,S1,beige,passenger car,person,P00686,2025-10-01,2025-10-01
+1-TEL-87,Saro,SUV 7,black,passenger car,person,P00268,2019-04-01,2017-05-01
+1-UBG-42,Vanta,Stella Estate,green,passenger car,person,P01226,2017-09-01,2014-08-01
+1-UDR-15,Kordo,Traveller,black,passenger car,person,P02067,2019-02-01,2019-02-01
+1-UHK-72,Vanta,Civo,white,passenger car,person,P02281,2019-05-01,2019-05-01
+1-UHX-50,Kordo,K3,grey,passenger car,person,P01198,2021-03-01,2011-10-01
+1-UJF-53,Tellan,Touring,silver,passenger car,person,P00720,2025-05-01,2023-03-01
+1-UTB-68,Kordo,K5,grey,passenger car,person,P01631,2025-08-01,2010-02-01
+1-UZP-83,Kordo,K5,grey,passenger car,person,P00557,2019-11-01,2019-11-01
+1-VOH-92,Breva,Familia,white,passenger car,person,P02163,2020-08-01,2020-08-01
+10-KBO-7,Breva,Sport,black,passenger car,person,P01127,2022-07-01,2021-09-01
+10-SER-7,Vanta,Civo,red,passenger car,person,P01131,2025-01-01,2012-10-01
+10-VOP-3,Saro,SUV 7,grey,passenger car,person,P02331,2016-06-01,2009-04-01
+11-HKI-1,Saro,S4 Hybrid,white,passenger car,person,P00217,2018-02-01,2018-02-01
+11-PAS-4,Moltz,Cargo L,blue,van,company,72125980,2020-11-01,2020-11-01
+11-PVE-3,Kordo,Traveller,white,passenger car,person,P00409,2020-10-01,2013-07-01
+11-RFA-1,Saro,SUV 7,red,passenger car,person,P01235,2022-08-01,2012-04-01
+12-EFS-1,Kordo,K3,silver,passenger car,person,P00130,2017-01-01,2012-06-01
+12-EPH-3,Tellan,Touring,beige,passenger car,person,P01438,2023-02-01,2023-02-01
+12-HTE-5,Vanta,Stella Estate,grey,passenger car,person,P01227,2021-12-01,2017-09-01
+12-OJX-1,Breva,Familia,red,passenger car,person,P01611,2020-12-01,2015-10-01
+12-PJI-3,Tellan,Touring,white,passenger car,person,P01820,2025-01-01,2008-03-01
+12-QDN-7,Breva,Mini,silver,passenger car,person,P00242,2022-03-01,2022-03-01
+12-QHZ-9,Saro,S1,green,passenger car,person,P00117,2016-04-01,2009-02-01
+12-QPH-8,Kordo,Traveller,grey,van,company,71649087,2018-12-01,2016-09-01
+12-QSS-0,Vanta,Stella Estate,white,passenger car,person,P00057,2020-08-01,2020-08-01
+13-BJQ-5,Kordo,K5,grey,passenger car,person,P01088,2023-04-01,2023-04-01
+13-IHK-6,Breva,Familia,silver,passenger car,person,P00219,2025-03-01,2018-03-01
+13-TXE-7,Saro,S1,black,passenger car,person,P00571,2025-07-01,2009-10-01
+14-EVL-8,Vanta,Stella Estate,silver,passenger car,person,P00543,2024-06-01,2019-08-01
+14-IHV-2,Vanta,Arro,white,passenger car,person,P01574,2023-04-01,2023-04-01
+14-IKF-5,Vanta,Civo,green,passenger car,person,P02199,2022-06-01,2009-04-01
+14-TAS-0,Vanta,Arro,grey,passenger car,person,P00767,2014-06-01,2011-09-01
+15-HDO-5,Vanta,Arro,silver,passenger car,person,P02227,2014-04-01,2009-07-01
+15-NBE-8,Tellan,Urban,black,passenger car,person,P01762,2025-09-01,2025-09-01
+15-NRA-9,Saro,S4 Hybrid,silver,passenger car,person,P01953,2022-03-01,2018-02-01
+15-TIN-1,Kordo,K3,white,passenger car,person,P01287,2025-11-01,2025-11-01
+15-TUS-1,Breva,Sport,grey,passenger car,person,P00511,2022-08-01,2022-08-01
+16-DFU-4,Breva,Sport,green,passenger car,person,P00607,2022-04-01,2012-05-01
+16-SOF-6,Vanta,Stella Estate,silver,passenger car,person,P02406,2024-12-01,2013-02-01
+17-FBA-6,Kordo,K3,green,passenger car,person,P00266,2024-11-01,2024-11-01
+17-FIB-2,Kordo,K3,grey,passenger car,person,P01484,2024-03-01,2015-03-01
+17-GIL-3,Kordo,Traveller,green,passenger car,person,P01610,2024-01-01,2016-05-01
+18-ARR-5,Kordo,Traveller,white,passenger car,person,P02278,2023-10-01,2017-11-01
+18-ATV-5,Vanta,Civo,black,passenger car,person,P00024,2014-07-01,2010-11-01
+18-HEB-8,Breva,Familia,silver,passenger car,person,P00232,2022-04-01,2022-04-01
+19-EXX-6,Vanta,Civo,grey,passenger car,person,P02093,2024-10-01,2024-10-01
+19-JBI-3,Tellan,Touring,black,passenger car,person,P00666,2022-04-01,2022-04-01
+19-OFS-5,Breva,Familia,silver,passenger car,person,P00632,2019-12-01,2019-12-01
+19-ZZE-4,Tellan,Urban,green,passenger car,person,P02001,2024-02-01,2022-01-01
+2-ABZ-69,Tellan,Urban,grey,passenger car,person,P00049,2019-08-01,2011-03-01
+2-AKJ-50,Vanta,Stella Estate,blue,passenger car,person,P01321,2023-03-01,2023-03-01
+2-AKT-92,Vanta,Stella Estate,black,passenger car,person,P00912,2021-11-01,2009-06-01
+2-DQN-28,Vanta,Stella Estate,grey,passenger car,person,P01764,2019-06-01,2019-06-01
+2-EHJ-53,Breva,Mini,black,passenger car,person,P02253,2019-06-01,2018-11-01
+2-EPV-17,Breva,Familia,black,passenger car,person,P01639,2024-11-01,2024-11-01
+2-FQD-16,Saro,SUV 7,red,passenger car,person,P02063,2025-04-01,2019-03-01
+2-FUB-49,Kordo,Traveller,beige,passenger car,person,P01099,2022-10-01,2022-10-01
+2-GAP-78,Breva,Familia,beige,passenger car,person,P00174,2020-07-01,2010-10-01
+2-GIK-82,Vanta,Stella Estate,black,passenger car,person,P01486,2020-10-01,2009-06-01
+2-GIL-65,Vanta,Civo,beige,passenger car,person,P00827,2024-06-01,2024-06-01
+2-GUS-76,Tellan,Touring,silver,passenger car,person,P00910,2020-08-01,2018-04-01
+2-HAJ-95,Kordo,Traveller,white,truck,company,72511930,2024-04-01,2024-04-01
+2-IHJ-71,Saro,S4 Hybrid,silver,passenger car,person,P01572,2016-10-01,2012-09-01
+2-IKG-06,Moltz,City Van,white,van,company,71954204,2022-02-01,2022-02-01
+2-IVX-76,Breva,Sport,black,passenger car,person,P00463,2019-09-01,2009-07-01
+2-JUV-70,Saro,SUV 7,silver,passenger car,person,P00200,2025-11-01,2025-11-01
+2-KUD-81,Tellan,Touring,green,passenger car,person,P01873,2022-11-01,2020-12-01
+2-LEG-55,Vanta,Stella Estate,grey,passenger car,person,P01518,2020-11-01,2015-10-01
+2-LUZ-57,Vanta,Civo,grey,passenger car,person,P01431,2022-05-01,2013-04-01
+2-OHV-40,Moltz,City Van,white,van,company,70667878,2016-01-01,2015-11-01
+2-OKK-63,Breva,Mini,black,passenger car,person,P01850,2019-09-01,2008-01-01
+2-PIP-39,Vanta,Stella Estate,silver,passenger car,person,P01070,2021-04-01,2012-07-01
+2-PUN-30,Kordo,K3,red,passenger car,person,P00392,2020-05-01,2018-06-01
+2-QBH-84,Kordo,Traveller,white,truck,company,70550016,2020-05-01,2019-08-01
+2-QDB-41,Saro,SUV 7,green,passenger car,person,P00376,2017-05-01,2010-08-01
+2-QJG-24,Moltz,City Van,blue,truck,company,71553455,2025-12-01,2022-02-01
+2-QLS-74,Vanta,Arro,black,passenger car,person,P01600,2023-03-01,2021-06-01
+2-QPV-01,Kordo,K3,black,passenger car,person,P01243,2022-09-01,2017-05-01
+2-RER-35,Saro,S1,blue,passenger car,person,P02088,2021-12-01,2021-12-01
+2-RIS-39,Vanta,Stella Estate,white,passenger car,person,P00637,2015-07-01,2012-11-01
+2-TAT-22,Vanta,Civo,black,passenger car,person,P01040,2016-10-01,2013-01-01
+2-TIR-37,Moltz,Cargo,blue,truck,company,72338777,2025-10-01,2023-11-01
+2-TQJ-32,Vanta,Arro,blue,passenger car,person,P01563,2016-11-01,2014-03-01
+2-TUL-68,Vanta,Arro,silver,passenger car,person,P00996,2017-06-01,2015-09-01
+2-UBK-97,Breva,Familia,white,passenger car,person,P00033,2020-11-01,2020-11-01
+2-UDN-98,Moltz,Cargo,white,van,company,70726915,2025-09-01,2025-09-01
+2-UGV-07,Saro,S4 Hybrid,grey,passenger car,person,P00104,2023-10-01,2023-10-01
+2-UVL-88,Vanta,Civo,beige,passenger car,person,P01529,2024-11-01,2015-11-01
+2-UZL-36,Breva,Familia,silver,passenger car,person,P01541,2023-07-01,2023-07-01
+2-VIS-46,Vanta,Stella Estate,black,passenger car,person,P02477,2022-09-01,2015-05-01
+2-XQX-02,Kordo,Traveller,beige,passenger car,person,P01101,2015-10-01,2014-01-01
+2-ZEN-65,Tellan,Touring,red,passenger car,person,P00647,2019-11-01,2019-11-01
+2-ZOS-17,Vanta,Civo,silver,passenger car,person,P02405,2022-06-01,2020-12-01
+20-QZD-1,Kordo,Traveller,beige,passenger car,person,P01011,2016-01-01,2008-11-01
+20-STA-4,Kordo,Traveller,white,passenger car,person,P00435,2024-02-01,2021-11-01
+20-XOR-4,Breva,Mini,silver,passenger car,person,P02388,2025-02-01,2022-04-01
+20-ZIK-1,Breva,Mini,black,passenger car,person,P00651,2022-04-01,2012-08-01
+21-DAD-0,Vanta,Arro,red,passenger car,person,P01536,2021-06-01,2021-06-01
+21-HAJ-8,Breva,Mini,red,passenger car,person,P00488,2024-07-01,2024-07-01
+21-NTA-0,Saro,S4 Hybrid,black,passenger car,person,P01472,2017-03-01,2010-06-01
+21-OSN-4,Vanta,Civo,white,passenger car,person,P01781,2019-12-01,2018-11-01
+22-LGU-2,Tellan,Touring,red,passenger car,person,P01646,2025-06-01,2019-02-01
+23-LLO-3,Vanta,Stella Estate,grey,passenger car,person,P01386,2018-04-01,2016-11-01
+23-OPL-6,Saro,S1,blue,passenger car,person,P01650,2018-09-01,2011-03-01
+23-SDI-0,Moltz,Cargo L,grey,van,company,72382220,2016-02-01,2013-08-01
+24-EDN-6,Vanta,Civo,beige,passenger car,person,P00985,2021-08-01,2011-08-01
+24-EXZ-1,Vanta,Arro,black,passenger car,person,P00128,2015-08-01,2013-03-01
+24-GET-6,Moltz,City Van,blue,van,company,70149493,2018-08-01,2014-08-01
+24-RIT-4,Vanta,Arro,black,passenger car,person,P02203,2024-04-01,2017-07-01
+24-TAX-3,Vanta,Stella Estate,white,passenger car,person,P00545,2022-10-01,2022-10-01
+25-BIP-9,Vanta,Arro,black,passenger car,person,P01792,2024-11-01,2024-11-01
+25-JAX-3,Kordo,K3,beige,passenger car,person,P02292,2025-10-01,2016-11-01
+25-NED-7,Tellan,Touring,grey,passenger car,person,P01711,2020-01-01,2020-01-01
+25-VOH-2,Moltz,Cargo L,white,van,company,71264983,2024-12-01,2019-06-01
+25-XPE-6,Vanta,Arro,grey,passenger car,person,P01179,2022-05-01,2022-05-01
+25-ZQT-7,Moltz,City Van,grey,van,company,70759692,2025-10-01,2025-10-01
+26-AHS-8,Moltz,Cargo L,white,truck,company,72753105,2021-07-01,2016-07-01
+26-AXL-9,Kordo,Traveller,white,van,company,70208900,2024-07-01,2016-08-01
+26-QFK-5,Saro,SUV 7,green,passenger car,person,P01916,2018-05-01,2013-10-01
+26-TFQ-7,Moltz,Cargo,white,van,company,72023104,2021-11-01,2017-06-01
+26-XDE-0,Vanta,Stella Estate,black,passenger car,person,P01740,2025-03-01,2025-03-01
+27-AGP-9,Tellan,Urban,silver,passenger car,person,P01545,2016-08-01,2016-08-01
+27-HDO-8,Kordo,K3,red,passenger car,person,P01830,2015-11-01,2012-09-01
+27-HXE-9,Vanta,Stella Estate,beige,passenger car,person,P00564,2016-02-01,2009-01-01
+28-AKH-4,Vanta,Arro,grey,passenger car,person,P00621,2022-03-01,2021-09-01
+28-BGQ-5,Kordo,Traveller,white,van,company,70637572,2018-07-01,2012-07-01
+28-BUL-7,Kordo,K3,white,passenger car,person,P01046,2018-07-01,2016-11-01
+28-KQS-2,Moltz,Cargo,white,van,company,70200316,2019-06-01,2019-06-01
+28-LQJ-9,Tellan,Urban,grey,passenger car,person,P00522,2022-08-01,2022-08-01
+28-UVL-0,Tellan,Touring,black,passenger car,person,P01248,2014-01-01,2012-12-01
+29-GGA-4,Moltz,Cargo,white,van,company,71028621,2018-08-01,2013-07-01
+29-IKX-0,Moltz,Cargo,white,van,company,72067458,2023-12-01,2023-12-01
+29-PRI-5,Tellan,Touring,grey,passenger car,person,P00172,2019-06-01,2015-04-01
+29-SHA-7,Tellan,Urban,beige,passenger car,person,P01261,2016-09-01,2016-04-01
+3-AVJ-09,Breva,Sport,silver,passenger car,person,P00791,2015-09-01,2012-05-01
+3-AZD-70,Breva,Sport,grey,passenger car,person,P02025,2022-08-01,2022-08-01
+3-BED-84,Kordo,K5,red,passenger car,person,P00080,2023-10-01,2009-06-01
+3-BOG-53,Kordo,K5,white,passenger car,person,P00598,2025-04-01,2014-03-01
+3-DIH-38,Moltz,Cargo L,grey,van,company,72779188,2025-10-01,2023-04-01
+3-DQD-43,Vanta,Civo,black,passenger car,person,P01272,2023-11-01,2023-11-01
+3-DUP-17,Vanta,Civo,white,passenger car,person,P00848,2022-12-01,2022-12-01
+3-EDJ-32,Breva,Familia,grey,passenger car,person,P00443,2025-08-01,2025-02-01
+3-EZG-61,Moltz,Cargo,white,truck,company,70420163,2021-02-01,2015-11-01
+3-FAB-23,Tellan,Touring,grey,passenger car,person,P00824,2024-12-01,2024-12-01
+3-GAS-23,Breva,Mini,grey,passenger car,person,P00133,2023-09-01,2008-11-01
+3-GQD-49,Tellan,Urban,green,passenger car,person,P02263,2024-07-01,2024-07-01
+3-GUD-20,Tellan,Touring,green,passenger car,person,P01908,2019-11-01,2015-11-01
+3-IGK-64,Saro,S4 Hybrid,silver,passenger car,person,P01265,2016-07-01,2010-09-01
+3-IJF-41,Tellan,Touring,red,passenger car,person,P01032,2021-07-01,2021-07-01
+3-INS-75,Vanta,Civo,grey,passenger car,person,P02394,2022-09-01,2016-10-01
+3-KAZ-51,Breva,Familia,silver,passenger car,person,P01700,2024-06-01,2014-08-01
+3-NOT-88,Moltz,Cargo,grey,truck,company,70528891,2021-11-01,2016-09-01
+3-OGF-83,Tellan,Urban,silver,passenger car,person,P02011,2018-09-01,2014-07-01
+3-OGH-65,Saro,S1,green,passenger car,person,P00807,2021-12-01,2019-10-01
+3-OVV-40,Breva,Familia,black,passenger car,person,P00953,2022-12-01,2012-09-01
+3-PQP-03,Kordo,Traveller,beige,passenger car,person,P00758,2022-05-01,2020-03-01
+3-QHB-51,Vanta,Civo,silver,passenger car,person,P00898,2024-03-01,2024-03-01
+3-QNB-25,Kordo,K5,white,passenger car,person,P00941,2018-06-01,2016-03-01
+3-QTG-09,Breva,Mini,white,passenger car,person,P00059,2024-11-01,2024-11-01
+3-SQX-37,Moltz,Cargo L,blue,van,company,72282228,2024-12-01,2024-12-01
+3-SUB-50,Moltz,Cargo,blue,truck,company,70776307,2023-09-01,2023-09-01
+3-TAV-97,Moltz,Cargo L,grey,truck,company,72495099,2025-01-01,2025-01-01
+3-TIN-03,Vanta,Arro,green,passenger car,person,P01501,2022-05-01,2014-12-01
+3-UJJ-97,Breva,Sport,silver,passenger car,person,P01860,2022-09-01,2010-08-01
+3-UXV-28,Vanta,Civo,white,passenger car,person,P00890,2022-11-01,2009-04-01
+3-VUX-73,Vanta,Civo,white,passenger car,person,P01511,2019-05-01,2019-05-01
+3-ZAF-28,Kordo,Traveller,blue,van,company,70615236,2024-08-01,2024-08-01
+3-ZOF-89,Moltz,City Van,grey,van,company,72790766,2018-02-01,2012-12-01
+3-ZQV-25,Vanta,Civo,black,passenger car,person,P01490,2025-11-01,2025-11-01
+30-BVQ-7,Kordo,Traveller,grey,passenger car,person,P00229,2015-05-01,2015-05-01
+30-GEV-8,Tellan,Urban,beige,passenger car,person,P00634,2022-07-01,2022-07-01
+30-LAH-1,Tellan,Urban,white,passenger car,person,P00915,2025-08-01,2025-08-01
+30-NDE-3,Vanta,Arro,beige,passenger car,person,P00505,2021-09-01,2008-01-01
+31-DQD-0,Kordo,Traveller,grey,passenger car,person,P01245,2024-01-01,2020-12-01
+31-IFP-6,Kordo,K5,red,passenger car,person,P00408,2024-06-01,2009-03-01
+31-VPQ-4,Breva,Sport,black,passenger car,person,P02259,2017-04-01,2013-11-01
+32-QHX-9,Kordo,K3,grey,passenger car,person,P02277,2022-12-01,2022-12-01
+33-AFN-8,Kordo,K5,green,passenger car,person,P02201,2025-05-01,2010-09-01
+33-ELN-2,Vanta,Arro,red,passenger car,person,P01065,2021-08-01,2009-06-01
+33-GLQ-8,Vanta,Arro,beige,passenger car,person,P00306,2016-04-01,2015-04-01
+33-IVZ-5,Kordo,Traveller,white,truck,company,71654181,2024-11-01,2015-09-01
+33-KEG-3,Breva,Familia,blue,passenger car,person,P00695,2020-02-01,2015-03-01
+34-DAG-8,Breva,Familia,grey,passenger car,person,P00916,2025-12-01,2025-06-01
+34-HEX-0,Breva,Sport,red,passenger car,person,P00141,2025-09-01,2025-09-01
+34-HPA-0,Vanta,Civo,blue,passenger car,person,P00115,2024-09-01,2024-09-01
+34-IBG-4,Vanta,Civo,silver,passenger car,person,P01192,2018-02-01,2018-02-01
+34-OHD-7,Vanta,Stella Estate,black,passenger car,person,P01754,2022-11-01,2013-04-01
+34-PSQ-5,Moltz,Cargo L,white,van,company,70051467,2024-10-01,2023-01-01
+34-TGO-7,Vanta,Civo,red,passenger car,person,P02179,2021-08-01,2021-08-01
+35-BQX-3,Saro,SUV 7,silver,passenger car,person,P01680,2021-04-01,2018-01-01
+35-BSA-2,Vanta,Stella Estate,green,passenger car,person,P02307,2024-02-01,2024-02-01
+35-PSO-3,Breva,Mini,blue,passenger car,person,P01301,2019-10-01,2019-10-01
+35-QHZ-2,Breva,Sport,beige,passenger car,person,P00014,2017-09-01,2011-02-01
+35-SBU-3,Kordo,Traveller,grey,passenger car,person,P00979,2022-08-01,2022-08-01
+35-UZF-3,Vanta,Civo,red,passenger car,person,P01292,2016-01-01,2016-01-01
+36-GQG-0,Moltz,Cargo L,blue,truck,company,71378017,2019-04-01,2019-04-01
+36-NZQ-4,Tellan,Touring,white,passenger car,person,P00887,2022-11-01,2022-11-01
+36-QPD-0,Moltz,City Van,white,van,company,72142769,2025-04-01,2021-05-01
+36-ZUJ-9,Moltz,Cargo,grey,van,company,70993875,2025-08-01,2025-08-01
+37-EPP-6,Moltz,Cargo L,blue,van,company,71806825,2018-10-01,2016-01-01
+37-QPF-2,Breva,Sport,white,passenger car,person,P02335,2017-05-01,2017-05-01
+38-HQH-7,Breva,Familia,silver,passenger car,person,P02434,2019-02-01,2014-01-01
+38-IFG-1,Kordo,K5,blue,passenger car,person,P01161,2015-10-01,2015-10-01
+38-IHP-2,Saro,SUV 7,black,passenger car,person,P01205,2023-08-01,2012-12-01
+38-LBU-4,Tellan,Urban,black,passenger car,person,P02294,2021-02-01,2017-06-01
+38-TKI-1,Breva,Sport,beige,passenger car,person,P00652,2018-06-01,2018-06-01
+39-PTE-2,Moltz,City Van,grey,van,company,72334230,2016-05-01,2014-02-01
+4-ANV-73,Tellan,Touring,red,passenger car,person,P00204,2019-09-01,2017-10-01
+4-ARX-53,Vanta,Arro,black,passenger car,person,P01697,2024-06-01,2021-09-01
+4-BUD-39,Vanta,Stella Estate,red,passenger car,person,P00158,2021-05-01,2009-03-01
+4-EJN-42,Tellan,Touring,black,passenger car,person,P01125,2019-05-01,2008-12-01
+4-EPP-67,Tellan,Urban,green,passenger car,person,P02418,2024-09-01,2020-06-01
+4-ETG-81,Vanta,Stella Estate,grey,passenger car,person,P02491,2022-02-01,2022-02-01
+4-EVB-59,Vanta,Arro,beige,passenger car,person,P01473,2025-11-01,2018-07-01
+4-FAF-41,Moltz,City Van,white,van,company,72782757,2025-01-01,2021-02-01
+4-FIS-29,Vanta,Arro,silver,passenger car,person,P02149,2023-01-01,2023-01-01
+4-GEK-94,Vanta,Civo,black,passenger car,person,P01485,2018-02-01,2018-02-01
+4-HAG-90,Saro,S1,grey,passenger car,person,P01906,2018-09-01,2010-03-01
+4-HEX-74,Breva,Sport,beige,passenger car,person,P01818,2022-10-01,2022-10-01
+4-HIK-31,Moltz,City Van,white,van,company,72449460,2016-07-01,2014-09-01
+4-IFK-24,Moltz,Cargo,white,van,company,70597936,2018-12-01,2015-10-01
+4-IJZ-50,Vanta,Stella Estate,grey,passenger car,person,P00649,2018-10-01,2015-10-01
+4-ILT-58,Kordo,Traveller,grey,passenger car,person,P01050,2025-06-01,2019-08-01
+4-IPV-50,Tellan,Urban,white,passenger car,person,P02174,2023-07-01,2017-02-01
+4-IXK-26,Breva,Sport,white,passenger car,person,P00532,2018-06-01,2009-10-01
+4-IXS-21,Breva,Mini,red,passenger car,person,P00712,2025-03-01,2025-03-01
+4-IZX-13,Vanta,Arro,white,passenger car,person,P00271,2018-12-01,2014-12-01
+4-JIP-12,Kordo,Traveller,black,passenger car,person,P01221,2023-04-01,2015-10-01
+4-LEX-66,Vanta,Civo,black,passenger car,person,P00448,2024-11-01,2020-04-01
+4-LQJ-26,Kordo,K3,grey,passenger car,person,P00840,2016-02-01,2013-10-01
+4-NIT-77,Moltz,Cargo L,grey,van,company,72240977,2017-09-01,2016-04-01
+4-NQJ-07,Saro,SUV 7,silver,passenger car,person,P00528,2019-04-01,2014-06-01
+4-NQP-62,Kordo,Traveller,black,passenger car,person,P02409,2020-07-01,2019-11-01
+4-OKJ-59,Kordo,K3,white,passenger car,person,P00585,2024-01-01,2024-01-01
+4-OPF-67,Vanta,Stella Estate,blue,passenger car,person,P02107,2018-10-01,2015-07-01
+4-PAB-95,Tellan,Touring,green,passenger car,person,P00974,2023-01-01,2012-05-01
+4-PAF-79,Vanta,Stella Estate,red,passenger car,person,P00512,2024-07-01,2012-07-01
+4-PIK-95,Tellan,Urban,blue,passenger car,person,P02337,2020-01-01,2020-01-01
+4-POK-69,Tellan,Touring,green,passenger car,person,P02425,2015-08-01,2010-04-01
+4-QGG-66,Kordo,K3,white,passenger car,person,P01038,2023-08-01,2008-09-01
+4-QNV-04,Moltz,Cargo L,blue,van,company,71482914,2023-04-01,2023-04-01
+4-QPR-93,Vanta,Civo,green,passenger car,person,P01892,2019-07-01,2009-02-01
+4-QRB-58,Vanta,Stella Estate,white,passenger car,person,P01510,2021-12-01,2009-11-01
+4-QST-13,Vanta,Arro,grey,passenger car,person,P01016,2017-12-01,2014-05-01
+4-QTX-11,Tellan,Urban,grey,passenger car,person,P01213,2019-11-01,2014-06-01
+4-RAX-01,Moltz,City Van,blue,van,company,70642753,2025-11-01,2016-07-01
+4-SIR-96,Breva,Sport,white,passenger car,person,P00705,2024-10-01,2024-10-01
+4-SUT-86,Vanta,Arro,silver,passenger car,person,P00147,2023-01-01,2010-07-01
+4-TOG-54,Breva,Familia,grey,passenger car,person,P01076,2021-01-01,2021-01-01
+4-TQT-57,Moltz,Cargo,blue,van,company,71159322,2023-05-01,2013-03-01
+4-TUS-52,Vanta,Stella Estate,white,passenger car,person,P00002,2024-11-01,2024-11-01
+4-URP-42,Breva,Familia,green,passenger car,person,P00713,2016-04-01,2010-05-01
+4-UZD-13,Vanta,Civo,beige,passenger car,person,P01729,2020-07-01,2008-04-01
+4-XEX-98,Kordo,Traveller,beige,passenger car,person,P02339,2021-02-01,2019-02-01
+4-XIR-26,Breva,Familia,green,passenger car,person,P00610,2023-03-01,2017-07-01
+4-XQL-21,Moltz,Cargo L,white,truck,company,72548929,2017-02-01,2014-12-01
+4-XUS-52,Vanta,Arro,grey,passenger car,person,P00483,2019-10-01,2010-09-01
+4-ZQB-79,Vanta,Arro,black,passenger car,person,P01273,2022-09-01,2021-08-01
+40-GQT-0,Vanta,Stella Estate,green,passenger car,person,P01614,2020-01-01,2019-01-01
+40-LQF-9,Vanta,Stella Estate,black,passenger car,person,P01126,2023-04-01,2010-09-01
+40-PAF-2,Kordo,K5,beige,passenger car,person,P01576,2021-02-01,2015-03-01
+40-SNO-9,Kordo,K3,silver,passenger car,person,P00207,2025-03-01,2025-03-01
+41-HFA-1,Vanta,Arro,white,passenger car,person,P00235,2021-07-01,2016-06-01
+41-LPE-8,Moltz,Cargo,grey,van,company,71028621,2024-01-01,2012-09-01
+41-OKD-5,Moltz,Cargo,white,van,company,70379690,2019-01-01,2015-12-01
+41-OLX-5,Kordo,K5,grey,passenger car,person,P01960,2024-03-01,2011-11-01
+41-QVZ-2,Vanta,Arro,black,passenger car,person,P01493,2021-09-01,2020-06-01
+41-UPV-5,Breva,Familia,grey,passenger car,person,P00506,2025-01-01,2008-07-01
+42-EJH-2,Vanta,Stella Estate,beige,passenger car,person,P00176,2016-03-01,2012-02-01
+42-NDA-5,Moltz,Cargo,white,van,company,70688595,2025-09-01,2019-06-01
+42-QXS-1,Kordo,K5,blue,passenger car,person,P00964,2021-10-01,2014-11-01
+42-VNE-6,Tellan,Touring,silver,passenger car,person,P00754,2020-04-01,2020-04-01
+43-XDU-4,Kordo,Traveller,white,van,company,70039216,2025-06-01,2025-06-01
+44-BUJ-0,Tellan,Urban,red,passenger car,person,P00285,2024-02-01,2014-05-01
+44-DFE-3,Kordo,K5,silver,passenger car,person,P02058,2019-11-01,2011-12-01
+44-RID-6,Moltz,Cargo,blue,van,company,70285853,2024-10-01,2024-10-01
+44-RQP-9,Breva,Familia,red,passenger car,person,P00469,2024-12-01,2010-06-01
+44-XUB-0,Saro,S1,white,passenger car,person,P01454,2015-11-01,2009-08-01
+45-ABD-4,Moltz,City Van,white,van,company,70902384,2025-11-01,2013-08-01
+45-DAS-3,Kordo,K3,black,passenger car,person,P01379,2017-02-01,2016-10-01
+45-FIK-6,Moltz,City Van,grey,truck,company,71786120,2024-08-01,2024-08-01
+45-FUH-1,Vanta,Stella Estate,white,passenger car,person,P00005,2019-11-01,2008-01-01
+45-KFA-3,Kordo,Traveller,beige,passenger car,person,P02433,2022-07-01,2012-02-01
+45-ODJ-8,Moltz,City Van,white,van,company,72067458,2024-02-01,2024-02-01
+45-ZNU-0,Moltz,City Van,white,truck,company,70393853,2022-09-01,2022-09-01
+46-ETG-2,Saro,S4 Hybrid,green,passenger car,person,P00956,2023-10-01,2008-12-01
+46-HLU-5,Vanta,Arro,green,passenger car,person,P00749,2024-06-01,2024-06-01
+46-TDQ-4,Vanta,Arro,white,passenger car,person,P01770,2020-06-01,2020-06-01
+47-BXA-4,Vanta,Civo,grey,passenger car,person,P00220,2025-10-01,2021-04-01
+47-IPN-5,Kordo,K5,green,passenger car,person,P00802,2025-08-01,2011-07-01
+47-ONH-2,Vanta,Stella Estate,white,passenger car,person,P00173,2023-10-01,2019-11-01
+47-TBU-4,Breva,Familia,grey,passenger car,person,P02378,2019-01-01,2016-01-01
+47-TON-0,Vanta,Arro,silver,passenger car,person,P00391,2021-10-01,2013-10-01
+48-BUP-8,Vanta,Civo,grey,passenger car,person,P00093,2020-07-01,2009-12-01
+48-BZI-5,Saro,SUV 7,blue,passenger car,person,P01197,2023-10-01,2023-10-01
+48-DUJ-2,Moltz,City Van,white,van,company,72125980,2021-12-01,2015-08-01
+48-OJH-9,Tellan,Urban,grey,passenger car,person,P02496,2018-04-01,2018-04-01
+48-XIT-4,Vanta,Stella Estate,grey,passenger car,person,P00293,2017-11-01,2009-07-01
+49-ILR-0,Kordo,K5,black,passenger car,person,P01514,2020-05-01,2020-05-01
+49-JVO-2,Moltz,City Van,white,van,company,71028621,2019-06-01,2019-06-01
+49-PIP-3,Kordo,Traveller,blue,van,company,70868216,2018-01-01,2016-11-01
+49-SOZ-0,Vanta,Stella Estate,grey,passenger car,person,P00461,2020-04-01,2019-04-01
+49-UGJ-1,Saro,S4 Hybrid,white,passenger car,person,P01984,2016-01-01,2008-06-01
+5-AHG-90,Kordo,Traveller,grey,van,company,70699710,2021-11-01,2021-11-01
+5-APB-58,Vanta,Arro,white,passenger car,person,P01380,2017-02-01,2010-04-01
+5-BAH-18,Moltz,Cargo L,white,van,company,72757338,2017-06-01,2012-10-01
+5-BAZ-53,Breva,Familia,grey,passenger car,person,P01668,2014-05-01,2014-05-01
+5-DQD-02,Saro,SUV 7,green,passenger car,person,P00481,2019-08-01,2018-05-01
+5-EDH-20,Vanta,Arro,red,passenger car,person,P02396,2020-04-01,2012-03-01
+5-ETL-91,Saro,S1,blue,passenger car,person,P01348,2017-08-01,2016-03-01
+5-FES-98,Tellan,Touring,beige,passenger car,person,P01370,2025-11-01,2013-01-01
+5-FQH-11,Kordo,K3,black,passenger car,person,P00316,2022-02-01,2020-02-01
+5-FQX-14,Kordo,K5,white,passenger car,person,P00646,2015-07-01,2015-07-01
+5-GAG-05,Kordo,Traveller,beige,passenger car,person,P01689,2020-01-01,2013-03-01
+5-GOT-27,Tellan,Touring,silver,passenger car,person,P01801,2018-06-01,2018-06-01
+5-HOK-04,Vanta,Arro,black,passenger car,person,P02085,2023-07-01,2010-09-01
+5-IHF-49,Tellan,Touring,grey,passenger car,person,P01390,2022-09-01,2008-08-01
+5-IPD-25,Moltz,Cargo,white,van,company,71086414,2016-04-01,2013-01-01
+5-ITJ-30,Breva,Mini,white,passenger car,person,P01763,2025-02-01,2011-07-01
+5-IVT-96,Vanta,Arro,grey,passenger car,person,P01167,2018-05-01,2013-03-01
+5-JAF-46,Breva,Sport,silver,passenger car,person,P01591,2025-02-01,2017-08-01
+5-JOT-06,Kordo,Traveller,red,passenger car,person,P01914,2015-07-01,2009-05-01
+5-LUB-65,Breva,Sport,white,passenger car,person,P00261,2015-08-01,2009-04-01
+5-NIH-42,Vanta,Stella Estate,white,passenger car,person,P00719,2023-11-01,2022-06-01
+5-NOR-43,Tellan,Touring,black,passenger car,person,P00478,2024-05-01,2024-05-01
+5-ONX-98,Vanta,Stella Estate,grey,passenger car,person,P00524,2020-10-01,2020-08-01
+5-OTR-66,Breva,Mini,silver,passenger car,person,P01103,2020-01-01,2013-08-01
+5-QGN-16,Vanta,Arro,silver,passenger car,person,P02146,2014-01-01,2011-12-01
+5-QRV-57,Kordo,Traveller,white,van,company,70133878,2021-02-01,2021-02-01
+5-QVF-02,Tellan,Urban,grey,passenger car,person,P00614,2015-10-01,2008-07-01
+5-TAR-61,Saro,S1,grey,passenger car,person,P01114,2024-07-01,2024-07-01
+5-TID-40,Vanta,Arro,silver,passenger car,person,P01629,2024-06-01,2018-07-01
+5-TOZ-54,Vanta,Stella Estate,grey,passenger car,person,P01341,2024-03-01,2024-03-01
+5-TQV-88,Vanta,Civo,silver,passenger car,person,P02050,2015-08-01,2012-10-01
+5-UKX-10,Breva,Familia,red,passenger car,person,P01059,2024-03-01,2024-03-01
+5-UPB-97,Saro,S1,black,passenger car,person,P02135,2020-11-01,2008-08-01
+5-VOT-23,Vanta,Stella Estate,grey,passenger car,person,P01036,2017-06-01,2017-06-01
+50-PQT-6,Tellan,Urban,white,passenger car,person,P01785,2020-10-01,2020-06-01
+50-QNF-0,Saro,S1,grey,passenger car,person,P00861,2015-06-01,2008-09-01
+50-RER-2,Vanta,Arro,white,passenger car,person,P02448,2014-08-01,2011-07-01
+51-ALS-2,Moltz,Cargo,white,van,company,71098961,2023-04-01,2015-05-01
+51-FJI-6,Saro,S4 Hybrid,red,passenger car,person,P01196,2024-06-01,2023-09-01
+51-FON-0,Vanta,Stella Estate,silver,passenger car,person,P00279,2018-01-01,2018-01-01
+51-FUV-0,Kordo,K5,red,passenger car,person,P01989,2024-11-01,2024-11-01
+51-IHR-6,Kordo,Traveller,blue,van,company,71595740,2025-04-01,2018-08-01
+52-PBI-7,Moltz,Cargo,grey,van,company,71346261,2025-11-01,2025-11-01
+52-SUF-1,Kordo,Traveller,white,truck,company,70521509,2024-09-01,2016-10-01
+52-VRA-9,Tellan,Touring,green,passenger car,person,P01041,2021-10-01,2018-01-01
+52-XHU-7,Vanta,Stella Estate,blue,passenger car,person,P00518,2022-09-01,2022-02-01
+53-GAS-3,Vanta,Civo,green,passenger car,person,P01636,2015-10-01,2015-08-01
+53-VQV-1,Vanta,Arro,green,passenger car,person,P02153,2024-04-01,2016-10-01
+54-ADP-6,Tellan,Urban,silver,passenger car,person,P01319,2018-05-01,2018-05-01
+54-ELN-8,Kordo,K5,blue,passenger car,person,P00588,2025-08-01,2016-07-01
+55-GQR-6,Moltz,Cargo,blue,van,company,70489915,2022-02-01,2022-02-01
+55-QDZ-9,Kordo,K3,black,passenger car,person,P01553,2023-04-01,2011-03-01
+55-SQB-0,Kordo,K3,beige,passenger car,person,P01478,2022-12-01,2022-12-01
+55-VFE-8,Moltz,Cargo,grey,truck,company,70699710,2017-09-01,2013-02-01
+56-DNO-3,Tellan,Touring,white,passenger car,person,P01834,2024-03-01,2018-03-01
+56-FUL-2,Vanta,Arro,silver,passenger car,person,P01573,2020-05-01,2020-05-01
+56-JER-3,Moltz,Cargo L,blue,truck,company,72731133,2024-03-01,2024-03-01
+56-TQJ-6,Vanta,Stella Estate,black,passenger car,person,P02345,2025-10-01,2021-02-01
+57-DHO-9,Vanta,Civo,grey,passenger car,person,P02228,2017-06-01,2010-02-01
+57-KNA-3,Breva,Mini,black,passenger car,person,P00329,2024-09-01,2018-02-01
+57-NZI-7,Tellan,Urban,white,passenger car,person,P02318,2019-09-01,2012-01-01
+57-PLU-3,Tellan,Touring,white,passenger car,person,P00492,2018-05-01,2018-05-01
+57-XTQ-0,Moltz,City Van,white,truck,company,71958788,2022-12-01,2016-11-01
+58-EFX-6,Kordo,K5,silver,passenger car,person,P01977,2022-01-01,2013-10-01
+58-JEV-1,Kordo,K3,white,passenger car,person,P00287,2024-04-01,2020-06-01
+59-DVO-9,Tellan,Touring,grey,passenger car,person,P00810,2020-08-01,2020-08-01
+59-IZD-6,Kordo,K5,silver,passenger car,person,P01657,2023-05-01,2023-05-01
+59-TQN-9,Saro,S4 Hybrid,silver,passenger car,person,P00361,2018-07-01,2016-10-01
+6-AFL-67,Breva,Mini,white,passenger car,person,P01670,2020-08-01,2020-08-01
+6-ETP-22,Moltz,City Van,white,truck,company,72248674,2016-11-01,2012-01-01
+6-ETV-68,Saro,SUV 7,silver,passenger car,person,P01228,2016-09-01,2016-09-01
+6-FQF-73,Tellan,Touring,white,passenger car,person,P00001,2015-11-01,2008-01-01
+6-GOT-34,Tellan,Urban,white,passenger car,person,P01304,2018-02-01,2017-10-01
+6-HER-38,Breva,Familia,red,passenger car,person,P01698,2023-01-01,2008-02-01
+6-HOK-83,Vanta,Civo,silver,passenger car,person,P00454,2019-08-01,2019-04-01
+6-HUF-04,Kordo,Traveller,black,passenger car,person,P02325,2020-09-01,2020-09-01
+6-IBG-49,Vanta,Stella Estate,beige,passenger car,person,P00554,2017-12-01,2017-12-01
+6-IHB-63,Breva,Familia,white,passenger car,person,P00539,2021-09-01,2012-06-01
+6-INF-69,Vanta,Stella Estate,beige,passenger car,person,P01030,2020-03-01,2010-06-01
+6-ITV-04,Breva,Familia,black,passenger car,person,P00101,2024-08-01,2024-08-01
+6-JEH-55,Vanta,Stella Estate,black,passenger car,person,P01933,2017-03-01,2017-03-01
+6-JQG-87,Kordo,Traveller,white,van,company,71110112,2023-10-01,2020-06-01
+6-JQS-99,Moltz,Cargo,grey,truck,company,71664913,2021-04-01,2016-10-01
+6-LAX-14,Moltz,Cargo,white,truck,company,70361432,2022-05-01,2022-05-01
+6-LUB-36,Breva,Mini,black,passenger car,person,P02069,2014-08-01,2011-05-01
+6-NEV-34,Saro,SUV 7,black,passenger car,person,P00028,2024-06-01,2016-02-01
+6-NOD-91,Saro,S4 Hybrid,silver,passenger car,person,P01188,2024-09-01,2024-09-01
+6-NOF-46,Kordo,Traveller,grey,truck,company,70182005,2023-06-01,2020-04-01
+6-ODB-44,Saro,S4 Hybrid,black,passenger car,person,P02264,2023-05-01,2009-03-01
+6-OGD-11,Tellan,Urban,blue,passenger car,person,P00405,2024-03-01,2013-01-01
+6-ORK-02,Breva,Mini,beige,passenger car,person,P01839,2015-05-01,2010-09-01
+6-OTJ-68,Saro,S1,silver,passenger car,person,P01004,2016-12-01,2010-11-01
+6-QHP-50,Vanta,Civo,black,passenger car,person,P00696,2021-06-01,2016-01-01
+6-QJP-69,Moltz,Cargo,white,van,company,70051467,2025-11-01,2023-01-01
+6-QXT-80,Saro,SUV 7,blue,passenger car,person,P00423,2024-12-01,2018-12-01
+6-SOS-72,Vanta,Civo,beige,passenger car,person,P02310,2017-12-01,2014-02-01
+6-TQT-66,Kordo,K5,beige,passenger car,person,P01833,2024-09-01,2008-07-01
+6-UHV-38,Breva,Mini,black,passenger car,person,P01077,2024-07-01,2010-10-01
+6-UXD-92,Moltz,Cargo,white,truck,company,70698940,2025-11-01,2019-03-01
+6-UZD-67,Vanta,Arro,red,passenger car,person,P02167,2019-05-01,2019-05-01
+6-XIB-51,Moltz,City Van,white,truck,company,70388220,2019-08-01,2019-08-01
+6-XUD-08,Kordo,K5,grey,passenger car,person,P00095,2024-11-01,2018-05-01
+60-ADN-3,Vanta,Arro,blue,passenger car,person,P01110,2022-07-01,2022-07-01
+60-DOT-2,Vanta,Stella Estate,white,passenger car,person,P00689,2014-01-01,2009-05-01
+60-FED-6,Kordo,Traveller,white,van,company,70500736,2022-02-01,2015-04-01
+60-ZET-1,Vanta,Stella Estate,black,passenger car,person,P01718,2022-08-01,2011-09-01
+60-ZTO-1,Moltz,Cargo,white,truck,company,70306388,2022-07-01,2018-02-01
+61-FSE-0,Tellan,Touring,green,passenger car,person,P00642,2021-12-01,2021-12-01
+61-VVI-6,Tellan,Touring,green,passenger car,person,P01387,2021-05-01,2021-05-01
+61-ZOS-8,Moltz,Cargo L,white,van,company,71694302,2022-07-01,2020-11-01
+62-IHL-9,Kordo,K5,grey,passenger car,person,P01060,2024-01-01,2010-11-01
+62-TLO-3,Saro,S1,grey,passenger car,person,P00208,2015-03-01,2012-06-01
+62-TVE-1,Kordo,K5,silver,passenger car,person,P00249,2024-09-01,2024-09-01
+63-AXD-1,Tellan,Urban,white,passenger car,person,P01845,2025-10-01,2009-05-01
+63-JXE-3,Kordo,K3,silver,passenger car,person,P00604,2014-04-01,2012-12-01
+63-QHK-3,Vanta,Arro,white,passenger car,person,P00936,2024-06-01,2024-06-01
+63-TIS-0,Vanta,Civo,black,passenger car,person,P00779,2021-02-01,2008-02-01
+64-IRR-8,Vanta,Arro,beige,passenger car,person,P01436,2022-05-01,2013-08-01
+64-VIL-3,Vanta,Civo,black,passenger car,person,P01144,2019-04-01,2019-04-01
+65-HVI-7,Vanta,Arro,white,passenger car,person,P02286,2020-11-01,2013-10-01
+65-UPJ-7,Tellan,Urban,white,passenger car,person,P01654,2023-05-01,2014-04-01
+66-ALG-5,Vanta,Civo,silver,passenger car,person,P00201,2023-08-01,2023-08-01
+66-EGV-7,Vanta,Civo,black,passenger car,person,P01080,2017-02-01,2017-02-01
+66-LAS-9,Vanta,Arro,blue,passenger car,person,P02361,2019-11-01,2008-05-01
+66-OLR-9,Kordo,Traveller,grey,truck,company,70090919,2021-02-01,2017-09-01
+66-OSJ-5,Breva,Sport,black,passenger car,person,P01021,2017-08-01,2015-05-01
+67-HET-5,Moltz,Cargo L,white,van,company,70388220,2025-12-01,2025-12-01
+67-IHS-3,Tellan,Urban,silver,passenger car,person,P01329,2018-04-01,2013-03-01
+67-RIB-3,Kordo,K5,blue,passenger car,person,P01893,2021-02-01,2015-03-01
+68-HBA-1,Kordo,K5,white,passenger car,person,P00412,2022-02-01,2022-02-01
+68-JGA-9,Vanta,Stella Estate,white,passenger car,person,P00688,2020-04-01,2011-04-01
+68-KGI-8,Vanta,Arro,black,passenger car,person,P01257,2018-05-01,2015-05-01
+68-LPE-9,Breva,Familia,green,passenger car,person,P00933,2018-05-01,2016-06-01
+68-OJN-1,Saro,S1,black,passenger car,person,P01374,2022-11-01,2021-10-01
+68-QPB-7,Vanta,Civo,blue,passenger car,person,P00671,2018-03-01,2018-03-01
+68-VUG-7,Vanta,Arro,black,passenger car,person,P01949,2021-06-01,2021-06-01
+69-KDU-2,Vanta,Civo,silver,passenger car,person,P00773,2024-11-01,2023-03-01
+7-AFB-98,Vanta,Stella Estate,black,passenger car,person,P01448,2020-05-01,2020-05-01
+7-AKV-37,Breva,Mini,blue,passenger car,person,P01899,2022-10-01,2022-10-01
+7-ALN-24,Tellan,Touring,silver,passenger car,person,P00503,2023-05-01,2018-11-01
+7-ATL-53,Tellan,Touring,white,passenger car,person,P00596,2022-08-01,2013-06-01
+7-AZF-69,Vanta,Arro,grey,passenger car,person,P01526,2021-04-01,2008-12-01
+7-BER-48,Moltz,City Van,white,van,company,71958788,2021-12-01,2020-01-01
+7-DEL-00,Vanta,Stella Estate,silver,passenger car,person,P02284,2016-08-01,2009-02-01
+7-DOL-63,Vanta,Arro,red,passenger car,person,P01730,2016-12-01,2016-12-01
+7-DUF-40,Tellan,Touring,grey,passenger car,person,P01798,2014-09-01,2009-08-01
+7-ERX-01,Tellan,Urban,grey,passenger car,person,P00431,2018-12-01,2013-04-01
+7-ERZ-11,Saro,SUV 7,white,passenger car,person,P01465,2025-11-01,2009-10-01
+7-ETF-04,Saro,S4 Hybrid,white,passenger car,person,P01106,2025-02-01,2016-06-01
+7-ETL-04,Kordo,K3,blue,passenger car,person,P00586,2017-09-01,2017-09-01
+7-EVH-43,Kordo,K5,grey,passenger car,person,P00788,2016-06-01,2013-11-01
+7-EVZ-41,Kordo,K5,red,passenger car,person,P01683,2024-03-01,2024-03-01
+7-EZG-98,Vanta,Arro,silver,passenger car,person,P00031,2025-03-01,2011-04-01
+7-GEZ-60,Kordo,K3,beige,passenger car,person,P00156,2021-06-01,2020-06-01
+7-GIH-06,Vanta,Stella Estate,white,passenger car,person,P00752,2018-06-01,2014-04-01
+7-IBV-38,Vanta,Stella Estate,black,passenger car,person,P00690,2025-05-01,2025-05-01
+7-IGD-67,Breva,Familia,black,passenger car,person,P02130,2024-10-01,2009-03-01
+7-IHD-38,Vanta,Stella Estate,beige,passenger car,person,P00175,2020-05-01,2013-04-01
+7-IHK-83,Vanta,Stella Estate,blue,passenger car,person,P00140,2017-05-01,2017-05-01
+7-IHP-91,Vanta,Stella Estate,beige,passenger car,person,P01956,2022-05-01,2013-09-01
+7-ITL-36,Moltz,Cargo,blue,van,company,71254887,2016-06-01,2014-12-01
+7-ITX-18,Vanta,Civo,grey,passenger car,person,P01954,2025-08-01,2025-08-01
+7-IVX-18,Vanta,Stella Estate,blue,passenger car,person,P02035,2019-04-01,2017-09-01
+7-JOV-67,Vanta,Arro,grey,passenger car,person,P02117,2019-06-01,2019-06-01
+7-KAG-07,Moltz,City Van,blue,truck,company,70470824,2020-03-01,2020-03-01
+7-KOG-39,Kordo,K5,black,passenger car,person,P01337,2015-01-01,2014-01-01
+7-KQP-89,Vanta,Stella Estate,black,passenger car,person,P00715,2025-12-01,2015-09-01
+7-LAB-63,Moltz,City Van,blue,van,company,72602883,2023-04-01,2016-02-01
+7-LQK-25,Breva,Mini,white,passenger car,person,P00434,2022-05-01,2012-07-01
+7-NEB-21,Saro,S4 Hybrid,white,passenger car,person,P00062,2023-02-01,2021-01-01
+7-NQX-25,Saro,SUV 7,green,passenger car,person,P00371,2024-06-01,2020-08-01
+7-OHD-57,Vanta,Arro,white,passenger car,person,P01503,2023-03-01,2016-11-01
+7-OKK-22,Kordo,Traveller,grey,van,company,72413320,2020-08-01,2020-08-01
+7-ONF-27,Breva,Sport,silver,passenger car,person,P00387,2021-12-01,2021-12-01
+7-ORL-01,Breva,Mini,grey,passenger car,person,P00404,2017-03-01,2010-01-01
+7-OZK-92,Tellan,Urban,grey,passenger car,person,P00087,2020-05-01,2020-05-01
+7-QFT-30,Saro,S1,beige,passenger car,person,P01483,2015-02-01,2014-01-01
+7-QFX-20,Vanta,Civo,white,passenger car,person,P01524,2025-12-01,2013-03-01
+7-QNF-87,Kordo,K5,silver,passenger car,person,P00121,2021-10-01,2021-10-01
+7-RAJ-07,Kordo,Traveller,blue,van,company,72558358,2021-12-01,2021-12-01
+7-RQH-65,Tellan,Touring,red,passenger car,person,P01568,2017-11-01,2016-07-01
+7-SIZ-13,Saro,S1,silver,passenger car,person,P01598,2023-08-01,2018-05-01
+7-SUV-45,Vanta,Arro,grey,passenger car,person,P01800,2024-08-01,2023-05-01
+7-TIV-85,Vanta,Civo,green,passenger car,person,P01363,2021-08-01,2014-03-01
+7-UPL-86,Vanta,Arro,black,passenger car,person,P01677,2020-04-01,2011-06-01
+7-UST-50,Kordo,Traveller,white,van,company,72721506,2021-08-01,2021-08-01
+7-UVG-60,Kordo,Traveller,grey,passenger car,person,P01577,2022-06-01,2022-06-01
+7-UXB-56,Kordo,Traveller,silver,passenger car,person,P00724,2021-06-01,2013-10-01
+7-UZG-36,Saro,S4 Hybrid,grey,passenger car,person,P02363,2023-08-01,2010-10-01
+7-VAF-83,Kordo,Traveller,beige,passenger car,person,P01479,2025-04-01,2011-07-01
+7-VQX-62,Vanta,Civo,green,passenger car,person,P01018,2015-09-01,2015-09-01
+7-XEV-37,Vanta,Arro,red,passenger car,person,P01034,2015-07-01,2014-02-01
+7-XUR-61,Kordo,K5,green,passenger car,person,P02056,2025-02-01,2025-02-01
+7-ZEG-36,Moltz,City Van,blue,van,company,70868216,2022-11-01,2015-12-01
+7-ZQJ-78,Kordo,K5,grey,passenger car,person,P00185,2023-12-01,2022-05-01
+70-ETJ-1,Vanta,Civo,black,passenger car,person,P01105,2023-12-01,2023-12-01
+70-REZ-0,Saro,SUV 7,white,passenger car,person,P01129,2022-06-01,2019-08-01
+72-AHZ-9,Breva,Sport,beige,passenger car,person,P01783,2024-04-01,2016-10-01
+72-ELV-7,Vanta,Arro,white,passenger car,person,P02169,2022-09-01,2013-05-01
+72-EVT-6,Kordo,Traveller,grey,passenger car,person,P00704,2025-03-01,2023-02-01
+73-ISG-7,Saro,S4 Hybrid,grey,passenger car,person,P02350,2014-08-01,2012-07-01
+73-IXF-9,Vanta,Civo,grey,passenger car,person,P00058,2017-01-01,2013-04-01
+73-JFO-7,Breva,Mini,silver,passenger car,person,P01182,2023-07-01,2013-09-01
+73-PHE-7,Kordo,Traveller,white,van,company,72315153,2018-12-01,2016-01-01
+73-RHA-1,Vanta,Civo,green,passenger car,person,P01602,2022-12-01,2009-08-01
+73-ULN-3,Breva,Sport,black,passenger car,person,P02427,2025-06-01,2019-04-01
+74-BAZ-1,Kordo,K5,silver,passenger car,person,P01898,2025-04-01,2015-08-01
+74-BGQ-5,Kordo,K3,white,passenger car,person,P01863,2025-09-01,2025-09-01
+74-BSI-4,Breva,Mini,black,passenger car,person,P01376,2020-05-01,2010-06-01
+74-FQB-7,Tellan,Touring,grey,passenger car,person,P01867,2022-01-01,2017-06-01
+74-GQX-2,Breva,Familia,green,passenger car,person,P00653,2016-11-01,2011-12-01
+74-TAV-7,Tellan,Touring,grey,passenger car,person,P02478,2023-12-01,2012-02-01
+75-ERS-8,Tellan,Urban,blue,passenger car,person,P01858,2020-10-01,2015-04-01
+75-HXQ-9,Saro,SUV 7,red,passenger car,person,P01350,2018-08-01,2014-07-01
+75-IXZ-1,Kordo,Traveller,silver,passenger car,person,P01983,2025-10-01,2025-10-01
+75-UPZ-5,Saro,S1,green,passenger car,person,P01412,2025-05-01,2025-05-01
+76-BUG-6,Vanta,Arro,black,passenger car,person,P00568,2021-05-01,2019-01-01
+76-FEV-7,Vanta,Civo,green,passenger car,person,P00445,2024-05-01,2022-12-01
+76-REB-8,Kordo,Traveller,silver,passenger car,person,P01704,2025-06-01,2025-06-01
+76-SPA-6,Moltz,Cargo L,grey,van,company,72449460,2021-12-01,2021-12-01
+76-VES-2,Vanta,Arro,black,passenger car,person,P01733,2022-03-01,2008-04-01
+76-VIF-8,Breva,Familia,silver,passenger car,person,P02119,2025-09-01,2022-08-01
+77-FEL-0,Breva,Sport,silver,passenger car,person,P00700,2024-03-01,2022-10-01
+77-FFQ-3,Vanta,Civo,beige,passenger car,person,P01884,2015-02-01,2013-01-01
+77-NKQ-1,Vanta,Arro,silver,passenger car,person,P00672,2023-10-01,2014-06-01
+77-PBU-7,Vanta,Civo,white,passenger car,person,P00413,2024-03-01,2024-03-01
+77-UDZ-8,Breva,Sport,black,passenger car,person,P02442,2022-08-01,2011-06-01
+77-UJL-5,Kordo,K5,black,passenger car,person,P00170,2015-09-01,2015-09-01
+78-BJE-7,Moltz,Cargo,white,van,company,70051467,2025-03-01,2023-01-01
+78-ILN-0,Breva,Familia,white,passenger car,person,P01593,2014-10-01,2013-01-01
+78-JAH-8,Kordo,Traveller,white,passenger car,person,P00730,2025-03-01,2025-03-01
+78-KEB-7,Moltz,Cargo,white,truck,company,70876558,2024-03-01,2012-02-01
+79-JKQ-3,Kordo,K5,silver,passenger car,person,P01787,2018-07-01,2018-06-01
+79-VDE-1,Kordo,Traveller,blue,truck,company,70642753,2021-09-01,2021-09-01
+8-AGG-52,Kordo,K5,beige,passenger car,person,P01815,2023-04-01,2020-04-01
+8-AHH-71,Kordo,K3,grey,passenger car,person,P00858,2020-07-01,2012-08-01
+8-AND-33,Vanta,Arro,beige,passenger car,person,P02224,2023-12-01,2023-12-01
+8-BIZ-23,Saro,S1,beige,passenger car,person,P02342,2015-11-01,2015-11-01
+8-BUN-60,Moltz,City Van,white,van,company,71406363,2024-07-01,2024-07-01
+8-DES-43,Breva,Familia,silver,passenger car,person,P01594,2015-05-01,2014-10-01
+8-DUZ-79,Vanta,Arro,white,passenger car,person,P02037,2025-01-01,2021-09-01
+8-EDK-25,Saro,SUV 7,black,passenger car,person,P02403,2019-10-01,2011-06-01
+8-ETB-76,Tellan,Urban,black,passenger car,person,P00482,2024-08-01,2024-08-01
+8-FQH-49,Breva,Familia,silver,passenger car,person,P01404,2016-07-01,2012-03-01
+8-HAJ-41,Tellan,Urban,black,passenger car,person,P01271,2020-02-01,2010-04-01
+8-HOV-87,Vanta,Civo,white,passenger car,person,P01802,2022-04-01,2022-04-01
+8-HQG-27,Tellan,Urban,beige,passenger car,person,P01888,2020-02-01,2017-10-01
+8-IBS-81,Kordo,Traveller,green,passenger car,person,P00008,2025-07-01,2022-02-01
+8-IDP-39,Vanta,Stella Estate,red,passenger car,person,P01862,2023-06-01,2023-06-01
+8-IDX-15,Moltz,Cargo L,grey,van,company,71870104,2023-02-01,2016-03-01
+8-IFN-24,Kordo,Traveller,white,van,company,70534241,2022-07-01,2018-01-01
+8-IJD-93,Saro,S4 Hybrid,white,passenger car,person,P02338,2025-06-01,2025-06-01
+8-IKF-06,Moltz,Cargo,white,van,company,70534241,2017-12-01,2017-12-01
+8-INN-36,Vanta,Stella Estate,black,passenger car,person,P01966,2023-01-01,2020-02-01
+8-IPB-29,Vanta,Arro,red,passenger car,person,P00823,2020-08-01,2014-10-01
+8-ITV-68,Saro,SUV 7,green,passenger car,person,P02086,2023-12-01,2023-12-01
+8-JIR-01,Tellan,Urban,white,passenger car,person,P02358,2023-09-01,2009-07-01
+8-KET-13,Breva,Sport,grey,passenger car,person,P02426,2014-03-01,2012-04-01
+8-KOT-51,Saro,SUV 7,white,passenger car,person,P01009,2024-01-01,2022-04-01
+8-LAT-33,Vanta,Civo,grey,passenger car,person,P02097,2025-05-01,2015-08-01
+8-NIX-23,Tellan,Touring,silver,passenger car,person,P00609,2019-11-01,2010-08-01
+8-NUH-93,Vanta,Civo,black,passenger car,person,P01498,2024-03-01,2020-04-01
+8-NUN-98,Vanta,Stella Estate,silver,passenger car,person,P00549,2018-02-01,2011-07-01
+8-ODG-08,Tellan,Touring,silver,passenger car,person,P00450,2016-06-01,2015-11-01
+8-OKP-95,Tellan,Touring,black,passenger car,person,P02182,2024-12-01,2024-12-01
+8-OSH-78,Vanta,Arro,white,passenger car,person,P02435,2014-07-01,2013-06-01
+8-OTZ-05,Kordo,Traveller,white,van,company,70763884,2024-11-01,2023-02-01
+8-PAZ-22,Breva,Sport,beige,passenger car,person,P00624,2015-08-01,2010-01-01
+8-QLN-31,Kordo,K3,silver,passenger car,person,P00167,2020-05-01,2013-03-01
+8-RQG-05,Vanta,Civo,grey,passenger car,person,P02054,2019-01-01,2019-01-01
+8-ULX-31,Saro,S4 Hybrid,red,passenger car,person,P00015,2023-08-01,2015-08-01
+8-UNS-72,Kordo,K3,blue,passenger car,person,P02382,2025-05-01,2025-05-01
+8-VEV-51,Kordo,K5,red,passenger car,person,P01364,2014-09-01,2012-09-01
+8-VQN-11,Vanta,Arro,beige,passenger car,person,P00255,2025-06-01,2025-06-01
+8-VUX-45,Moltz,City Van,grey,van,company,71316097,2025-04-01,2024-09-01
+8-XUS-66,Moltz,Cargo,white,van,company,70579644,2020-03-01,2017-12-01
+8-ZOJ-14,Saro,S4 Hybrid,black,passenger car,person,P01361,2015-10-01,2015-10-01
+8-ZUK-56,Breva,Mini,white,passenger car,person,P01749,2022-03-01,2014-12-01
+80-DXE-1,Tellan,Touring,grey,passenger car,person,P01495,2018-12-01,2017-04-01
+80-FAG-8,Saro,SUV 7,black,passenger car,company,72794893,2025-12-09,2023-06-01
+80-SPI-9,Breva,Mini,silver,passenger car,person,P01575,2017-09-01,2013-06-01
+81-JUP-7,Saro,S4 Hybrid,blue,passenger car,person,P02231,2025-02-01,2010-09-01
+81-KLQ-9,Breva,Sport,blue,passenger car,person,P01000,2025-01-01,2024-03-01
+81-SNU-9,Breva,Familia,grey,passenger car,person,P01913,2021-07-01,2021-07-01
+82-ARS-9,Saro,SUV 7,grey,passenger car,person,P00879,2020-07-01,2013-03-01
+82-JZI-9,Vanta,Stella Estate,black,passenger car,person,P00714,2015-06-01,2015-06-01
+82-KTQ-6,Vanta,Stella Estate,silver,passenger car,person,P01786,2022-04-01,2014-11-01
+82-PTE-3,Kordo,Traveller,black,passenger car,person,P02044,2015-12-01,2010-01-01
+82-QJR-1,Vanta,Arro,silver,passenger car,person,P01993,2017-08-01,2016-09-01
+82-XPI-8,Breva,Mini,silver,passenger car,person,P01854,2016-10-01,2016-10-01
+83-BLO-7,Saro,SUV 7,grey,passenger car,person,P02138,2019-10-01,2017-06-01
+83-IHH-1,Breva,Familia,green,passenger car,person,P02157,2018-10-01,2018-10-01
+83-UJX-1,Saro,S1,blue,passenger car,person,P01674,2014-02-01,2012-02-01
+84-GUN-9,Kordo,Traveller,white,van,company,72227566,2016-12-01,2016-01-01
+85-HRI-0,Breva,Mini,blue,passenger car,person,P01776,2022-10-01,2015-09-01
+85-QGV-9,Tellan,Touring,black,passenger car,person,P01492,2018-04-01,2008-12-01
+86-KDI-7,Breva,Mini,green,passenger car,person,P01477,2025-06-01,2021-01-01
+86-PVQ-8,Vanta,Stella Estate,white,passenger car,person,P01622,2024-08-01,2024-08-01
+86-VRA-3,Moltz,Cargo,blue,truck,company,71583710,2020-10-01,2013-03-01
+87-DRU-9,Vanta,Civo,grey,passenger car,person,P00630,2024-07-01,2024-07-01
+87-HAV-2,Breva,Sport,black,passenger car,person,P01588,2024-01-01,2011-08-01
+87-NZA-0,Vanta,Arro,beige,passenger car,person,P00644,2016-04-01,2016-04-01
+88-BIX-1,Tellan,Urban,grey,passenger car,person,P00550,2015-01-01,2008-07-01
+88-JKO-8,Saro,S4 Hybrid,black,passenger car,person,P01777,2023-09-01,2023-09-01
+88-XVU-9,Saro,S4 Hybrid,white,passenger car,person,P01394,2015-06-01,2013-05-01
+89-ATN-7,Vanta,Arro,white,passenger car,person,P00092,2019-09-01,2012-01-01
+89-EJZ-2,Vanta,Stella Estate,silver,passenger car,person,P00171,2023-04-01,2011-04-01
+89-RXO-8,Moltz,City Van,white,van,company,70500736,2019-09-01,2019-09-01
+89-TBU-8,Kordo,K3,white,passenger car,person,P01217,2018-06-01,2011-08-01
+89-ULF-4,Moltz,City Van,white,van,company,72197181,2020-03-01,2017-04-01
+9-AGB-52,Saro,SUV 7,grey,passenger car,person,P01813,2023-02-01,2016-09-01
+9-ANV-23,Breva,Mini,silver,passenger car,person,P00740,2023-06-01,2023-06-01
+9-AVL-75,Breva,Mini,green,passenger car,person,P00291,2024-03-01,2011-08-01
+9-BIL-87,Moltz,Cargo,blue,van,company,71382318,2022-03-01,2017-03-01
+9-BOR-52,Moltz,Cargo,white,van,company,72113963,2017-03-01,2017-03-01
+9-DOF-04,Vanta,Arro,blue,passenger car,person,P00907,2022-12-01,2022-12-01
+9-DON-93,Breva,Familia,grey,passenger car,person,P00818,2024-10-01,2008-07-01
+9-DQZ-84,Kordo,K3,beige,passenger car,person,P02084,2016-04-01,2012-10-01
+9-EHF-98,Moltz,Cargo L,grey,van,company,71327451,2025-11-01,2022-09-01
+9-EPR-30,Saro,SUV 7,silver,passenger car,person,P00365,2017-07-01,2014-06-01
+9-FUS-82,Kordo,Traveller,white,van,company,70291412,2021-08-01,2021-08-01
+9-FUZ-78,Vanta,Civo,silver,passenger car,person,P00090,2021-01-01,2008-07-01
+9-GAN-59,Breva,Familia,grey,passenger car,person,P02212,2017-11-01,2009-08-01
+9-GEH-01,Saro,SUV 7,white,passenger car,person,P01601,2016-08-01,2016-08-01
+9-HIG-79,Breva,Mini,blue,passenger car,person,P01134,2015-07-01,2011-03-01
+9-IDJ-15,Kordo,Traveller,grey,van,company,72503564,2025-07-01,2025-07-01
+9-JEK-42,Vanta,Civo,green,passenger car,person,P01137,2022-05-01,2018-07-01
+9-KEK-69,Vanta,Stella Estate,white,passenger car,person,P02372,2018-06-01,2009-10-01
+9-KIF-43,Breva,Mini,grey,passenger car,person,P01223,2024-06-01,2024-06-01
+9-LAF-74,Kordo,K3,grey,passenger car,person,P02134,2023-07-01,2023-07-01
+9-LEK-52,Saro,SUV 7,black,passenger car,person,P00928,2022-08-01,2019-05-01
+9-LQX-82,Vanta,Civo,blue,passenger car,person,P01229,2022-12-01,2016-07-01
+9-NQJ-27,Kordo,Traveller,blue,truck,company,71553455,2019-02-01,2018-03-01
+9-OLF-61,Vanta,Stella Estate,green,passenger car,person,P00884,2017-01-01,2015-04-01
+9-OND-35,Tellan,Touring,red,passenger car,person,P02419,2024-07-01,2024-07-01
+9-OTH-99,Saro,SUV 7,white,passenger car,person,P00668,2024-09-01,2024-09-01
+9-POX-91,Vanta,Arro,silver,passenger car,person,P00932,2022-02-01,2014-08-01
+9-QDB-16,Vanta,Stella Estate,black,passenger car,person,P00354,2019-06-01,2016-07-01
+9-QDJ-83,Vanta,Arro,black,passenger car,person,P00458,2016-05-01,2013-10-01
+9-ROF-37,Vanta,Stella Estate,silver,passenger car,person,P00019,2017-05-01,2011-11-01
+9-TAV-07,Vanta,Stella Estate,grey,passenger car,person,P00948,2021-12-01,2009-08-01
+9-TER-75,Moltz,Cargo,blue,truck,company,71854991,2022-07-01,2021-06-01
+9-TEV-51,Breva,Familia,silver,passenger car,person,P02209,2019-04-01,2016-04-01
+9-TOB-94,Tellan,Touring,green,passenger car,person,P00436,2019-04-01,2019-04-01
+9-TUN-12,Kordo,K5,red,passenger car,person,P01736,2025-07-01,2019-05-01
+9-UDB-44,Vanta,Arro,green,passenger car,person,P00253,2023-10-01,2015-09-01
+9-UGZ-50,Vanta,Arro,silver,passenger car,person,P01268,2023-11-01,2017-07-01
+9-UJJ-98,Kordo,Traveller,blue,passenger car,person,P01687,2022-11-01,2022-11-01
+9-ZEH-65,Saro,SUV 7,white,passenger car,person,P01440,2016-12-01,2013-06-01
+90-FKU-4,Breva,Sport,white,passenger car,person,P00135,2023-06-01,2020-09-01
+90-IZD-0,Kordo,K5,black,passenger car,person,P01925,2020-01-01,2019-10-01
+90-KLQ-2,Vanta,Civo,beige,passenger car,person,P00871,2024-02-01,2024-02-01
+91-AHT-9,Vanta,Civo,beige,passenger car,person,P01382,2024-07-01,2012-05-01
+91-FUN-4,Breva,Familia,beige,passenger car,person,P00765,2018-07-01,2017-03-01
+91-KOB-0,Breva,Sport,blue,passenger car,person,P01499,2022-06-01,2015-03-01
+91-OZG-1,Vanta,Arro,silver,passenger car,person,P00081,2019-10-01,2010-09-01
+91-SPQ-7,Breva,Mini,black,passenger car,person,P00230,2023-07-01,2023-07-01
+91-VNQ-4,Saro,S1,white,passenger car,person,P00317,2024-06-01,2020-11-01
+92-AVS-6,Breva,Familia,beige,passenger car,person,P00921,2025-12-01,2025-12-01
+92-DEF-8,Saro,S4 Hybrid,grey,passenger car,person,P01640,2018-12-01,2018-12-01
+92-DIX-0,Vanta,Arro,white,passenger car,person,P00012,2019-11-01,2013-12-01
+92-KOT-0,Tellan,Urban,black,passenger car,person,P02395,2021-02-01,2013-02-01
+92-UFF-3,Vanta,Arro,black,passenger car,person,P01626,2022-08-01,2017-04-01
+93-BFI-6,Saro,S4 Hybrid,beige,passenger car,person,P01482,2024-09-01,2024-09-01
+93-EPP-6,Vanta,Civo,grey,passenger car,person,P00362,2020-06-01,2020-06-01
+93-HHU-3,Vanta,Stella Estate,beige,passenger car,person,P00785,2023-02-01,2012-07-01
+93-OVP-4,Moltz,Cargo,white,van,company,71753375,2024-10-01,2018-10-01
+93-ZVA-3,Tellan,Urban,red,passenger car,person,P02436,2022-06-01,2022-06-01
+94-DXQ-7,Moltz,Cargo L,white,van,company,71346195,2022-03-01,2013-10-01
+94-ERK-3,Moltz,Cargo L,white,truck,company,70500736,2022-02-01,2022-02-01
+94-OVS-9,Moltz,Cargo,white,van,company,70051467,2024-07-01,2023-01-01
+94-UBS-2,Saro,SUV 7,white,passenger car,person,P00294,2024-02-01,2010-10-01
+95-IFH-9,Saro,SUV 7,black,passenger car,person,P00650,2017-06-01,2009-05-01
+95-RDU-5,Vanta,Civo,grey,passenger car,person,P01900,2020-02-01,2020-02-01
+95-SDQ-4,Vanta,Stella Estate,grey,passenger car,person,P01092,2024-08-01,2024-08-01
+95-SQV-1,Vanta,Arro,white,passenger car,person,P01003,2022-06-01,2016-03-01
+96-AGX-3,Moltz,City Van,white,van,company,71366256,2024-05-01,2024-05-01
+97-IPJ-5,Breva,Mini,black,passenger car,person,P02299,2025-11-01,2025-11-01
+97-LEP-8,Breva,Sport,black,passenger car,person,P00367,2022-01-01,2022-01-01
+97-NQL-4,Vanta,Stella Estate,green,passenger car,person,P01497,2025-08-01,2025-08-01
+97-QRJ-6,Vanta,Civo,black,passenger car,person,P00906,2015-03-01,2011-11-01
+98-AZP-8,Moltz,Cargo,white,van,company,70470824,2022-11-01,2022-11-01
+98-HDQ-1,Vanta,Arro,beige,passenger car,person,P01828,2021-01-01,2012-12-01
+98-HHI-4,Kordo,Traveller,white,truck,company,71768188,2024-12-01,2014-04-01
+99-RHI-7,Kordo,Traveller,blue,truck,company,71440049,2017-09-01,2014-03-01
+99-ZFA-9,Tellan,Touring,green,passenger car,person,P00923,2023-07-01,2012-03-01
+A-162-RF,Vanta,Stella Estate,blue,passenger car,person,P00702,2017-12-01,2013-05-01
+A-223-PB,Tellan,Touring,beige,passenger car,person,P02159,2024-07-01,2014-07-01
+A-269-DH,Breva,Sport,green,passenger car,person,P02024,2021-09-01,2010-12-01
+A-433-HB,Saro,SUV 7,silver,passenger car,person,P01170,2025-07-01,2010-04-01
+A-500-LS,Saro,S1,white,passenger car,person,P01298,2023-04-01,2019-06-01
+A-512-BZ,Breva,Sport,white,passenger car,person,P01822,2019-09-01,2019-09-01
+A-512-GP,Saro,SUV 7,beige,passenger car,person,P01570,2018-01-01,2018-01-01
+A-533-LL,Breva,Sport,grey,passenger car,person,P00991,2019-06-01,2010-10-01
+A-605-KH,Kordo,K5,grey,passenger car,person,P00464,2022-04-01,2022-04-01
+A-704-PP,Vanta,Stella Estate,silver,passenger car,person,P00066,2025-12-01,2023-11-01
+A-855-XX,Vanta,Arro,silver,passenger car,person,P02142,2021-05-01,2013-12-01
+A-936-VG,Saro,S1,beige,passenger car,person,P02073,2016-01-01,2016-01-01
+AB-379-B,Moltz,City Van,white,truck,company,72218723,2024-02-01,2016-02-01
+AB-436-L,Tellan,Touring,blue,passenger car,person,P01236,2015-04-01,2015-04-01
+AB-573-S,Moltz,City Van,white,van,company,70557114,2017-06-01,2013-02-01
+AB-800-V,Vanta,Arro,grey,passenger car,person,P01987,2019-11-01,2009-11-01
+AD-203-Z,Saro,SUV 7,silver,passenger car,person,P00929,2024-01-01,2012-07-01
+AD-255-K,Vanta,Civo,green,passenger car,person,P02127,2014-08-01,2014-08-01
+AD-283-T,Kordo,Traveller,white,van,company,72023104,2024-08-01,2024-08-01
+AD-405-G,Saro,S1,beige,passenger car,person,P00980,2019-06-01,2012-06-01
+AD-937-V,Vanta,Arro,red,passenger car,person,P00110,2018-05-01,2018-05-01
+AD-940-L,Saro,SUV 7,blue,passenger car,person,P02483,2020-05-01,2020-05-01
+AF-871-D,Saro,SUV 7,grey,passenger car,person,P01745,2025-12-01,2017-08-01
+AH-453-F,Moltz,City Van,white,truck,company,70388220,2024-09-01,2019-02-01
+AH-854-G,Moltz,Cargo L,blue,van,company,70947167,2019-11-01,2016-08-01
+AK-658-V,Saro,SUV 7,red,passenger car,person,P00809,2022-07-01,2015-01-01
+AK-903-L,Kordo,Traveller,white,truck,company,70699710,2020-09-01,2020-09-01
+AL-897-L,Tellan,Touring,white,passenger car,person,P01585,2014-08-01,2011-02-01
+AP-202-Z,Kordo,K3,grey,passenger car,person,P00336,2021-05-01,2010-01-01
+AR-471-K,Saro,S4 Hybrid,black,passenger car,person,P00843,2014-08-01,2009-04-01
+AT-586-V,Moltz,City Van,grey,van,company,72023104,2020-04-01,2013-09-01
+AT-828-H,Vanta,Arro,grey,passenger car,person,P02238,2019-12-01,2010-06-01
+AZ-361-X,Vanta,Civo,grey,passenger car,person,P01082,2022-01-01,2010-01-01
+AZ-652-K,Breva,Mini,silver,passenger car,person,P00560,2020-09-01,2015-04-01
+AZ-821-B,Saro,S4 Hybrid,white,passenger car,person,P01415,2020-11-01,2009-09-01
+AZ-983-D,Moltz,Cargo L,grey,van,company,71517835,2019-08-01,2019-08-01
+B-002-AH,Vanta,Stella Estate,green,passenger car,person,P01266,2023-01-01,2012-07-01
+B-147-HO,Kordo,K5,blue,passenger car,person,P02133,2022-09-01,2018-12-01
+B-276-BO,Vanta,Arro,black,passenger car,person,P01166,2017-03-01,2017-03-01
+B-304-XO,Tellan,Urban,silver,passenger car,person,P00225,2025-10-01,2025-10-01
+B-546-VI,Breva,Familia,green,passenger car,person,P01117,2015-10-01,2014-10-01
+B-555-UN,Vanta,Arro,silver,passenger car,person,P02172,2022-11-01,2022-11-01
+B-610-AP,Kordo,K5,grey,passenger car,person,P02354,2025-09-01,2025-09-01
+B-629-NA,Vanta,Stella Estate,silver,passenger car,person,P01091,2022-12-01,2018-03-01
+B-631-OZ,Vanta,Stella Estate,white,passenger car,person,P01413,2021-05-01,2012-10-01
+B-642-UV,Vanta,Arro,grey,passenger car,person,P01561,2020-03-01,2009-01-01
+B-727-UB,Moltz,Cargo L,grey,van,company,72282228,2019-06-01,2012-08-01
+B-729-IJ,Vanta,Arro,black,passenger car,person,P02391,2024-04-01,2017-11-01
+B-743-PA,Moltz,Cargo,grey,truck,company,71558764,2024-03-01,2024-03-01
+B-791-LU,Breva,Familia,white,passenger car,person,P01372,2022-01-01,2017-12-01
+B-830-DQ,Vanta,Stella Estate,silver,passenger car,person,P00732,2015-06-01,2015-06-01
+B-880-EF,Tellan,Touring,blue,passenger car,person,P01663,2015-09-01,2011-06-01
+B-906-FQ,Vanta,Stella Estate,silver,passenger car,person,P00657,2021-04-01,2021-04-01
+BA-009-F,Vanta,Stella Estate,grey,passenger car,person,P02104,2018-09-01,2018-09-01
+BB-988-O,Breva,Sport,grey,passenger car,person,P01886,2023-10-01,2014-12-01
+BE-930-F,Breva,Mini,grey,passenger car,person,P01120,2023-08-01,2019-10-01
+BG-851-Q,Saro,S4 Hybrid,silver,passenger car,person,P02087,2023-08-01,2023-08-01
+BI-936-P,Vanta,Stella Estate,beige,passenger car,person,P02038,2017-11-01,2015-10-01
+BJ-013-O,Vanta,Stella Estate,silver,passenger car,person,P00344,2025-05-01,2025-05-01
+BL-186-O,Tellan,Urban,silver,passenger car,person,P00993,2025-07-01,2025-07-01
+BN-440-E,Kordo,Traveller,blue,van,company,70099106,2022-09-01,2013-12-01
+BN-727-O,Kordo,K5,white,passenger car,person,P00288,2021-11-01,2018-08-01
+BO-746-F,Moltz,Cargo L,white,truck,company,70740231,2025-12-01,2025-12-01
+BP-302-E,Saro,S4 Hybrid,silver,passenger car,person,P02243,2018-11-01,2011-08-01
+BP-906-I,Moltz,Cargo,white,truck,company,70291412,2023-09-01,2014-05-01
+BT-491-U,Vanta,Stella Estate,grey,passenger car,person,P00389,2020-07-01,2012-08-01
+BT-544-U,Vanta,Stella Estate,grey,passenger car,person,P01079,2021-02-01,2011-07-01
+BU-202-N,Moltz,Cargo L,blue,truck,company,71882020,2021-06-01,2020-08-01
+BU-805-K,Saro,S4 Hybrid,blue,passenger car,person,P01496,2018-06-01,2014-09-01
+BV-429-U,Vanta,Stella Estate,white,passenger car,person,P01544,2025-08-01,2018-05-01
+BX-179-E,Saro,S1,silver,passenger car,person,P00597,2025-05-01,2025-05-01
+D-035-AJ,Moltz,City Van,white,truck,company,71147484,2025-02-01,2014-11-01
+D-089-KU,Tellan,Touring,red,passenger car,person,P01912,2025-07-01,2011-03-01
+D-117-GA,Vanta,Arro,grey,passenger car,person,P01791,2018-01-01,2008-12-01
+D-294-ET,Saro,S1,blue,passenger car,person,P01481,2021-05-01,2019-03-01
+D-356-DO,Moltz,City Van,white,truck,company,72211105,2023-08-01,2016-04-01
+D-374-UK,Saro,S1,green,passenger car,person,P00870,2022-11-01,2010-01-01
+D-551-IL,Vanta,Stella Estate,black,passenger car,person,P00892,2022-10-01,2020-03-01
+D-554-SQ,Kordo,K5,grey,passenger car,person,P00373,2021-06-01,2008-12-01
+D-577-QR,Vanta,Civo,black,passenger car,person,P01220,2025-08-01,2009-12-01
+D-665-ZA,Saro,SUV 7,black,passenger car,person,P01619,2022-09-01,2017-02-01
+D-825-XI,Breva,Familia,grey,passenger car,person,P02314,2015-07-01,2015-07-01
+D-926-XI,Breva,Mini,silver,passenger car,person,P02464,2022-09-01,2019-07-01
+D-936-UL,Saro,SUV 7,silver,passenger car,person,P00166,2021-12-01,2014-03-01
+D-988-VO,Saro,SUV 7,green,passenger car,person,P02466,2017-06-01,2011-08-01
+DA-820-L,Vanta,Arro,grey,passenger car,person,P01538,2024-08-01,2016-03-01
+DB-011-A,Breva,Familia,silver,passenger car,person,P01934,2021-12-01,2021-10-01
+DB-313-A,Kordo,Traveller,blue,van,company,70740231,2020-01-01,2017-08-01
+DB-753-E,Vanta,Stella Estate,green,passenger car,person,P01418,2023-01-01,2023-01-01
+DD-049-O,Moltz,City Van,white,van,company,71271994,2022-06-01,2022-06-01
+DD-347-I,Vanta,Civo,white,passenger car,person,P00706,2022-10-01,2015-04-01
+DE-246-P,Moltz,City Van,blue,van,company,70622850,2024-03-01,2024-03-01
+DG-873-I,Moltz,Cargo,white,van,company,72650771,2019-08-01,2017-04-01
+DI-843-J,Saro,SUV 7,grey,passenger car,person,P00484,2021-10-01,2021-10-01
+DO-153-N,Vanta,Civo,black,passenger car,person,P01142,2023-10-01,2023-10-01
+DO-419-V,Saro,S1,grey,passenger car,person,P01731,2025-07-01,2022-03-01
+DO-670-R,Vanta,Civo,grey,passenger car,person,P01251,2021-03-01,2016-03-01
+DO-704-J,Vanta,Stella Estate,white,passenger car,person,P00817,2016-06-01,2015-10-01
+DR-445-E,Kordo,Traveller,grey,van,company,72667304,2016-12-01,2013-11-01
+DR-601-U,Vanta,Civo,white,passenger car,person,P02197,2015-06-01,2014-01-01
+DS-091-U,Vanta,Stella Estate,grey,passenger car,person,P02300,2024-08-01,2010-01-01
+DT-953-U,Kordo,Traveller,white,van,company,71098184,2016-03-01,2013-11-01
+DU-199-Z,Moltz,Cargo L,white,van,company,70090919,2018-09-01,2018-09-01
+DV-758-O,Vanta,Stella Estate,grey,passenger car,person,P02180,2025-05-01,2014-08-01
+DX-041-O,Moltz,Cargo L,blue,van,company,71373721,2021-06-01,2021-06-01
+DZ-829-O,Kordo,K3,green,passenger car,person,P00303,2023-05-01,2023-05-01
+E-131-RT,Vanta,Arro,beige,passenger car,person,P01476,2018-09-01,2016-08-01
+E-202-TL,Vanta,Arro,green,passenger car,person,P02462,2023-04-01,2015-06-01
+E-211-BN,Moltz,Cargo L,grey,truck,company,71954204,2023-07-01,2023-07-01
+E-222-FK,Tellan,Urban,black,passenger car,person,P00275,2019-04-01,2008-09-01
+E-228-XT,Tellan,Touring,white,passenger car,person,P01861,2020-12-01,2014-03-01
+E-264-JH,Vanta,Stella Estate,grey,passenger car,person,P00794,2023-11-01,2023-11-01
+E-283-BX,Kordo,K5,silver,passenger car,person,P00289,2019-05-01,2014-07-01
+E-341-ZP,Moltz,Cargo L,grey,van,company,70785126,2019-08-01,2014-03-01
+E-368-TL,Vanta,Civo,silver,passenger car,person,P01062,2014-10-01,2012-04-01
+E-454-NJ,Saro,SUV 7,black,passenger car,person,P01583,2025-08-01,2025-08-01
+E-486-JJ,Moltz,Cargo L,blue,van,company,72114351,2024-11-01,2024-02-01
+E-489-KN,Kordo,Traveller,silver,passenger car,person,P00631,2016-05-01,2016-05-01
+E-519-DX,Vanta,Arro,green,passenger car,person,P00881,2015-12-01,2015-12-01
+E-605-JK,Saro,S1,white,passenger car,person,P00896,2017-08-01,2017-08-01
+E-666-KX,Vanta,Arro,white,passenger car,person,P00169,2025-07-01,2025-07-01
+E-706-VB,Tellan,Urban,grey,passenger car,person,P00315,2022-05-01,2022-05-01
+E-720-GB,Kordo,K3,blue,passenger car,person,P00299,2021-02-01,2015-10-01
+E-747-DS,Moltz,Cargo L,blue,van,company,71192246,2018-09-01,2015-01-01
+E-763-RS,Saro,SUV 7,beige,passenger car,person,P01102,2024-05-01,2016-02-01
+E-821-NK,Tellan,Urban,silver,passenger car,person,P00360,2022-04-01,2012-07-01
+E-846-ZK,Vanta,Stella Estate,green,passenger car,person,P00134,2022-06-01,2012-10-01
+E-920-HB,Kordo,Traveller,green,passenger car,person,P02399,2019-10-01,2016-11-01
+E-937-NB,Saro,S1,beige,passenger car,person,P00529,2023-12-01,2009-08-01
+E-981-FX,Vanta,Stella Estate,white,passenger car,person,P00981,2018-08-01,2018-08-01
+EB-768-H,Moltz,City Van,grey,van,company,71346195,2025-01-01,2022-02-01
+EB-806-F,Vanta,Stella Estate,grey,passenger car,person,P02479,2024-02-01,2024-02-01
+EB-983-G,Tellan,Touring,silver,passenger car,person,P00067,2023-03-01,2023-03-01
+ED-149-D,Vanta,Civo,grey,passenger car,person,P01288,2022-03-01,2022-03-01
+EF-225-P,Tellan,Touring,black,passenger car,person,P01962,2015-09-01,2014-02-01
+EJ-052-N,Moltz,City Van,blue,van,company,70365095,2018-07-01,2018-07-01
+EK-892-B,Vanta,Civo,grey,passenger car,person,P01446,2016-12-01,2014-04-01
+EN-897-F,Kordo,Traveller,blue,van,company,71882020,2023-09-01,2015-02-01
+EP-186-J,Moltz,Cargo,grey,van,company,70885622,2025-09-01,2016-03-01
+EP-433-J,Moltz,City Van,blue,truck,company,70511023,2022-11-01,2021-05-01
+EP-808-G,Vanta,Arro,black,passenger car,person,P02154,2020-10-01,2020-10-01
+ES-209-T,Tellan,Touring,silver,passenger car,person,P01063,2018-12-01,2018-12-01
+ES-254-J,Tellan,Touring,silver,passenger car,person,P00581,2019-08-01,2019-08-01
+ES-373-X,Breva,Sport,blue,passenger car,person,P02305,2019-10-01,2012-01-01
+ES-438-N,Kordo,K5,silver,passenger car,person,P01995,2019-08-01,2019-06-01
+ES-625-N,Vanta,Stella Estate,silver,passenger car,person,P02457,2024-01-01,2021-06-01
+ES-733-L,Breva,Sport,grey,passenger car,person,P01464,2020-02-01,2020-02-01
+ET-212-P,Vanta,Stella Estate,red,passenger car,person,P01212,2022-10-01,2022-10-01
+ET-307-F,Kordo,K3,white,passenger car,person,P00202,2019-03-01,2015-06-01
+EX-555-Z,Moltz,Cargo,blue,van,company,71346261,2024-08-01,2019-04-01
+EZ-145-X,Saro,S4 Hybrid,silver,passenger car,person,P00369,2023-03-01,2023-03-01
+F-045-OB,Saro,S1,grey,passenger car,person,P01551,2024-06-01,2015-11-01
+F-054-ZU,Kordo,Traveller,grey,van,company,71316097,2024-10-01,2024-05-01
+F-159-EJ,Breva,Familia,green,passenger car,person,P02340,2025-11-01,2015-05-01
+F-194-FO,Vanta,Arro,red,passenger car,person,P01381,2022-09-01,2011-04-01
+F-209-FI,Saro,SUV 7,black,passenger car,person,P00825,2019-01-01,2009-12-01
+F-219-IT,Tellan,Touring,green,passenger car,person,P01516,2017-10-01,2015-12-01
+F-373-ZE,Tellan,Touring,black,passenger car,person,P01647,2024-07-01,2016-01-01
+F-387-QT,Kordo,Traveller,white,truck,company,72699532,2025-04-01,2013-12-01
+F-449-JQ,Moltz,City Van,white,truck,company,71765990,2024-10-01,2016-01-01
+F-595-QR,Moltz,City Van,white,van,company,70637572,2021-12-01,2021-11-01
+F-608-FO,Vanta,Stella Estate,white,passenger car,person,P00280,2025-08-01,2020-02-01
+F-669-US,Vanta,Civo,black,passenger car,person,P01747,2017-11-01,2009-06-01
+F-690-BQ,Vanta,Stella Estate,grey,passenger car,person,P00542,2025-09-01,2025-09-01
+F-695-OF,Saro,SUV 7,grey,passenger car,person,P01419,2025-12-01,2009-10-01
+F-720-IF,Moltz,Cargo L,white,van,company,70642753,2023-12-01,2014-09-01
+F-791-SQ,Kordo,Traveller,blue,truck,company,70489915,2021-07-01,2021-07-01
+F-845-AT,Vanta,Civo,grey,passenger car,person,P01748,2017-11-01,2015-08-01
+F-954-GA,Moltz,City Van,blue,van,company,72548929,2019-11-01,2015-02-01
+FA-174-F,Vanta,Civo,black,passenger car,person,P01847,2021-08-01,2021-08-01
+FA-769-F,Vanta,Civo,silver,passenger car,person,P01081,2023-05-01,2011-04-01
+FD-904-Q,Kordo,K5,black,passenger car,person,P01157,2024-04-01,2013-03-01
+FE-075-D,Vanta,Civo,white,passenger car,person,P00375,2020-01-01,2020-01-01
+FF-445-A,Kordo,Traveller,blue,passenger car,person,P01734,2020-02-01,2018-04-01
+FG-225-O,Vanta,Arro,black,passenger car,person,P01970,2021-01-01,2021-01-01
+FG-426-E,Kordo,Traveller,silver,passenger car,person,P00241,2022-04-01,2021-06-01
+FH-011-E,Vanta,Civo,red,passenger car,person,P01006,2024-11-01,2024-11-01
+FI-835-X,Kordo,K5,silver,passenger car,person,P02248,2018-02-01,2017-02-01
+FL-352-A,Tellan,Touring,silver,passenger car,person,P00790,2020-03-01,2009-05-01
+FL-765-O,Saro,S4 Hybrid,black,passenger car,person,P00078,2023-10-01,2008-02-01
+FL-996-Q,Breva,Familia,blue,passenger car,person,P00615,2022-03-01,2022-03-01
+FO-049-B,Vanta,Civo,beige,passenger car,person,P01017,2023-12-01,2023-12-01
+FO-186-J,Kordo,K3,grey,passenger car,person,P00699,2024-08-01,2021-06-01
+FO-465-N,Kordo,K3,silver,passenger car,person,P02357,2024-10-01,2014-08-01
+FQ-436-T,Vanta,Stella Estate,blue,passenger car,person,P02251,2016-09-01,2012-10-01
+FU-177-D,Vanta,Civo,black,passenger car,person,P02313,2020-02-01,2010-02-01
+FU-787-S,Saro,S1,black,passenger car,person,P00195,2024-03-01,2012-11-01
+FX-556-Q,Kordo,K5,silver,passenger car,person,P01817,2018-11-01,2011-06-01
+G-036-UV,Tellan,Touring,grey,passenger car,person,P02362,2021-01-01,2008-04-01
+G-158-ET,Breva,Sport,white,passenger car,person,P01405,2025-11-01,2017-11-01
+G-284-JO,Saro,S4 Hybrid,green,passenger car,person,P01615,2024-07-01,2024-07-01
+G-341-HI,Moltz,City Van,white,van,company,72558358,2020-05-01,2020-05-01
+G-390-AN,Vanta,Stella Estate,green,passenger car,person,P02017,2024-11-01,2024-11-01
+G-451-SO,Tellan,Touring,grey,passenger car,person,P00734,2021-05-01,2010-11-01
+G-456-AZ,Moltz,Cargo L,white,van,company,70511023,2024-12-01,2020-12-01
+G-462-IF,Kordo,Traveller,green,passenger car,person,P01940,2014-12-01,2012-07-01
+G-466-SQ,Kordo,Traveller,silver,passenger car,person,P00880,2021-01-01,2014-09-01
+G-487-FO,Tellan,Urban,silver,passenger car,person,P02136,2016-08-01,2014-04-01
+G-498-HA,Vanta,Civo,black,passenger car,person,P02124,2020-05-01,2020-05-01
+G-510-GE,Vanta,Arro,silver,passenger car,person,P02398,2017-08-01,2012-10-01
+G-589-AF,Kordo,K5,black,passenger car,person,P02103,2024-04-01,2022-10-01
+G-609-AP,Breva,Familia,red,passenger car,person,P00165,2020-02-01,2020-02-01
+G-679-QH,Tellan,Urban,grey,passenger car,person,P01885,2018-11-01,2010-03-01
+G-805-PO,Tellan,Touring,black,passenger car,person,P01887,2022-06-01,2011-02-01
+G-822-UD,Breva,Mini,red,passenger car,person,P01052,2018-02-01,2018-02-01
+G-885-NE,Tellan,Urban,beige,passenger car,person,P02066,2024-06-01,2022-06-01
+G-896-IX,Tellan,Touring,black,passenger car,person,P00804,2022-07-01,2022-07-01
+G-943-OB,Moltz,Cargo,blue,truck,company,71870104,2021-03-01,2013-05-01
+G-946-DA,Saro,SUV 7,grey,passenger car,person,P00238,2022-12-01,2022-05-01
+G-960-JU,Kordo,K3,white,passenger car,person,P01201,2021-11-01,2018-10-01
+GA-253-N,Tellan,Urban,grey,passenger car,person,P00425,2015-12-01,2010-07-01
+GE-718-N,Moltz,Cargo L,white,van,company,71402158,2022-07-01,2013-05-01
+GE-875-T,Tellan,Touring,grey,passenger car,person,P02440,2015-12-01,2013-03-01
+GE-899-L,Saro,SUV 7,silver,passenger car,person,P00961,2025-06-01,2008-11-01
+GF-182-I,Breva,Familia,black,passenger car,person,P00442,2021-08-01,2014-09-01
+GI-679-Z,Breva,Mini,grey,passenger car,person,P00514,2020-03-01,2016-02-01
+GI-884-T,Vanta,Arro,black,passenger car,person,P00954,2025-08-01,2025-08-01
+GJ-220-I,Kordo,K5,grey,passenger car,person,P00796,2018-10-01,2012-04-01
+GJ-354-O,Moltz,City Van,white,truck,company,71433573,2016-12-01,2016-09-01
+GJ-375-O,Vanta,Arro,white,passenger car,person,P02316,2024-07-01,2020-01-01
+GL-164-A,Breva,Mini,red,passenger car,person,P00510,2016-05-01,2010-08-01
+GN-051-Q,Kordo,K3,red,passenger car,person,P01707,2017-10-01,2017-06-01
+GN-335-I,Vanta,Stella Estate,grey,passenger car,person,P01717,2023-01-01,2016-03-01
+GO-408-D,Kordo,K3,white,passenger car,person,P02275,2024-04-01,2024-04-01
+GQ-512-X,Moltz,Cargo L,white,van,company,70124536,2024-11-01,2015-05-01
+GQ-857-B,Vanta,Stella Estate,white,passenger car,person,P00551,2018-02-01,2018-02-01
+GS-850-O,Kordo,K3,beige,passenger car,person,P00349,2025-08-01,2016-12-01
+GT-548-I,Kordo,Traveller,blue,van,company,70445249,2024-05-01,2017-05-01
+GU-298-J,Kordo,Traveller,grey,van,company,70166531,2018-06-01,2018-06-01
+GZ-512-I,Kordo,Traveller,blue,van,company,70557114,2016-07-01,2014-09-01
+H-072-GA,Saro,S1,beige,passenger car,person,P01346,2018-02-01,2018-02-01
+H-124-UL,Moltz,Cargo,white,truck,company,72123125,2025-10-01,2016-05-01
+H-179-RU,Kordo,Traveller,blue,passenger car,person,P02254,2024-08-01,2024-08-01
+H-236-UH,Vanta,Arro,red,passenger car,person,P02202,2021-11-01,2019-12-01
+H-436-HA,Vanta,Civo,green,passenger car,person,P01669,2019-11-01,2017-03-01
+H-460-AL,Tellan,Urban,beige,passenger car,person,P01750,2023-09-01,2023-09-01
+H-469-EH,Vanta,Stella Estate,silver,passenger car,person,P02208,2022-11-01,2022-02-01
+H-488-SE,Saro,S1,silver,passenger car,person,P01649,2023-01-01,2023-01-01
+H-491-QV,Tellan,Touring,beige,passenger car,person,P01168,2020-01-01,2016-07-01
+H-591-LE,Breva,Mini,red,passenger car,person,P00411,2018-11-01,2015-08-01
+H-594-PE,Breva,Familia,green,passenger car,person,P00250,2024-11-01,2024-11-01
+H-744-QB,Breva,Mini,silver,passenger car,person,P01522,2023-12-01,2023-12-01
+H-753-QS,Kordo,Traveller,white,passenger car,person,P00930,2022-01-01,2009-12-01
+H-758-DE,Breva,Familia,red,passenger car,person,P00950,2023-08-01,2023-08-01
+H-808-KQ,Kordo,K5,beige,passenger car,person,P01775,2021-06-01,2021-06-01
+H-912-SA,Saro,S4 Hybrid,red,passenger car,person,P02317,2020-04-01,2014-11-01
+H-931-XO,Kordo,K5,grey,passenger car,person,P00639,2020-09-01,2020-09-01
+H-992-QP,Vanta,Stella Estate,black,passenger car,person,P00163,2022-06-01,2022-06-01
+HA-551-K,Moltz,City Van,white,van,company,70776307,2020-11-01,2019-06-01
+HA-945-S,Saro,SUV 7,silver,passenger car,person,P02302,2022-05-01,2008-10-01
+HB-153-I,Kordo,Traveller,white,van,company,72240977,2017-07-01,2012-05-01
+HE-067-H,Saro,S1,silver,passenger car,person,P02111,2016-04-01,2011-06-01
+HE-240-H,Kordo,Traveller,white,van,company,71382318,2016-05-01,2013-07-01
+HE-399-N,Vanta,Stella Estate,grey,passenger car,person,P01599,2016-02-01,2009-04-01
+HF-045-U,Moltz,Cargo,blue,van,company,71288696,2016-12-01,2012-05-01
+HI-138-S,Vanta,Civo,white,passenger car,person,P01969,2024-06-01,2014-06-01
+HJ-403-I,Kordo,Traveller,red,passenger car,person,P01779,2022-06-01,2022-06-01
+HO-790-R,Vanta,Arro,green,passenger car,person,P02016,2017-07-01,2015-07-01
+HP-939-Q,Vanta,Arro,black,passenger car,person,P01270,2019-12-01,2014-05-01
+HQ-068-X,Moltz,Cargo L,white,van,company,70511023,2019-11-01,2016-03-01
+HS-348-O,Breva,Sport,grey,passenger car,person,P00852,2025-01-01,2025-01-01
+HT-171-Q,Breva,Mini,silver,passenger car,person,P00589,2025-04-01,2008-04-01
+HT-662-I,Saro,S1,silver,passenger car,person,P00886,2024-11-01,2014-01-01
+HU-030-X,Saro,S4 Hybrid,black,passenger car,person,P00350,2023-12-01,2023-12-01
+HU-695-V,Vanta,Stella Estate,white,passenger car,person,P01981,2014-02-01,2013-11-01
+HU-815-L,Breva,Sport,white,passenger car,person,P02282,2021-07-01,2021-07-01
+HV-412-I,Vanta,Civo,grey,passenger car,person,P01214,2025-03-01,2025-03-01
+HZ-210-U,Tellan,Touring,grey,passenger car,person,P01915,2020-06-01,2020-06-01
+I-285-TF,Breva,Familia,white,passenger car,person,P02364,2025-10-01,2008-12-01
+I-347-FN,Breva,Familia,beige,passenger car,person,P02353,2022-02-01,2022-02-01
+I-402-LF,Vanta,Civo,grey,passenger car,person,P00044,2025-02-01,2025-02-01
+I-447-BD,Moltz,Cargo,white,truck,company,70925165,2017-03-01,2012-07-01
+I-455-FH,Tellan,Touring,black,passenger car,person,P00100,2023-09-01,2023-09-01
+I-506-PG,Vanta,Arro,black,passenger car,person,P00946,2025-09-01,2024-01-01
+I-631-RL,Breva,Sport,beige,passenger car,person,P00665,2022-05-01,2011-01-01
+I-716-PN,Vanta,Civo,white,passenger car,person,P01210,2023-09-01,2023-09-01
+I-727-JS,Kordo,Traveller,blue,truck,company,70511023,2020-07-01,2015-12-01
+I-768-GS,Vanta,Arro,blue,passenger car,person,P00045,2024-10-01,2021-10-01
+I-842-BN,Tellan,Urban,blue,passenger car,person,P00487,2022-09-01,2022-09-01
+I-894-NJ,Saro,S4 Hybrid,white,passenger car,person,P01420,2024-05-01,2009-03-01
+I-944-TJ,Vanta,Stella Estate,grey,passenger car,person,P02009,2020-11-01,2015-07-01
+I-978-BH,Saro,S1,red,passenger car,person,P00368,2022-10-01,2022-10-01
+IB-779-S,Breva,Sport,white,passenger car,person,P01973,2017-09-01,2012-05-01
+IB-976-X,Breva,Sport,blue,passenger car,person,P00446,2019-05-01,2008-11-01
+ID-160-R,Vanta,Arro,blue,passenger car,person,P01903,2020-10-01,2013-08-01
+IG-000-R,Moltz,Cargo,grey,van,company,71910239,2024-01-01,2023-06-01
+IH-733-V,Kordo,K3,silver,passenger car,person,P01135,2024-06-01,2021-06-01
+IJ-088-J,Tellan,Touring,grey,passenger car,person,P01343,2019-08-01,2014-05-01
+IJ-124-D,Vanta,Stella Estate,white,passenger car,person,P02171,2022-11-01,2012-03-01
+IK-071-B,Vanta,Stella Estate,blue,passenger car,person,P01121,2021-08-01,2021-06-01
+IK-561-G,Kordo,Traveller,black,passenger car,person,P00562,2024-07-01,2024-07-01
+IK-979-Z,Kordo,K3,grey,passenger car,person,P01314,2024-03-01,2024-03-01
+IN-215-D,Kordo,Traveller,white,truck,company,71103524,2021-09-01,2021-09-01
+IP-990-N,Vanta,Arro,grey,passenger car,person,P01771,2024-05-01,2024-05-01
+IR-797-Z,Vanta,Arro,white,passenger car,person,P01660,2015-03-01,2011-10-01
+IS-621-F,Saro,S4 Hybrid,white,passenger car,person,P01407,2019-04-01,2008-11-01
+IS-763-S,Tellan,Touring,white,passenger car,person,P01685,2025-03-01,2025-02-01
+IV-045-X,Saro,S1,white,passenger car,person,P01295,2025-10-01,2023-04-01
+IX-426-B,Saro,S4 Hybrid,black,passenger car,person,P01894,2014-01-01,2008-02-01
+IZ-631-P,Moltz,Cargo,white,van,company,70393853,2024-12-01,2021-01-01
+J-082-SI,Vanta,Civo,black,passenger car,person,P00380,2023-12-01,2023-12-01
+J-133-AH,Kordo,Traveller,blue,passenger car,person,P00536,2018-10-01,2015-04-01
+J-175-VQ,Tellan,Touring,green,passenger car,person,P01250,2025-06-01,2011-04-01
+J-224-XQ,Saro,S4 Hybrid,black,passenger car,person,P00541,2024-10-01,2024-10-01
+J-262-QK,Moltz,Cargo,white,van,company,70159970,2023-11-01,2020-02-01
+J-324-IP,Vanta,Arro,silver,passenger car,person,P00184,2020-08-01,2019-08-01
+J-425-UL,Saro,S4 Hybrid,white,passenger car,person,P01397,2020-02-01,2020-02-01
+J-522-QK,Vanta,Civo,silver,passenger car,person,P00795,2025-11-01,2021-01-01
+J-567-HE,Moltz,Cargo,grey,truck,company,71160121,2024-03-01,2024-03-01
+J-653-DU,Breva,Sport,silver,passenger car,person,P01489,2025-04-01,2013-10-01
+J-659-FQ,Tellan,Touring,grey,passenger car,person,P01941,2020-02-01,2017-07-01
+J-663-PI,Saro,SUV 7,silver,passenger car,person,P00113,2024-02-01,2024-02-01
+J-667-ED,Moltz,Cargo L,blue,van,company,71954204,2019-10-01,2015-05-01
+J-749-OT,Vanta,Arro,grey,passenger car,person,P00837,2014-09-01,2014-09-01
+J-766-IL,Vanta,Civo,black,passenger car,person,P02081,2023-08-01,2008-12-01
+J-779-UT,Vanta,Arro,grey,passenger car,person,P01115,2025-11-01,2017-07-01
+J-812-FA,Saro,SUV 7,silver,passenger car,person,P02346,2022-07-01,2022-07-01
+J-837-LQ,Breva,Mini,beige,passenger car,person,P00326,2015-04-01,2015-04-01
+J-845-JO,Vanta,Civo,silver,passenger car,person,P01586,2025-04-01,2025-04-01
+JA-748-S,Breva,Sport,blue,passenger car,person,P00755,2022-06-01,2022-06-01
+JB-753-A,Kordo,K5,grey,passenger car,person,P00900,2024-09-01,2021-12-01
+JD-156-A,Vanta,Stella Estate,red,passenger car,person,P01278,2016-07-01,2008-12-01
+JD-250-I,Moltz,Cargo,white,van,company,70051467,2025-11-01,2023-01-01
+JE-064-H,Breva,Familia,black,passenger car,person,P02408,2019-02-01,2014-05-01
+JE-424-H,Vanta,Stella Estate,white,passenger car,person,P00243,2023-02-01,2021-11-01
+JE-507-H,Breva,Sport,beige,passenger car,person,P00330,2023-02-01,2010-08-01
+JH-158-Q,Kordo,K3,beige,passenger car,person,P01048,2018-10-01,2010-07-01
+JH-830-Q,Kordo,Traveller,blue,van,company,70553809,2017-08-01,2014-11-01
+JH-983-U,Saro,S1,green,passenger car,person,P01051,2024-09-01,2024-09-01
+JI-071-N,Saro,S4 Hybrid,silver,passenger car,person,P02187,2022-08-01,2022-08-01
+JI-758-V,Moltz,Cargo,white,van,company,70182005,2022-10-01,2022-10-01
+JL-408-E,Tellan,Urban,beige,passenger car,person,P00612,2020-02-01,2013-06-01
+JN-830-I,Vanta,Civo,black,passenger car,person,P01637,2023-04-01,2023-04-01
+JP-531-Q,Vanta,Arro,beige,passenger car,person,P00561,2017-01-01,2015-09-01
+JP-893-Q,Kordo,Traveller,silver,passenger car,person,P02380,2025-04-01,2025-04-01
+JP-941-Q,Kordo,Traveller,beige,passenger car,person,P01262,2024-08-01,2008-03-01
+JP-964-O,Kordo,Traveller,white,truck,company,71082561,2018-05-01,2018-05-01
+JQ-141-F,Saro,S4 Hybrid,beige,passenger car,person,P02381,2020-08-01,2017-05-01
+JS-569-E,Moltz,Cargo,blue,van,company,71904966,2018-04-01,2018-04-01
+JU-236-B,Saro,S4 Hybrid,black,passenger car,person,P01316,2023-01-01,2023-01-01
+JU-425-Z,Tellan,Touring,black,passenger car,person,P01967,2021-07-01,2021-07-01
+JV-504-U,Kordo,Traveller,white,van,company,70534241,2025-08-01,2020-10-01
+JZ-976-U,Moltz,Cargo L,grey,van,company,71110112,2025-06-01,2012-03-01
+K-008-UB,Moltz,Cargo L,blue,van,company,70885622,2020-03-01,2019-03-01
+K-046-XQ,Tellan,Touring,red,passenger car,person,P01523,2021-12-01,2011-06-01
+K-050-AV,Vanta,Civo,white,passenger car,person,P00079,2022-07-01,2014-02-01
+K-059-XO,Tellan,Touring,blue,passenger car,person,P01352,2021-06-01,2021-06-01
+K-099-OV,Saro,S1,grey,passenger car,person,P00874,2024-12-01,2024-12-01
+K-206-EZ,Vanta,Civo,red,passenger car,person,P01441,2020-01-01,2020-01-01
+K-269-PU,Breva,Familia,beige,passenger car,person,P01882,2025-08-01,2025-08-01
+K-270-DO,Saro,S4 Hybrid,beige,passenger car,person,P00374,2024-08-01,2024-08-01
+K-359-IP,Breva,Sport,white,passenger car,person,P01722,2022-02-01,2012-11-01
+K-427-OZ,Moltz,Cargo L,blue,van,company,70616375,2021-08-01,2021-08-01
+K-465-JA,Saro,S4 Hybrid,blue,passenger car,person,P00118,2019-03-01,2012-09-01
+K-525-QB,Vanta,Civo,grey,passenger car,person,P01684,2025-09-01,2025-09-01
+K-535-QH,Moltz,Cargo L,blue,van,company,70158520,2025-01-01,2024-07-01
+K-558-VO,Moltz,Cargo L,blue,van,company,71871282,2024-10-01,2015-08-01
+K-608-HE,Kordo,K3,black,passenger car,person,P02495,2022-11-01,2010-12-01
+K-645-JO,Vanta,Stella Estate,beige,passenger car,person,P02140,2017-08-01,2013-03-01
+K-727-FO,Vanta,Civo,black,passenger car,person,P02332,2023-09-01,2020-10-01
+K-741-QZ,Breva,Sport,white,passenger car,person,P00599,2020-11-01,2019-05-01
+K-821-SU,Breva,Sport,red,passenger car,person,P00849,2022-05-01,2010-08-01
+K-833-NI,Saro,SUV 7,white,passenger car,person,P00343,2020-10-01,2010-05-01
+K-861-AR,Kordo,K5,white,passenger car,person,P00984,2025-09-01,2025-09-01
+K-882-OL,Breva,Familia,silver,passenger car,person,P01569,2023-04-01,2019-10-01
+K-904-DA,Tellan,Urban,grey,passenger car,person,P00573,2021-05-01,2021-05-01
+K-944-RE,Vanta,Stella Estate,silver,passenger car,person,P00680,2021-06-01,2021-06-01
+KE-643-T,Tellan,Touring,silver,passenger car,person,P01426,2018-11-01,2009-09-01
+KE-971-J,Vanta,Stella Estate,grey,passenger car,person,P00838,2023-04-01,2016-01-01
+KF-837-I,Vanta,Stella Estate,silver,passenger car,person,P02474,2022-06-01,2020-11-01
+KI-900-T,Saro,S4 Hybrid,beige,passenger car,person,P00410,2020-02-01,2020-02-01
+KK-304-O,Kordo,K5,blue,passenger car,person,P00146,2024-06-01,2017-03-01
+KK-661-O,Breva,Mini,silver,passenger car,person,P01534,2019-01-01,2012-08-01
+KN-773-Q,Vanta,Arro,black,passenger car,person,P02410,2024-07-01,2023-02-01
+KO-802-N,Breva,Familia,silver,passenger car,person,P00069,2019-01-01,2008-01-01
+KQ-615-T,Breva,Sport,green,passenger car,person,P01988,2024-08-01,2021-05-01
+KR-173-I,Vanta,Stella Estate,grey,passenger car,person,P00319,2022-11-01,2010-08-01
+KR-520-Q,Breva,Familia,black,passenger car,person,P01937,2014-11-01,2008-04-01
+KS-714-Q,Vanta,Stella Estate,silver,passenger car,person,P01396,2025-06-01,2025-06-01
+KS-913-O,Saro,SUV 7,grey,passenger car,person,P02485,2025-07-01,2023-03-01
+KU-513-K,Breva,Familia,blue,passenger car,person,P01358,2021-10-01,2021-10-01
+KU-744-Z,Kordo,K3,black,passenger car,person,P01283,2022-06-01,2014-04-01
+KU-805-B,Saro,S4 Hybrid,green,passenger car,person,P00990,2022-11-01,2014-02-01
+KX-075-O,Breva,Mini,white,passenger car,person,P00297,2015-10-01,2014-03-01
+KZ-974-U,Vanta,Arro,white,passenger car,person,P02431,2024-01-01,2008-07-01
+L-081-DI,Breva,Sport,white,passenger car,person,P00888,2017-09-01,2014-01-01
+L-129-NE,Tellan,Urban,white,passenger car,person,P02298,2017-12-01,2016-09-01
+L-199-FE,Breva,Familia,grey,passenger car,person,P01959,2023-08-01,2023-08-01
+L-249-QG,Moltz,Cargo,blue,van,company,72772028,2020-06-01,2020-06-01
+L-334-OG,Saro,S4 Hybrid,black,passenger car,person,P02106,2023-09-01,2018-01-01
+L-461-GO,Kordo,K5,silver,passenger car,person,P01525,2025-09-01,2025-09-01
+L-584-RA,Saro,SUV 7,beige,passenger car,person,P00039,2017-08-01,2015-07-01
+L-608-XA,Vanta,Civo,silver,passenger car,person,P01324,2019-06-01,2013-05-01
+L-623-NA,Vanta,Civo,blue,passenger car,person,P01895,2025-04-01,2025-04-01
+L-628-ID,Saro,S4 Hybrid,blue,passenger car,person,P01918,2023-07-01,2015-05-01
+L-708-LE,Tellan,Touring,silver,passenger car,person,P01681,2024-06-01,2022-10-01
+L-744-XU,Vanta,Arro,silver,passenger car,person,P00525,2021-04-01,2018-01-01
+L-844-EL,Moltz,Cargo L,grey,van,company,72261711,2025-10-01,2012-04-01
+L-848-FE,Moltz,Cargo L,grey,van,company,72113478,2017-07-01,2017-07-01
+L-876-ID,Breva,Mini,red,passenger car,person,P00063,2017-01-01,2010-06-01
+L-928-AG,Vanta,Civo,grey,passenger car,person,P01039,2023-05-01,2022-10-01
+LA-142-B,Tellan,Touring,black,passenger car,person,P01716,2021-01-01,2014-11-01
+LB-310-U,Vanta,Civo,grey,passenger car,person,P02439,2023-03-01,2023-02-01
+LB-472-U,Tellan,Touring,beige,passenger car,person,P02311,2025-03-01,2021-01-01
+LB-600-O,Breva,Sport,red,passenger car,person,P01896,2019-04-01,2012-10-01
+LD-082-I,Saro,S4 Hybrid,blue,passenger car,person,P00112,2020-05-01,2020-05-01
+LD-942-Q,Saro,S1,grey,passenger car,person,P00638,2025-10-01,2022-12-01
+LE-429-S,Vanta,Stella Estate,red,passenger car,person,P00077,2023-05-01,2011-10-01
+LF-388-E,Vanta,Stella Estate,white,passenger car,person,P01805,2025-05-01,2013-01-01
+LG-410-Q,Breva,Sport,red,passenger car,person,P01155,2018-10-01,2018-07-01
+LH-632-Q,Vanta,Stella Estate,grey,passenger car,person,P01128,2021-01-01,2014-06-01
+LI-241-Z,Kordo,K5,white,passenger car,person,P01434,2020-11-01,2017-03-01
+LI-504-S,Vanta,Arro,grey,passenger car,person,P00388,2015-04-01,2013-08-01
+LI-601-J,Vanta,Stella Estate,silver,passenger car,person,P00617,2018-03-01,2010-05-01
+LI-621-H,Saro,S1,silver,passenger car,person,P01979,2020-06-01,2008-02-01
+LJ-775-Q,Breva,Mini,black,passenger car,person,P01458,2022-09-01,2018-06-01
+LJ-892-I,Moltz,Cargo L,white,van,company,71206467,2025-05-01,2021-04-01
+LL-636-U,Vanta,Civo,black,passenger car,person,P00248,2022-02-01,2022-02-01
+LO-132-G,Kordo,Traveller,green,passenger car,person,P01765,2020-02-01,2020-02-01
+LO-452-X,Moltz,City Van,grey,van,company,70137988,2024-10-01,2024-10-01
+LO-647-K,Kordo,K3,white,passenger car,person,P00337,2025-05-01,2014-11-01
+LO-925-N,Saro,S1,black,passenger car,person,P01291,2014-03-01,2009-04-01
+LQ-090-D,Breva,Familia,white,passenger car,person,P00949,2025-02-01,2025-02-01
+LQ-949-F,Breva,Familia,blue,passenger car,person,P02166,2021-11-01,2021-11-01
+LR-909-E,Breva,Familia,white,passenger car,person,P00757,2024-03-01,2024-03-01
+LR-983-I,Vanta,Civo,silver,passenger car,person,P00962,2018-07-01,2018-07-01
+LS-443-Q,Tellan,Touring,beige,passenger car,person,P01071,2023-01-01,2017-04-01
+N-058-IS,Kordo,Traveller,white,van,company,70144013,2023-10-01,2023-10-01
+N-268-EK,Moltz,Cargo L,blue,van,company,72182425,2022-07-01,2022-07-01
+N-583-JA,Breva,Familia,silver,passenger car,person,P01922,2024-12-01,2013-09-01
+N-768-QD,Saro,S1,white,passenger car,person,P00129,2021-08-01,2016-04-01
+N-842-SO,Vanta,Arro,black,passenger car,person,P01578,2022-05-01,2022-05-01
+N-994-QX,Vanta,Stella Estate,white,passenger car,person,P00640,2022-05-01,2021-03-01
+NB-450-I,Tellan,Urban,black,passenger car,person,P00384,2024-02-01,2015-06-01
+ND-554-E,Vanta,Stella Estate,white,passenger car,person,P00246,2020-10-01,2017-03-01
+NI-018-T,Kordo,Traveller,grey,van,company,70615236,2018-03-01,2014-03-01
+NI-489-K,Moltz,Cargo,white,van,company,72495099,2025-10-01,2025-10-01
+NJ-306-U,Kordo,K3,blue,passenger car,person,P00125,2020-10-01,2020-10-01
+NK-534-Q,Vanta,Arro,grey,passenger car,person,P01870,2020-10-01,2020-10-01
+NL-691-A,Vanta,Arro,black,passenger car,person,P00717,2016-02-01,2016-01-01
+NP-729-I,Tellan,Touring,white,passenger car,person,P00576,2021-05-01,2013-10-01
+NQ-108-G,Tellan,Touring,grey,passenger car,person,P01554,2023-07-01,2015-11-01
+NQ-350-N,Saro,S1,grey,passenger car,person,P01997,2015-01-01,2013-09-01
+NQ-907-T,Moltz,Cargo L,white,truck,company,71098961,2021-06-01,2015-08-01
+NQ-926-L,Moltz,Cargo,grey,van,company,72690550,2023-12-01,2023-12-01
+NU-530-G,Kordo,Traveller,blue,passenger car,person,P00132,2019-11-01,2013-12-01
+NV-600-Q,Kordo,Traveller,green,passenger car,person,P01515,2025-07-01,2025-07-01
+NX-713-U,Saro,SUV 7,green,passenger car,person,P00922,2022-07-01,2009-01-01
+NZ-923-Q,Vanta,Stella Estate,beige,passenger car,person,P00973,2023-06-01,2010-06-01
+O-116-KF,Kordo,Traveller,white,passenger car,person,P00575,2022-10-01,2020-11-01
+O-122-RH,Moltz,Cargo L,grey,truck,company,71223445,2023-06-01,2013-06-01
+O-149-RN,Kordo,Traveller,grey,truck,company,71871282,2020-10-01,2017-12-01
+O-160-ZG,Saro,SUV 7,blue,passenger car,person,P01398,2022-04-01,2022-04-01
+O-235-BP,Tellan,Touring,grey,passenger car,person,P00947,2020-11-01,2020-11-01
+O-437-KJ,Saro,S4 Hybrid,white,passenger car,person,P00025,2020-12-01,2020-12-01
+O-468-NJ,Breva,Mini,silver,passenger car,person,P00935,2020-04-01,2020-04-01
+O-489-DG,Tellan,Urban,white,passenger car,person,P01414,2020-10-01,2020-10-01
+O-528-XB,Vanta,Civo,grey,passenger car,person,P02060,2025-09-01,2012-07-01
+O-549-BJ,Tellan,Urban,grey,passenger car,person,P01944,2024-04-01,2018-01-01
+O-562-TD,Breva,Mini,grey,passenger car,person,P01972,2022-11-01,2022-11-01
+O-587-DG,Kordo,Traveller,black,passenger car,person,P00406,2017-03-01,2013-11-01
+O-637-GV,Kordo,Traveller,grey,truck,company,70311909,2020-01-01,2014-07-01
+O-671-SR,Vanta,Stella Estate,green,passenger car,person,P01112,2020-03-01,2016-02-01
+O-682-NZ,Vanta,Arro,grey,passenger car,person,P01744,2023-05-01,2008-07-01
+O-701-BG,Vanta,Civo,grey,passenger car,person,P01072,2023-09-01,2023-09-01
+O-723-JR,Breva,Mini,grey,passenger car,person,P01207,2023-02-01,2016-01-01
+O-803-RR,Kordo,K5,blue,passenger car,person,P00438,2016-08-01,2010-03-01
+O-867-TS,Kordo,Traveller,blue,van,company,71228598,2023-03-01,2019-05-01
+O-906-GL,Tellan,Touring,silver,passenger car,person,P02132,2019-08-01,2017-10-01
+O-984-NL,Vanta,Arro,grey,passenger car,person,P01222,2023-05-01,2023-05-01
+O-996-ZK,Breva,Sport,blue,passenger car,person,P01154,2024-10-01,2019-04-01
+OB-521-L,Saro,S4 Hybrid,green,passenger car,person,P02303,2025-07-01,2012-02-01
+OB-735-J,Kordo,Traveller,beige,passenger car,person,P00479,2024-02-01,2023-11-01
+OD-185-H,Moltz,Cargo L,white,truck,company,72462221,2017-09-01,2014-11-01
+OD-659-G,Vanta,Civo,black,passenger car,person,P01814,2024-09-01,2020-04-01
+OF-090-F,Saro,SUV 7,silver,passenger car,person,P00419,2023-07-01,2023-07-01
+OF-270-K,Kordo,Traveller,silver,passenger car,person,P00661,2021-10-01,2021-10-01
+OF-529-J,Vanta,Stella Estate,white,passenger car,person,P01023,2018-01-01,2017-07-01
+OF-660-N,Moltz,Cargo L,white,van,company,72182425,2016-08-01,2015-09-01
+OG-032-P,Saro,S1,grey,passenger car,person,P01709,2019-11-01,2019-11-01
+OG-870-P,Vanta,Stella Estate,green,passenger car,person,P01310,2023-01-01,2023-01-01
+OH-364-K,Breva,Mini,white,passenger car,person,P02274,2023-07-01,2023-07-01
+OH-662-S,Vanta,Stella Estate,black,passenger car,person,P01851,2020-07-01,2017-05-01
+OJ-302-B,Breva,Mini,green,passenger car,person,P00565,2016-01-01,2016-01-01
+OK-461-K,Vanta,Stella Estate,white,passenger car,person,P01147,2021-08-01,2021-08-01
+OK-738-F,Saro,S1,green,passenger car,person,P01923,2022-06-01,2011-12-01
+OL-105-R,Kordo,Traveller,grey,van,company,70361432,2025-06-01,2024-07-01
+OL-391-B,Kordo,Traveller,red,passenger car,person,P02204,2024-02-01,2024-01-01
+OL-455-V,Vanta,Civo,silver,passenger car,person,P00075,2024-12-01,2024-12-01
+ON-022-Z,Moltz,City Van,white,truck,company,71476255,2022-02-01,2018-03-01
+ON-883-P,Saro,S1,silver,passenger car,person,P00441,2023-09-01,2010-02-01
+OR-646-Z,Vanta,Stella Estate,red,passenger car,person,P00480,2022-06-01,2022-06-01
+OR-754-S,Saro,S4 Hybrid,red,passenger car,person,P01308,2025-08-01,2009-05-01
+OR-915-H,Vanta,Civo,red,passenger car,person,P00304,2024-03-01,2021-06-01
+OS-190-G,Kordo,Traveller,blue,van,company,71098961,2016-12-01,2012-07-01
+OS-367-T,Kordo,K3,black,passenger car,person,P01621,2021-03-01,2010-03-01
+OZ-537-S,Saro,S4 Hybrid,grey,passenger car,person,P00046,2020-04-01,2013-03-01
+OZ-575-R,Kordo,K3,white,passenger car,person,P00761,2023-11-01,2018-11-01
+P-014-NO,Tellan,Urban,red,passenger car,person,P02094,2023-03-01,2023-03-01
+P-044-VI,Moltz,Cargo,grey,truck,company,72782757,2022-12-01,2022-12-01
+P-114-AX,Tellan,Urban,grey,passenger car,person,P02150,2024-10-01,2020-11-01
+P-121-AD,Moltz,Cargo,grey,truck,company,70902384,2025-03-01,2021-01-01
+P-212-DQ,Moltz,City Van,grey,van,company,70876558,2024-02-01,2017-01-01
+P-311-RI,Breva,Familia,grey,passenger car,person,P00971,2022-12-01,2016-10-01
+P-312-DI,Vanta,Stella Estate,silver,passenger car,person,P02193,2021-12-01,2019-10-01
+P-382-HE,Breva,Mini,black,passenger car,person,P00227,2021-06-01,2017-12-01
+P-424-ZQ,Saro,S4 Hybrid,black,passenger car,person,P01234,2024-01-01,2013-05-01
+P-497-PI,Moltz,Cargo,white,truck,company,70597936,2021-01-01,2021-01-01
+P-537-EJ,Saro,S1,beige,passenger car,person,P00055,2023-12-01,2023-03-01
+P-582-NE,Vanta,Arro,black,passenger car,person,P01375,2024-02-01,2024-02-01
+P-689-TO,Kordo,Traveller,green,passenger car,person,P02191,2024-04-01,2024-04-01
+P-706-AP,Kordo,Traveller,black,passenger car,person,P01837,2025-02-01,2025-02-01
+P-743-TA,Vanta,Arro,grey,passenger car,person,P00975,2016-12-01,2009-07-01
+P-896-RO,Vanta,Stella Estate,silver,passenger car,person,P01311,2019-06-01,2008-07-01
+P-924-OP,Kordo,K5,white,passenger car,person,P01975,2025-12-01,2025-12-01
+P-978-ER,Kordo,K3,black,passenger car,person,P00927,2024-07-01,2024-07-01
+PB-310-A,Tellan,Urban,black,passenger car,person,P00878,2020-07-01,2018-12-01
+PB-333-E,Moltz,Cargo L,grey,van,company,72541812,2021-11-01,2015-01-01
+PB-869-I,Moltz,Cargo L,white,van,company,70051467,2023-10-01,2023-01-01
+PD-594-E,Vanta,Civo,red,passenger car,person,P02392,2020-09-01,2010-10-01
+PE-246-R,Kordo,Traveller,black,passenger car,person,P01252,2014-09-01,2012-12-01
+PE-429-K,Breva,Familia,black,passenger car,person,P00418,2019-11-01,2010-09-01
+PG-116-U,Vanta,Arro,grey,passenger car,person,P00895,2024-05-01,2010-12-01
+PH-433-I,Tellan,Urban,grey,passenger car,person,P00685,2024-08-01,2024-08-01
+PI-002-F,Kordo,Traveller,green,passenger car,person,P00300,2018-03-01,2018-03-01
+PI-887-B,Vanta,Civo,grey,passenger car,person,P01284,2025-12-01,2025-01-01
+PJ-102-Q,Kordo,K5,blue,passenger car,person,P01202,2023-11-01,2011-01-01
+PJ-142-U,Moltz,Cargo L,blue,truck,company,72595502,2018-10-01,2018-07-01
+PN-276-I,Vanta,Civo,white,passenger car,person,P00152,2017-09-01,2008-08-01
+PP-567-E,Saro,S1,red,passenger car,person,P02266,2017-11-01,2015-04-01
+PQ-074-S,Saro,SUV 7,green,passenger car,person,P00328,2021-02-01,2021-02-01
+PQ-752-S,Kordo,K5,black,passenger car,person,P01788,2021-11-01,2021-11-01
+PQ-753-S,Tellan,Touring,silver,passenger car,person,P02055,2025-09-01,2009-08-01
+PQ-790-N,Breva,Sport,beige,passenger car,person,P00885,2025-02-01,2025-02-01
+PT-470-A,Moltz,City Van,grey,van,company,70063101,2025-07-01,2025-07-01
+PU-222-Z,Moltz,Cargo,white,van,company,71066257,2024-04-01,2013-07-01
+PU-763-R,Moltz,City Van,grey,van,company,72706890,2024-01-01,2017-01-01
+PV-761-I,Vanta,Civo,silver,passenger car,person,P00347,2020-03-01,2020-03-01
+PZ-576-U,Breva,Familia,black,passenger car,person,P01385,2023-02-01,2013-01-01
+Q-009-ZS,Tellan,Urban,silver,passenger car,person,P00584,2020-05-01,2019-11-01
+Q-049-RB,Saro,SUV 7,green,passenger car,person,P01178,2021-12-01,2021-12-01
+Q-056-LH,Tellan,Touring,silver,passenger car,person,P00857,2016-05-01,2009-07-01
+Q-169-VF,Breva,Sport,silver,passenger car,person,P02175,2017-04-01,2013-06-01
+Q-188-KD,Vanta,Civo,white,passenger car,person,P02004,2021-05-01,2021-05-01
+Q-209-DR,Kordo,Traveller,green,passenger car,person,P00683,2021-12-01,2008-02-01
+Q-215-JG,Vanta,Stella Estate,silver,passenger car,person,P01305,2021-10-01,2021-10-01
+Q-243-SZ,Tellan,Touring,black,passenger car,person,P01096,2025-11-01,2024-09-01
+Q-253-DH,Vanta,Stella Estate,grey,passenger car,person,P02239,2019-10-01,2011-11-01
+Q-323-DL,Moltz,Cargo,blue,truck,company,72531488,2020-07-01,2020-07-01
+Q-333-LJ,Tellan,Touring,blue,passenger car,person,P01433,2018-06-01,2008-09-01
+Q-348-LS,Moltz,Cargo,white,van,company,71397192,2022-07-01,2020-10-01
+Q-350-BJ,Breva,Mini,silver,passenger car,person,P00517,2018-11-01,2012-06-01
+Q-377-ND,Kordo,K5,green,passenger car,person,P00356,2023-05-01,2023-05-01
+Q-381-FF,Vanta,Stella Estate,silver,passenger car,person,P02472,2015-02-01,2014-04-01
+Q-502-GB,Vanta,Arro,black,passenger car,person,P02221,2024-12-01,2024-12-01
+Q-504-LV,Saro,S1,white,passenger car,person,P02459,2022-01-01,2017-07-01
+Q-558-FH,Kordo,Traveller,silver,passenger car,person,P01838,2016-05-01,2010-06-01
+Q-574-JB,Vanta,Stella Estate,grey,passenger car,person,P02456,2023-03-01,2023-03-01
+Q-584-TN,Breva,Familia,grey,passenger car,person,P00302,2025-03-01,2019-07-01
+Q-586-XZ,Vanta,Stella Estate,black,passenger car,person,P02168,2023-10-01,2023-10-01
+Q-598-RJ,Breva,Sport,grey,passenger car,person,P02296,2023-06-01,2023-06-01
+Q-629-DV,Vanta,Arro,blue,passenger car,person,P01100,2021-09-01,2021-09-01
+Q-679-BP,Vanta,Stella Estate,silver,passenger car,person,P00399,2024-08-01,2013-09-01
+Q-720-BJ,Vanta,Civo,grey,passenger car,person,P01841,2022-02-01,2012-09-01
+Q-724-TS,Moltz,City Van,white,truck,company,72076582,2018-09-01,2012-06-01
+Q-726-DV,Vanta,Arro,grey,passenger car,person,P01045,2025-07-01,2025-07-01
+Q-788-VB,Saro,SUV 7,black,passenger car,person,P01580,2020-12-01,2020-08-01
+Q-841-ND,Vanta,Arro,black,passenger car,person,P02232,2015-06-01,2015-06-01
+Q-844-SG,Saro,S4 Hybrid,white,passenger car,person,P00534,2018-08-01,2018-08-01
+Q-859-PD,Vanta,Arro,red,passenger car,person,P00109,2015-05-01,2012-11-01
+Q-940-KT,Vanta,Arro,red,passenger car,person,P00623,2017-06-01,2013-01-01
+Q-947-LB,Tellan,Touring,black,passenger car,person,P00778,2015-12-01,2013-02-01
+Q-968-SD,Tellan,Touring,black,passenger car,person,P02218,2025-11-01,2013-06-01
+Q-980-VT,Kordo,Traveller,grey,truck,company,71185041,2022-01-01,2013-06-01
+QB-063-F,Breva,Familia,blue,passenger car,person,P01086,2025-10-01,2012-09-01
+QD-319-K,Breva,Familia,white,passenger car,person,P00470,2020-09-01,2012-01-01
+QD-926-K,Breva,Mini,grey,passenger car,person,P01467,2016-12-01,2016-12-01
+QF-074-G,Vanta,Arro,silver,passenger car,person,P01043,2024-11-01,2012-02-01
+QF-291-F,Vanta,Stella Estate,black,passenger car,person,P02249,2023-08-01,2020-06-01
+QG-694-D,Vanta,Arro,white,passenger car,person,P01029,2023-01-01,2022-11-01
+QH-041-X,Kordo,Traveller,black,passenger car,person,P00859,2023-10-01,2023-10-01
+QH-239-H,Moltz,Cargo L,blue,van,company,72700403,2022-05-01,2020-03-01
+QH-256-D,Vanta,Civo,black,passenger car,person,P02207,2020-07-01,2020-07-01
+QH-747-B,Moltz,City Van,white,van,company,70363453,2018-08-01,2018-08-01
+QJ-253-P,Tellan,Touring,grey,passenger car,person,P02156,2017-12-01,2011-06-01
+QJ-476-G,Vanta,Arro,black,passenger car,person,P00605,2016-03-01,2014-04-01
+QJ-818-N,Kordo,K3,white,passenger car,person,P02319,2021-01-01,2021-01-01
+QK-082-F,Vanta,Civo,white,passenger car,person,P00942,2014-08-01,2008-05-01
+QL-358-V,Vanta,Civo,black,passenger car,person,P00833,2025-04-01,2024-12-01
+QL-582-X,Kordo,K5,blue,passenger car,person,P00021,2023-07-01,2023-07-01
+QN-423-N,Tellan,Urban,white,passenger car,person,P01417,2014-03-01,2014-03-01
+QP-124-B,Tellan,Touring,grey,passenger car,person,P01857,2024-03-01,2012-08-01
+QP-847-P,Vanta,Arro,white,passenger car,person,P02101,2016-01-01,2016-01-01
+QR-100-G,Breva,Sport,silver,passenger car,person,P01186,2017-12-01,2017-12-01
+QS-673-F,Vanta,Arro,black,passenger car,person,P01322,2014-09-01,2011-03-01
+QT-351-S,Saro,S1,silver,passenger car,person,P00143,2024-11-01,2012-09-01
+QT-825-T,Kordo,K5,black,passenger car,person,P02211,2015-11-01,2009-12-01
+QV-015-J,Saro,SUV 7,white,passenger car,person,P01921,2019-04-01,2009-08-01
+QV-051-Z,Moltz,Cargo,grey,van,company,72218723,2020-04-01,2015-07-01
+QV-152-P,Vanta,Stella Estate,grey,passenger car,person,P01824,2025-05-01,2008-02-01
+QV-667-D,Moltz,Cargo,grey,van,company,70885622,2024-09-01,2014-08-01
+QX-149-P,Vanta,Stella Estate,white,passenger car,person,P00358,2025-08-01,2022-04-01
+QX-210-F,Vanta,Civo,grey,passenger car,person,P00103,2024-02-01,2024-02-01
+QX-303-S,Tellan,Urban,white,passenger car,person,P01083,2023-03-01,2016-05-01
+QX-973-R,Vanta,Arro,white,passenger car,person,P00808,2023-02-01,2023-02-01
+QZ-795-G,Kordo,Traveller,grey,truck,company,70363453,2022-04-01,2022-04-01
+R-064-RU,Breva,Familia,grey,passenger car,person,P00381,2016-11-01,2013-01-01
+R-090-QH,Kordo,K3,blue,passenger car,person,P00909,2020-07-01,2008-08-01
+R-106-GI,Saro,S4 Hybrid,grey,passenger car,person,P01152,2018-09-01,2018-09-01
+R-114-OX,Kordo,K5,blue,passenger car,person,P00119,2019-08-01,2009-04-01
+R-175-OS,Vanta,Stella Estate,black,passenger car,person,P00654,2021-11-01,2021-09-01
+R-210-UZ,Moltz,City Van,grey,van,company,70885622,2023-01-01,2023-01-01
+R-273-ZI,Saro,S1,red,passenger car,person,P01437,2022-11-01,2022-11-01
+R-303-OR,Vanta,Arro,white,passenger car,person,P00627,2025-02-01,2021-06-01
+R-468-PI,Kordo,K5,black,passenger car,person,P00416,2024-09-01,2024-09-01
+R-476-ID,Tellan,Urban,white,passenger car,person,P02468,2022-01-01,2022-01-01
+R-481-AX,Vanta,Stella Estate,silver,passenger car,person,P01623,2022-05-01,2020-07-01
+R-513-RA,Saro,S1,black,passenger car,person,P01909,2018-01-01,2016-02-01
+R-556-OZ,Tellan,Touring,green,passenger car,person,P01548,2019-08-01,2019-08-01
+R-561-JA,Vanta,Civo,blue,passenger car,person,P02328,2022-06-01,2022-06-01
+R-602-OR,Saro,SUV 7,silver,passenger car,person,P01118,2022-12-01,2022-12-01
+R-771-OV,Vanta,Arro,green,passenger car,person,P01696,2018-02-01,2018-02-01
+R-856-XA,Vanta,Stella Estate,red,passenger car,person,P02145,2017-11-01,2016-08-01
+R-893-JO,Breva,Sport,white,passenger car,person,P00296,2024-08-01,2014-03-01
+RA-422-R,Vanta,Arro,white,passenger car,person,P00003,2018-12-01,2018-12-01
+RA-534-P,Vanta,Stella Estate,grey,passenger car,person,P02082,2025-12-01,2023-02-01
+RA-775-D,Tellan,Urban,white,passenger car,person,P01656,2024-05-01,2010-01-01
+RE-874-J,Kordo,Traveller,grey,van,company,72102163,2025-06-01,2016-02-01
+RE-912-G,Vanta,Arro,white,passenger car,person,P02360,2015-09-01,2008-03-01
+RF-134-I,Tellan,Urban,black,passenger car,person,P00226,2025-12-01,2021-11-01
+RG-684-U,Vanta,Civo,red,passenger car,person,P01917,2024-04-01,2014-05-01
+RI-007-F,Kordo,K3,grey,passenger car,person,P01247,2019-03-01,2016-01-01
+RI-272-S,Moltz,Cargo L,white,truck,company,72602883,2018-01-01,2017-06-01
+RI-397-T,Breva,Familia,grey,passenger car,person,P00382,2018-09-01,2010-08-01
+RI-483-B,Vanta,Civo,grey,passenger car,person,P01208,2017-11-01,2014-03-01
+RI-644-G,Tellan,Urban,black,passenger car,person,P00675,2021-11-01,2020-06-01
+RK-562-O,Vanta,Arro,grey,passenger car,person,P00988,2020-10-01,2020-10-01
+RK-691-Q,Tellan,Touring,grey,passenger car,person,P00390,2024-04-01,2024-04-01
+RK-965-O,Vanta,Civo,silver,passenger car,person,P00178,2025-11-01,2025-11-01
+RO-255-P,Breva,Familia,black,passenger car,person,P02344,2023-07-01,2023-07-01
+RO-934-R,Tellan,Urban,blue,passenger car,person,P00618,2019-06-01,2008-10-01
+RP-024-I,Kordo,Traveller,grey,truck,company,71783154,2025-10-01,2022-10-01
+RP-783-O,Breva,Mini,silver,passenger car,person,P02289,2014-10-01,2014-01-01
+RT-987-I,Saro,SUV 7,white,passenger car,person,P01911,2021-07-01,2021-07-01
+RU-872-X,Vanta,Arro,red,passenger car,person,P01519,2024-11-01,2018-01-01
+RX-860-O,Saro,S1,white,passenger car,person,P02375,2017-12-01,2010-09-01
+RZ-497-U,Kordo,K3,white,passenger car,person,P00150,2025-08-01,2008-07-01
+S-134-EF,Kordo,K3,white,passenger car,person,P00493,2022-07-01,2022-07-01
+S-184-UH,Vanta,Arro,white,passenger car,person,P00286,2024-09-01,2024-09-01
+S-197-EN,Kordo,Traveller,grey,van,company,71870104,2020-03-01,2012-05-01
+S-300-EG,Moltz,Cargo,white,van,company,70291412,2025-02-01,2013-05-01
+S-305-OB,Vanta,Civo,grey,passenger car,person,P01230,2020-07-01,2018-02-01
+S-361-NA,Saro,S1,black,passenger car,person,P02421,2021-02-01,2016-07-01
+S-497-ZI,Vanta,Arro,black,passenger car,person,P01429,2022-10-01,2022-10-01
+S-510-VA,Kordo,K5,grey,passenger car,person,P00305,2024-12-01,2011-02-01
+S-525-SI,Vanta,Stella Estate,black,passenger car,person,P01505,2019-10-01,2009-01-01
+S-574-OG,Vanta,Civo,white,passenger car,person,P00875,2018-12-01,2018-12-01
+S-617-AL,Tellan,Urban,black,passenger car,person,P01335,2024-12-01,2014-07-01
+S-637-UX,Vanta,Stella Estate,white,passenger car,person,P01760,2018-06-01,2018-02-01
+S-638-GE,Vanta,Arro,black,passenger car,person,P00830,2018-11-01,2018-11-01
+S-704-OF,Saro,SUV 7,red,passenger car,person,P02245,2017-10-01,2010-08-01
+S-803-TE,Kordo,K3,black,passenger car,person,P00123,2021-12-01,2011-01-01
+S-830-JE,Moltz,City Van,white,van,company,72625836,2023-08-01,2017-10-01
+S-875-EV,Vanta,Stella Estate,red,passenger car,person,P00537,2024-09-01,2016-04-01
+S-910-EV,Breva,Sport,silver,passenger car,person,P01215,2023-11-01,2014-08-01
+S-938-AJ,Kordo,Traveller,grey,van,company,70500736,2022-01-01,2022-01-01
+S-943-ZE,Vanta,Arro,beige,passenger car,person,P00460,2014-04-01,2012-06-01
+SE-251-F,Moltz,Cargo,blue,van,company,71934355,2018-01-01,2012-06-01
+SE-323-L,Vanta,Arro,black,passenger car,person,P01641,2022-09-01,2022-09-01
+SE-643-H,Tellan,Touring,silver,passenger car,person,P00124,2025-01-01,2025-01-01
+SE-684-K,Moltz,Cargo,white,van,company,71098961,2020-11-01,2020-11-01
+SF-192-U,Breva,Sport,white,passenger car,person,P01608,2022-03-01,2020-05-01
+SF-380-Q,Breva,Familia,blue,passenger car,person,P00116,2015-02-01,2011-03-01
+SF-442-A,Saro,S1,blue,passenger car,person,P00694,2021-07-01,2016-03-01
+SH-082-E,Saro,S4 Hybrid,grey,passenger car,person,P00835,2024-06-01,2014-09-01
+SH-618-I,Breva,Mini,grey,passenger car,person,P01865,2015-08-01,2014-08-01
+SI-136-L,Tellan,Touring,beige,passenger car,person,P01877,2021-06-01,2010-09-01
+SI-894-T,Saro,S4 Hybrid,silver,passenger car,person,P00901,2021-10-01,2021-10-01
+SL-321-U,Kordo,K5,blue,passenger car,person,P00098,2024-11-01,2024-11-01
+SQ-128-H,Tellan,Touring,blue,passenger car,person,P01652,2025-03-01,2014-08-01
+SQ-401-Z,Kordo,Traveller,grey,van,company,71871282,2020-01-01,2020-01-01
+SQ-832-S,Tellan,Touring,green,passenger car,person,P00919,2021-03-01,2019-06-01
+SR-165-E,Vanta,Stella Estate,grey,passenger car,person,P01741,2025-12-01,2025-12-01
+SR-408-I,Saro,SUV 7,silver,passenger car,person,P01058,2023-12-01,2023-12-01
+ST-154-I,Vanta,Stella Estate,white,passenger car,person,P00359,2019-05-01,2019-05-01
+T-048-ZQ,Saro,S1,green,passenger car,person,P01871,2023-10-01,2020-01-01
+T-125-QK,Breva,Familia,beige,passenger car,person,P01694,2025-05-01,2025-05-01
+T-322-FU,Vanta,Arro,blue,passenger car,person,P00908,2025-05-01,2012-05-01
+T-333-AV,Vanta,Civo,white,passenger car,person,P01019,2023-10-01,2017-04-01
+T-673-AS,Saro,SUV 7,grey,passenger car,person,P02161,2025-12-01,2025-12-01
+T-721-KO,Saro,SUV 7,black,passenger car,person,P00982,2022-11-01,2022-11-01
+T-875-JO,Moltz,City Van,white,van,company,70223929,2022-11-01,2020-11-01
+T-929-QB,Vanta,Civo,black,passenger car,person,P02498,2023-07-01,2015-12-01
+T-939-BA,Vanta,Arro,grey,passenger car,person,P00393,2023-12-01,2023-12-01
+T-953-GQ,Kordo,Traveller,grey,van,company,72338777,2020-10-01,2019-05-01
+T-996-BA,Vanta,Stella Estate,white,passenger car,person,P00753,2025-11-01,2015-09-01
+TA-594-X,Vanta,Stella Estate,white,passenger car,person,P00203,2019-09-01,2019-09-01
+TA-649-P,Saro,SUV 7,beige,passenger car,person,P01550,2025-02-01,2025-02-01
+TE-885-K,Kordo,Traveller,white,van,company,70942707,2023-08-01,2017-01-01
+TF-577-I,Kordo,Traveller,white,van,company,70557114,2018-11-01,2017-07-01
+TI-233-L,Kordo,Traveller,red,passenger car,person,P00072,2020-03-01,2020-03-01
+TI-585-X,Breva,Familia,blue,passenger car,person,P00945,2017-03-01,2012-08-01
+TI-626-B,Vanta,Arro,white,passenger car,person,P02098,2025-05-01,2025-05-01
+TJ-309-O,Kordo,Traveller,white,van,company,72125980,2024-05-01,2024-05-01
+TL-622-U,Moltz,Cargo,white,van,company,70804002,2021-07-01,2012-07-01
+TN-376-Q,Kordo,K5,grey,passenger car,person,P01237,2016-01-01,2014-05-01
+TO-300-F,Saro,S4 Hybrid,grey,passenger car,person,P02071,2017-12-01,2015-01-01
+TO-707-J,Breva,Mini,red,passenger car,person,P00806,2023-05-01,2023-05-01
+TP-616-O,Moltz,Cargo L,blue,van,company,71270852,2024-12-01,2018-07-01
+TQ-790-D,Tellan,Urban,black,passenger car,person,P00026,2025-03-01,2025-03-01
+TR-530-A,Kordo,K5,white,passenger car,person,P02053,2014-06-01,2013-07-01
+TT-195-U,Moltz,Cargo L,blue,van,company,72700403,2022-09-01,2021-02-01
+TU-061-Z,Saro,S1,black,passenger car,person,P01435,2025-06-01,2020-04-01
+TU-544-T,Breva,Familia,black,passenger car,person,P01056,2025-06-01,2025-06-01
+TU-566-S,Breva,Mini,green,passenger car,person,P01351,2019-07-01,2019-07-01
+TV-733-A,Moltz,Cargo L,white,van,company,70051467,2023-09-01,2023-01-01
+TZ-451-Q,Tellan,Urban,green,passenger car,person,P00698,2015-06-01,2009-05-01
+U-061-HZ,Vanta,Civo,black,passenger car,person,P00736,2016-09-01,2008-08-01
+U-110-LX,Moltz,Cargo L,grey,van,company,70256823,2019-07-01,2014-09-01
+U-135-FF,Tellan,Urban,beige,passenger car,person,P00819,2023-05-01,2008-10-01
+U-159-FD,Saro,S1,white,passenger car,person,P00721,2022-03-01,2022-03-01
+U-177-TS,Vanta,Stella Estate,grey,passenger car,person,P00485,2023-06-01,2020-01-01
+U-210-JS,Tellan,Urban,blue,passenger car,person,P00997,2020-02-01,2011-03-01
+U-215-FN,Kordo,K5,black,passenger car,person,P01571,2022-09-01,2022-04-01
+U-245-GF,Kordo,Traveller,grey,passenger car,person,P00126,2025-02-01,2018-12-01
+U-258-JB,Tellan,Urban,white,passenger car,person,P00097,2023-09-01,2019-09-01
+U-258-XZ,Moltz,Cargo L,blue,truck,company,70159970,2019-04-01,2013-12-01
+U-264-XN,Vanta,Arro,black,passenger car,person,P00629,2019-08-01,2019-08-01
+U-279-FG,Tellan,Urban,blue,passenger car,person,P01085,2020-06-01,2012-12-01
+U-287-RH,Breva,Mini,beige,passenger car,person,P02334,2018-09-01,2018-09-01
+U-290-GH,Breva,Familia,white,passenger car,person,P00934,2021-09-01,2012-09-01
+U-341-HK,Breva,Familia,black,passenger car,person,P00737,2020-01-01,2008-10-01
+U-345-DK,Tellan,Touring,silver,passenger car,person,P00789,2023-08-01,2010-03-01
+U-445-HV,Moltz,Cargo L,white,truck,company,70683972,2024-06-01,2024-06-01
+U-497-DP,Moltz,City Van,white,van,company,71627912,2022-10-01,2017-03-01
+U-556-TV,Tellan,Touring,silver,passenger car,person,P00346,2017-05-01,2015-03-01
+U-560-HN,Saro,S1,green,passenger car,person,P01902,2025-10-01,2025-10-01
+U-571-ZL,Vanta,Arro,grey,passenger car,person,P02019,2022-06-01,2017-12-01
+U-601-GK,Kordo,Traveller,blue,van,company,70159970,2020-07-01,2020-07-01
+U-669-LS,Kordo,K3,grey,passenger car,person,P00325,2024-05-01,2010-10-01
+U-769-RK,Kordo,K3,silver,passenger car,person,P00593,2020-12-01,2020-12-01
+U-800-PD,Kordo,K5,black,passenger car,person,P01527,2016-08-01,2014-07-01
+U-831-KP,Vanta,Stella Estate,black,passenger car,person,P01139,2025-08-01,2025-08-01
+U-902-LX,Vanta,Arro,white,passenger car,person,P01330,2022-02-01,2015-12-01
+U-928-PL,Saro,S1,grey,passenger car,person,P01241,2022-12-01,2012-06-01
+U-971-HB,Breva,Familia,red,passenger car,person,P01340,2022-04-01,2022-04-01
+UB-333-F,Saro,S4 Hybrid,blue,passenger car,person,P01872,2024-04-01,2024-04-01
+UB-333-X,Breva,Familia,white,passenger car,person,P01974,2019-06-01,2019-06-01
+UB-561-R,Kordo,K3,blue,passenger car,person,P01200,2021-06-01,2021-06-01
+UD-435-P,Vanta,Stella Estate,beige,passenger car,person,P01093,2024-08-01,2024-08-01
+UD-864-H,Vanta,Civo,white,passenger car,person,P01033,2018-12-01,2016-10-01
+UF-814-R,Vanta,Civo,silver,passenger car,person,P02309,2020-07-01,2020-07-01
+UF-929-G,Breva,Sport,red,passenger car,person,P02143,2022-03-01,2017-03-01
+UF-990-K,Vanta,Stella Estate,grey,passenger car,person,P01024,2024-06-01,2012-04-01
+UG-095-D,Vanta,Arro,grey,passenger car,person,P00215,2022-12-01,2008-06-01
+UJ-458-H,Saro,SUV 7,white,passenger car,person,P00292,2023-06-01,2023-06-01
+UJ-779-D,Breva,Mini,silver,passenger car,person,P02453,2020-03-01,2015-02-01
+UK-178-X,Saro,SUV 7,blue,passenger car,person,P02109,2024-05-01,2024-05-01
+UK-268-L,Breva,Mini,white,passenger car,person,P02033,2021-09-01,2016-02-01
+UK-435-R,Kordo,K5,silver,passenger car,person,P02034,2024-05-01,2008-11-01
+UK-560-K,Breva,Familia,black,passenger car,person,P01560,2015-10-01,2014-02-01
+UL-497-B,Breva,Mini,grey,passenger car,person,P01111,2019-05-01,2019-05-01
+UN-147-V,Saro,S1,white,passenger car,person,P00256,2018-12-01,2018-12-01
+UR-436-X,Saro,S4 Hybrid,green,passenger car,person,P00853,2024-10-01,2019-12-01
+US-125-S,Moltz,Cargo L,blue,van,company,71786120,2022-11-01,2022-11-01
+US-617-J,Vanta,Stella Estate,white,passenger car,person,P01015,2020-02-01,2020-02-01
+US-946-D,Kordo,K5,black,passenger car,person,P02446,2017-04-01,2011-08-01
+UT-034-G,Tellan,Urban,white,passenger car,person,P02018,2025-11-01,2014-11-01
+UT-358-G,Moltz,City Van,white,van,company,70200316,2020-11-01,2019-02-01
+UT-676-N,Kordo,K5,silver,passenger car,person,P00187,2023-03-01,2021-06-01
+UV-603-B,Vanta,Arro,black,passenger car,person,P01143,2022-03-01,2010-10-01
+UX-631-K,Kordo,Traveller,blue,van,company,70859590,2021-01-01,2015-11-01
+UZ-340-J,Breva,Sport,beige,passenger car,person,P00691,2022-02-01,2015-12-01
+V-040-RE,Kordo,K3,white,passenger car,person,P01651,2017-09-01,2016-05-01
+V-140-SU,Breva,Familia,black,passenger car,person,P01725,2024-07-01,2018-01-01
+V-191-HO,Kordo,K5,black,passenger car,person,P01138,2024-05-01,2017-10-01
+V-225-UB,Vanta,Civo,grey,passenger car,person,P01671,2022-05-01,2022-05-01
+V-239-XO,Tellan,Touring,black,passenger car,person,P01113,2018-01-01,2008-02-01
+V-274-EZ,Vanta,Stella Estate,silver,passenger car,person,P01365,2024-06-01,2010-06-01
+V-285-ES,Tellan,Touring,blue,passenger car,person,P01054,2025-07-01,2023-11-01
+V-307-EX,Vanta,Stella Estate,grey,passenger car,person,P00792,2024-11-01,2019-10-01
+V-319-HE,Kordo,K3,beige,passenger car,person,P00995,2022-08-01,2018-01-01
+V-326-VO,Vanta,Stella Estate,green,passenger car,person,P01980,2022-12-01,2022-12-01
+V-334-QS,Vanta,Civo,beige,passenger car,person,P01068,2014-10-01,2013-03-01
+V-372-LO,Moltz,Cargo,white,truck,company,72558358,2022-09-01,2022-08-01
+V-434-AF,Vanta,Arro,beige,passenger car,person,P01061,2024-06-01,2015-06-01
+V-443-RE,Vanta,Arro,black,passenger car,person,P01724,2023-10-01,2023-10-01
+V-454-SQ,Saro,SUV 7,silver,passenger car,person,P01169,2023-07-01,2023-07-01
+V-468-NI,Kordo,Traveller,grey,passenger car,person,P00018,2019-12-01,2019-12-01
+V-520-OV,Vanta,Civo,beige,passenger car,person,P01095,2017-05-01,2009-07-01
+V-539-AD,Vanta,Arro,grey,passenger car,person,P00782,2024-12-01,2016-05-01
+V-583-IT,Kordo,Traveller,grey,van,company,71560633,2020-08-01,2014-04-01
+V-679-EH,Breva,Mini,silver,passenger car,person,P01728,2021-03-01,2021-03-01
+V-747-NU,Tellan,Touring,white,passenger car,person,P00489,2017-12-01,2012-02-01
+V-763-AJ,Tellan,Touring,white,passenger car,person,P01947,2020-03-01,2020-03-01
+V-795-VE,Saro,S4 Hybrid,beige,passenger car,person,P01480,2022-03-01,2012-12-01
+V-867-XO,Moltz,Cargo,white,van,company,71382318,2018-11-01,2013-05-01
+V-915-IH,Tellan,Touring,silver,passenger car,person,P01782,2024-09-01,2024-09-01
+V-951-TI,Breva,Sport,white,passenger car,person,P02383,2016-03-01,2016-03-01
+V-983-HA,Saro,S1,white,passenger car,person,P01928,2020-07-01,2010-04-01
+V-999-AG,Vanta,Stella Estate,silver,passenger car,person,P00633,2021-11-01,2008-11-01
+VA-618-T,Tellan,Touring,red,passenger car,person,P00530,2020-07-01,2009-08-01
+VA-691-J,Kordo,Traveller,black,passenger car,person,P02470,2021-02-01,2012-12-01
+VB-582-A,Kordo,K3,blue,passenger car,person,P01986,2022-03-01,2022-03-01
+VD-239-A,Tellan,Touring,silver,passenger car,person,P01634,2025-07-01,2025-07-01
+VE-202-S,Kordo,K3,beige,passenger car,person,P00776,2021-08-01,2018-06-01
+VF-006-A,Moltz,City Van,grey,truck,company,70074821,2019-02-01,2014-12-01
+VF-478-E,Vanta,Arro,white,passenger car,person,P01678,2017-07-01,2008-02-01
+VF-819-A,Moltz,City Van,white,truck,company,72558358,2017-09-01,2013-11-01
+VG-609-U,Kordo,Traveller,red,passenger car,person,P00943,2015-04-01,2013-04-01
+VI-566-T,Saro,S1,black,passenger car,person,P02029,2019-02-01,2016-09-01
+VI-604-J,Saro,S4 Hybrid,beige,passenger car,person,P01318,2024-01-01,2024-01-01
+VI-655-R,Breva,Familia,silver,passenger car,person,P01362,2022-12-01,2019-08-01
+VI-841-V,Kordo,K5,green,passenger car,person,P01421,2020-01-01,2020-01-01
+VI-964-P,Tellan,Touring,grey,passenger car,person,P00036,2025-05-01,2008-08-01
+VL-496-Q,Saro,SUV 7,blue,passenger car,person,P01564,2015-07-01,2008-04-01
+VO-228-B,Vanta,Arro,grey,passenger car,person,P01961,2022-03-01,2014-02-01
+VP-859-E,Vanta,Civo,black,passenger car,person,P00076,2025-06-01,2012-11-01
+VP-887-A,Kordo,Traveller,red,passenger car,person,P00836,2017-10-01,2017-10-01
+VQ-151-S,Saro,S1,black,passenger car,person,P00636,2024-01-01,2009-05-01
+VQ-802-N,Kordo,Traveller,grey,van,company,70932605,2022-08-01,2014-09-01
+VR-074-I,Vanta,Civo,white,passenger car,person,P00904,2016-07-01,2016-07-01
+VS-677-Q,Tellan,Touring,white,passenger car,person,P01666,2021-06-01,2011-04-01
+VS-704-U,Kordo,K3,grey,passenger car,person,P01978,2025-04-01,2025-04-01
+VU-888-X,Vanta,Stella Estate,white,passenger car,person,P00038,2021-07-01,2011-09-01
+X-053-ZQ,Breva,Mini,silver,passenger car,person,P02040,2018-01-01,2018-01-01
+X-195-LO,Moltz,Cargo L,white,van,company,72595502,2018-07-01,2012-01-01
+X-416-IS,Breva,Familia,beige,passenger car,person,P01992,2022-02-01,2012-08-01
+X-645-OD,Kordo,K5,silver,passenger car,person,P01630,2015-11-01,2015-09-01
+X-720-ZU,Vanta,Civo,beige,passenger car,person,P01312,2021-07-01,2012-03-01
+X-732-UL,Tellan,Urban,silver,passenger car,person,P00357,2019-07-01,2019-07-01
+X-770-IR,Vanta,Stella Estate,grey,passenger car,person,P01297,2024-03-01,2024-03-01
+X-773-UX,Saro,S4 Hybrid,black,passenger car,person,P00094,2021-12-01,2012-05-01
+X-823-IB,Breva,Mini,black,passenger car,person,P00247,2016-06-01,2011-05-01
+X-962-LE,Vanta,Stella Estate,red,passenger car,person,P01690,2022-12-01,2022-12-01
+XB-066-Q,Vanta,Stella Estate,black,passenger car,person,P02283,2021-10-01,2021-10-01
+XB-659-A,Vanta,Stella Estate,black,passenger car,person,P00603,2014-04-01,2013-01-01
+XD-501-Q,Vanta,Stella Estate,grey,passenger car,person,P00516,2016-03-01,2012-07-01
+XE-037-D,Breva,Mini,silver,passenger car,person,P00963,2019-09-01,2012-12-01
+XE-598-F,Kordo,Traveller,grey,van,company,71188572,2019-03-01,2019-03-01
+XG-989-O,Tellan,Urban,silver,passenger car,person,P01627,2022-03-01,2015-10-01
+XH-122-O,Vanta,Arro,blue,passenger car,person,P02285,2014-06-01,2008-10-01
+XI-268-P,Moltz,City Van,blue,truck,company,72418143,2022-11-01,2018-07-01
+XL-857-U,Vanta,Stella Estate,blue,passenger car,person,P01020,2023-10-01,2016-03-01
+XO-323-K,Vanta,Arro,grey,passenger car,person,P00559,2023-10-01,2023-10-01
+XO-500-L,Vanta,Arro,white,passenger car,person,P00459,2025-10-01,2021-04-01
+XO-557-F,Vanta,Civo,blue,passenger car,person,P01943,2024-10-01,2021-12-01
+XO-798-L,Kordo,K5,black,passenger car,person,P02192,2024-02-01,2019-03-01
+XP-083-A,Vanta,Civo,beige,passenger car,person,P00010,2018-06-01,2018-06-01
+XP-918-U,Vanta,Civo,grey,passenger car,person,P01119,2025-01-01,2025-01-01
+XQ-097-B,Breva,Familia,grey,passenger car,person,P00290,2016-04-01,2016-03-01
+XQ-303-G,Breva,Sport,grey,passenger car,person,P01810,2017-05-01,2008-09-01
+XS-769-U,Tellan,Touring,white,passenger car,person,P01920,2023-02-01,2023-02-01
+XU-055-F,Tellan,Urban,white,passenger car,person,P01794,2014-09-01,2009-11-01
+XU-714-G,Kordo,K5,silver,passenger car,person,P01846,2021-09-01,2020-11-01
+XZ-198-E,Breva,Mini,silver,passenger car,person,P01153,2023-05-01,2023-05-01
+Z-100-ZO,Breva,Familia,silver,passenger car,person,P02493,2021-08-01,2017-09-01
+Z-106-IB,Kordo,Traveller,silver,passenger car,person,P02022,2025-01-01,2016-06-01
+Z-151-FQ,Saro,S1,green,passenger car,person,P01459,2024-06-01,2024-06-01
+Z-162-SA,Moltz,Cargo,grey,truck,company,70074821,2025-08-01,2025-08-01
+Z-223-ZE,Vanta,Stella Estate,red,passenger car,person,P00839,2022-08-01,2008-08-01
+Z-273-OH,Breva,Familia,white,passenger car,person,P00060,2021-12-01,2016-06-01
+Z-416-RO,Vanta,Stella Estate,white,passenger car,person,P00011,2023-06-01,2008-08-01
+Z-526-AS,Breva,Sport,silver,passenger car,person,P00278,2023-10-01,2023-07-01
+Z-638-LI,Vanta,Civo,silver,passenger car,person,P01844,2019-11-01,2011-02-01
+Z-739-IZ,Vanta,Civo,red,passenger car,person,P01411,2025-04-01,2025-04-01
+Z-753-IR,Vanta,Civo,red,passenger car,person,P01124,2018-12-01,2011-09-01
+Z-840-OB,Saro,S4 Hybrid,red,passenger car,person,P01691,2023-06-01,2014-01-01
+Z-946-KA,Vanta,Civo,silver,passenger car,person,P01107,2018-05-01,2009-10-01
+Z-963-VI,Breva,Sport,grey,passenger car,person,P01345,2014-03-01,2010-09-01
+Z-985-DO,Saro,SUV 7,red,passenger car,person,P02463,2017-10-01,2017-10-01
+ZA-079-P,Breva,Familia,beige,passenger car,person,P00402,2023-09-01,2013-12-01
+ZE-263-H,Vanta,Stella Estate,grey,passenger car,person,P01612,2023-03-01,2016-05-01
+ZE-951-S,Saro,SUV 7,green,passenger car,person,P00820,2024-08-01,2024-08-01
+ZF-270-A,Breva,Sport,grey,passenger car,person,P00222,2021-03-01,2013-10-01
+ZH-574-Q,Breva,Mini,blue,passenger car,person,P01955,2018-05-01,2018-05-01
+ZI-144-G,Moltz,Cargo L,blue,truck,company,71346261,2023-03-01,2017-02-01
+ZL-701-O,Saro,SUV 7,blue,passenger car,person,P00274,2018-07-01,2018-07-01
+ZO-896-S,Tellan,Touring,beige,passenger car,person,P01452,2023-04-01,2011-10-01
+ZO-962-P,Vanta,Arro,white,passenger car,person,P00191,2017-03-01,2017-03-01
+ZQ-754-F,Moltz,Cargo L,white,van,company,72125980,2017-09-01,2017-09-01
+ZR-810-O,Vanta,Arro,white,passenger car,person,P01184,2017-08-01,2008-05-01
+ZS-163-E,Saro,SUV 7,silver,passenger car,person,P00711,2020-09-01,2020-09-01
+ZU-243-R,Vanta,Stella Estate,grey,passenger car,person,P00197,2024-11-01,2024-11-01
+ZU-810-H,Tellan,Urban,black,passenger car,person,P00022,2021-09-01,2021-09-01
+ZU-814-D,Tellan,Urban,grey,passenger car,person,P00718,2016-12-01,2008-12-01
+ZX-133-Q,Moltz,Cargo,white,van,company,70388220,2019-05-01,2019-04-01

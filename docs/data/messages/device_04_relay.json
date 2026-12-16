@@ -1,0 +1,4659 @@
+{
+ "export": {
+  "app": "Relay",
+  "version": "4.12.1",
+  "owner": "+31609876972",
+  "exported_at": "2026-06-03T09:12:44Z"
+ },
+ "chats": [
+  {
+   "chat_id": 201,
+   "title": "R",
+   "participants": [
+    {
+     "name": "R",
+     "number": "+31605829129"
+    }
+   ]
+  },
+  {
+   "chat_id": 202,
+   "title": "W2 reach trucks",
+   "participants": [
+    {
+     "name": "Sanne",
+     "number": null
+    },
+    {
+     "name": "Tom",
+     "number": null
+    },
+    {
+     "name": "Lukas",
+     "number": null
+    }
+   ]
+  },
+  {
+   "chat_id": 203,
+   "title": "Mila",
+   "participants": [
+    {
+     "name": "Mila",
+     "number": null
+    }
+   ]
+  }
+ ],
+ "messages": [
+  {
+   "id": 1,
+   "chat_id": 201,
+   "sender": "R",
+   "timestamp_ms": 1776410133000,
+   "type": "text",
+   "body": "vanavond 2 pallets apart zetten. H19"
+  },
+  {
+   "id": 2,
+   "chat_id": 201,
+   "sender": "owner",
+   "timestamp_ms": 1776433709000,
+   "type": "text",
+   "body": "ok nachtdienst gefixt"
+  },
+  {
+   "id": 3,
+   "chat_id": 201,
+   "sender": "R",
+   "timestamp_ms": 1778224526000,
+   "type": "text",
+   "body": "vanavond 2 pallets apart zetten. H19"
+  },
+  {
+   "id": 4,
+   "chat_id": 201,
+   "sender": "owner",
+   "timestamp_ms": 1778248136000,
+   "type": "text",
+   "body": "ok nachtdienst gefixt"
+  },
+  {
+   "id": 5,
+   "chat_id": 201,
+   "sender": "R",
+   "timestamp_ms": 1778575267000,
+   "type": "text",
+   "body": "nieuw nr 607 844 159 oude weggooien",
+   "forwarded": true
+  },
+  {
+   "id": 6,
+   "chat_id": 201,
+   "sender": "R",
+   "timestamp_ms": 1780038914000,
+   "type": "text",
+   "body": "vanavond 2 pallets apart zetten. H19"
+  },
+  {
+   "id": 7,
+   "chat_id": 201,
+   "sender": "owner",
+   "timestamp_ms": 1780062528000,
+   "type": "text",
+   "body": "ok nachtdienst gefixt"
+  },
+  {
+   "id": 8,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775067781000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 9,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775068056000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 10,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1775068322000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 11,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775138635000,
+   "type": "text",
+   "body": "pauze?"
+  },
+  {
+   "id": 12,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775138941000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 13,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1775139109000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 14,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775154280000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 15,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775245290000,
+   "type": "text",
+   "body": "pauze?"
+  },
+  {
+   "id": 16,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775485443000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 17,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775485826000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 18,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1775486196000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 19,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775568184000,
+   "type": "text",
+   "body": "ben te laat, file op de ring"
+  },
+  {
+   "id": 20,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775568538000,
+   "type": "text",
+   "body": "koffie bij de kantine"
+  },
+  {
+   "id": 21,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1775568641000,
+   "type": "text",
+   "body": "pauze?"
+  },
+  {
+   "id": 22,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775583321000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 23,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775583444000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 24,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1775583583000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 25,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1775624992000,
+   "type": "text",
+   "body": "nieuwe collega is wel oke"
+  },
+  {
+   "id": 26,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775625051000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 27,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1775625285000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 28,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775637870000,
+   "type": "text",
+   "body": "ben te laat, file op de ring"
+  },
+  {
+   "id": 29,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775638176000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 30,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775646600000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 31,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775751532000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 32,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775751881000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 33,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1775752223000,
+   "type": "text",
+   "body": "ben er over 10 min"
+  },
+  {
+   "id": 34,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1775752549000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 35,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775838615000,
+   "type": "text",
+   "body": "pauze?"
+  },
+  {
+   "id": 36,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775838650000,
+   "type": "text",
+   "body": "pauze?"
+  },
+  {
+   "id": 37,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1775932209000,
+   "type": "text",
+   "body": "rooster is weer veranderd"
+  },
+  {
+   "id": 38,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1775932513000,
+   "type": "text",
+   "body": "rooster is weer veranderd"
+  },
+  {
+   "id": 39,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776022305000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 40,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776022345000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 41,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776022535000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 42,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776102679000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 43,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776102976000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 44,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776103254000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 45,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776245091000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 46,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776245474000,
+   "type": "text",
+   "body": "ff bellen?"
+  },
+  {
+   "id": 47,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776245801000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 48,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776318908000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 49,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776319116000,
+   "type": "text",
+   "body": "rooster is weer veranderd"
+  },
+  {
+   "id": 50,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776320551000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 51,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776320937000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 52,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776320975000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 53,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776344776000,
+   "type": "text",
+   "body": "baas zeurt weer"
+  },
+  {
+   "id": 54,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776344967000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 55,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776432644000,
+   "type": "text",
+   "body": "iemand zin om vannacht te ruilen? ik wil wel nacht"
+  },
+  {
+   "id": 56,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776516527000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 57,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776516680000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 58,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776516788000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 59,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776516920000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 60,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776578115000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 61,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776579974000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 62,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776580337000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 63,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776672831000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 64,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776673195000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 65,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776673495000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 66,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776673583000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 67,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776714095000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 68,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776714467000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 69,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776714480000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 70,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776714815000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 71,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776716966000,
+   "type": "text",
+   "body": "dienst zat weer vol"
+  },
+  {
+   "id": 72,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776717213000,
+   "type": "text",
+   "body": "koffie bij de kantine"
+  },
+  {
+   "id": 73,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776717565000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 74,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776717637000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 75,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776774035000,
+   "type": "text",
+   "body": "pauze?"
+  },
+  {
+   "id": 76,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776774251000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 77,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776774476000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 78,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776797280000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 79,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776797331000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 80,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776797391000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 81,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776797784000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 82,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776857168000,
+   "type": "text",
+   "body": "regen de hele dienst"
+  },
+  {
+   "id": 83,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776857262000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 84,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1776938862000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 85,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776938905000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 86,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1776939233000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 87,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776954114000,
+   "type": "text",
+   "body": "baas zeurt weer"
+  },
+  {
+   "id": 88,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1776954272000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 89,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1776954341000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 90,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777048120000,
+   "type": "text",
+   "body": "rooster is weer veranderd"
+  },
+  {
+   "id": 91,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777048208000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 92,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777051146000,
+   "type": "text",
+   "body": "regen de hele dienst"
+  },
+  {
+   "id": 93,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777051533000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 94,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777051580000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 95,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1777051766000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 96,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777117172000,
+   "type": "text",
+   "body": "pauze?"
+  },
+  {
+   "id": 97,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777117437000,
+   "type": "text",
+   "body": "kan jij mijn dienst dinsdag doen?"
+  },
+  {
+   "id": 98,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777117575000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 99,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1777117967000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 100,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1777298192000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 101,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777386972000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 102,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777387114000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 103,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777388621000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 104,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777388774000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 105,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777388974000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 106,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1777456080000,
+   "type": "text",
+   "body": "nieuwe collega is wel oke"
+  },
+  {
+   "id": 107,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777700390000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 108,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777729735000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 109,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777730013000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 110,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777730158000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 111,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777812928000,
+   "type": "text",
+   "body": "rooster is weer veranderd"
+  },
+  {
+   "id": 112,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777813187000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 113,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1777813530000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 114,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777871443000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 115,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777871679000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 116,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777871817000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 117,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777878993000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 118,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1777968940000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 119,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1777969263000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 120,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777994692000,
+   "type": "text",
+   "body": "kan jij mijn dienst dinsdag doen?"
+  },
+  {
+   "id": 121,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1777994915000,
+   "type": "text",
+   "body": "dienst zat weer vol"
+  },
+  {
+   "id": 122,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1777995240000,
+   "type": "text",
+   "body": "dienst zat weer vol"
+  },
+  {
+   "id": 123,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778134499000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 124,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778177254000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 125,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778177648000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 126,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778180183000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 127,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778180448000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 128,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778237640000,
+   "type": "text",
+   "body": "kan jij mijn dienst dinsdag doen?"
+  },
+  {
+   "id": 129,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778237997000,
+   "type": "text",
+   "body": "ben te laat, file op de ring"
+  },
+  {
+   "id": 130,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778244166000,
+   "type": "text",
+   "body": "nieuwe collega is wel oke"
+  },
+  {
+   "id": 131,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778244368000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 132,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778244714000,
+   "type": "text",
+   "body": "kan jij mijn dienst dinsdag doen?"
+  },
+  {
+   "id": 133,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1778247047000,
+   "type": "text",
+   "body": "iemand zin om vannacht te ruilen? ik wil wel nacht"
+  },
+  {
+   "id": 134,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778249330000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 135,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778249632000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 136,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1778249907000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 137,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1778250140000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 138,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1778270860000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 139,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1778270989000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 140,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1778271292000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 141,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1778271685000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 142,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778273926000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 143,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778274189000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 144,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778311415000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 145,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778311669000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 146,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778329743000,
+   "type": "text",
+   "body": "koffie bij de kantine"
+  },
+  {
+   "id": 147,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778329930000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 148,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778342896000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 149,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1778507584000,
+   "type": "text",
+   "body": "ben te laat, file op de ring"
+  },
+  {
+   "id": 150,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778507897000,
+   "type": "text",
+   "body": "regen de hele dienst"
+  },
+  {
+   "id": 151,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1778507925000,
+   "type": "text",
+   "body": "ff bellen?"
+  },
+  {
+   "id": 152,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1778508167000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 153,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778653119000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 154,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778653395000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 155,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1778653659000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 156,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778789545000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 157,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1778789924000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 158,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778790091000,
+   "type": "text",
+   "body": "ff bellen?"
+  },
+  {
+   "id": 159,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1778790336000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 160,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1778838621000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 161,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779012146000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 162,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779035301000,
+   "type": "text",
+   "body": "regen de hele dienst"
+  },
+  {
+   "id": 163,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779035657000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 164,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779051348000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 165,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779051464000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 166,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779133957000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 167,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779207998000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 168,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1779208181000,
+   "type": "text",
+   "body": "kan jij mijn dienst dinsdag doen?"
+  },
+  {
+   "id": 169,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1779208343000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 170,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1779208522000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 171,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779354740000,
+   "type": "text",
+   "body": "koffie bij de kantine"
+  },
+  {
+   "id": 172,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779449192000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 173,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1779449462000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 174,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779455357000,
+   "type": "text",
+   "body": "nieuwe collega is wel oke"
+  },
+  {
+   "id": 175,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779472652000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 176,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779514859000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 177,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779515439000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 178,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1779515581000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 179,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1779515631000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 180,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779528415000,
+   "type": "text",
+   "body": "regen de hele dienst"
+  },
+  {
+   "id": 181,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779621391000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 182,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779734668000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 183,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1779734993000,
+   "type": "text",
+   "body": "regen de hele dienst"
+  },
+  {
+   "id": 184,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779782499000,
+   "type": "text",
+   "body": "regen de hele dienst"
+  },
+  {
+   "id": 185,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1779782708000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 186,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779786205000,
+   "type": "text",
+   "body": "kraan 4 ligt weer stil"
+  },
+  {
+   "id": 187,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1779786245000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 188,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1779786375000,
+   "type": "text",
+   "body": "ben te laat, file op de ring"
+  },
+  {
+   "id": 189,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779789600000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 190,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1779789821000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 191,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1779789874000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 192,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1779789993000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 193,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1779880305000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 194,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1779880389000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 195,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1779880760000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 196,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1780000520000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 197,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1780000650000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 198,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1780001010000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 199,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1780001047000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 200,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1780061446000,
+   "type": "text",
+   "body": "iemand zin om vannacht te ruilen? ik wil wel nacht"
+  },
+  {
+   "id": 201,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1780085542000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 202,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1780085679000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 203,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1780086009000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 204,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1780126718000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 205,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1780127091000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 206,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1780127436000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 207,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1780127725000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 208,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1780127903000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 209,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1780135259000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 210,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1780135459000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 211,
+   "chat_id": 202,
+   "sender": "owner",
+   "timestamp_ms": 1780135730000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 212,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1780136008000,
+   "type": "text",
+   "body": "ik ga eerder weg vandaag"
+  },
+  {
+   "id": 213,
+   "chat_id": 202,
+   "sender": "Sanne",
+   "timestamp_ms": 1780155993000,
+   "type": "text",
+   "body": "baas zeurt weer"
+  },
+  {
+   "id": 214,
+   "chat_id": 202,
+   "sender": "Tom",
+   "timestamp_ms": 1780156230000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 215,
+   "chat_id": 202,
+   "sender": "Lukas",
+   "timestamp_ms": 1780156373000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 216,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775037299000,
+   "type": "text",
+   "body": "ik kook wel"
+  },
+  {
+   "id": 217,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775037582000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 218,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775037605000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 219,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775038347000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 220,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775038491000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 221,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775110371000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 222,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775110677000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 223,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775110727000,
+   "type": "text",
+   "body": "ben er over 10 min"
+  },
+  {
+   "id": 224,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775110940000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 225,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775110992000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 226,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775145764000,
+   "type": "text",
+   "body": "pizza of chinees"
+  },
+  {
+   "id": 227,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775162085000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 228,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775162184000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 229,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775246672000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 230,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775246819000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 231,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775378727000,
+   "type": "text",
+   "body": "moeder belde, verjaardag zondag"
+  },
+  {
+   "id": 232,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775378946000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 233,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775378957000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 234,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775379067000,
+   "type": "text",
+   "body": "kan jij de kleine ophalen?"
+  },
+  {
+   "id": 235,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775387099000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 236,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775387345000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 237,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775387375000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 238,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775505469000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 239,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775539559000,
+   "type": "text",
+   "body": "eten we vanavond?"
+  },
+  {
+   "id": 240,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775539581000,
+   "type": "text",
+   "body": "ik kook wel"
+  },
+  {
+   "id": 241,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775547515000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 242,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775547702000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 243,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775547744000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 244,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775577587000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 245,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775577694000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 246,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775577907000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 247,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775584202000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 248,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775633167000,
+   "type": "text",
+   "body": "heb je de rekening van de tandarts betaald"
+  },
+  {
+   "id": 249,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775633393000,
+   "type": "text",
+   "body": "tuin moet nog gedaan worden"
+  },
+  {
+   "id": 250,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775633517000,
+   "type": "text",
+   "body": "moeder belde, verjaardag zondag"
+  },
+  {
+   "id": 251,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775639995000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 252,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775643402000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 253,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775643718000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 254,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775643875000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 255,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775644110000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 256,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775723232000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 257,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775723625000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 258,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775749374000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 259,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775749385000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 260,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775749407000,
+   "type": "text",
+   "body": "heb jij nog melk gehaald"
+  },
+  {
+   "id": 261,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775749697000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 262,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775764593000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 263,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775764937000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 264,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775766535000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 265,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775766923000,
+   "type": "text",
+   "body": "ff bellen?"
+  },
+  {
+   "id": 266,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775766997000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 267,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775827437000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 268,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775838984000,
+   "type": "text",
+   "body": "zie je straks"
+  },
+  {
+   "id": 269,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775839076000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 270,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775895232000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 271,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775895613000,
+   "type": "text",
+   "body": "ze slaapt eindelijk"
+  },
+  {
+   "id": 272,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775895925000,
+   "type": "text",
+   "body": "tuin moet nog gedaan worden"
+  },
+  {
+   "id": 273,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775896306000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 274,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775916789000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 275,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775917100000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 276,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775917388000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 277,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775917684000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 278,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775924245000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 279,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775924343000,
+   "type": "text",
+   "body": "heb jij nog melk gehaald"
+  },
+  {
+   "id": 280,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775982984000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 281,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775983068000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 282,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775983186000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 283,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775983997000,
+   "type": "text",
+   "body": "ik kook wel"
+  },
+  {
+   "id": 284,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1775984174000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 285,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1775984319000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 286,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776014415000,
+   "type": "text",
+   "body": "ben om 6 uur thuis"
+  },
+  {
+   "id": 287,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776014530000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 288,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776014722000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 289,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776161728000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 290,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776162126000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 291,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776190690000,
+   "type": "text",
+   "body": "heb jij nog melk gehaald"
+  },
+  {
+   "id": 292,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776196760000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 293,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776197108000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 294,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776251960000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 295,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776252242000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 296,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776252405000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 297,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776252611000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 298,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776269941000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 299,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776270140000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 300,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776322288000,
+   "type": "text",
+   "body": "ben er over 10 min"
+  },
+  {
+   "id": 301,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776322680000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 302,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776323072000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 303,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776344442000,
+   "type": "text",
+   "body": "heb jij nog melk gehaald"
+  },
+  {
+   "id": 304,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776363885000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 305,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776364035000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 306,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776364211000,
+   "type": "text",
+   "body": "ik kook wel"
+  },
+  {
+   "id": 307,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776364513000,
+   "type": "text",
+   "body": "wat eten we"
+  },
+  {
+   "id": 308,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776409830000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 309,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776409993000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 310,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776410080000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 311,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776438319000,
+   "type": "text",
+   "body": "tuin moet nog gedaan worden"
+  },
+  {
+   "id": 312,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776438352000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 313,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776456944000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 314,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776457196000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 315,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776459424000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 316,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776459435000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 317,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776517545000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 318,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776530576000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 319,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776530658000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 320,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776530856000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 321,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776598970000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 322,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776599055000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 323,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776599161000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 324,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776599317000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 325,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776685167000,
+   "type": "text",
+   "body": "zie je straks"
+  },
+  {
+   "id": 326,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776685392000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 327,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776713270000,
+   "type": "text",
+   "body": "heb je de rekening van de tandarts betaald"
+  },
+  {
+   "id": 328,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776713308000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 329,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776713614000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 330,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776786856000,
+   "type": "text",
+   "body": "tuin moet nog gedaan worden"
+  },
+  {
+   "id": 331,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776786909000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 332,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776787107000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 333,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776803925000,
+   "type": "text",
+   "body": "wat eten we"
+  },
+  {
+   "id": 334,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776804076000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 335,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776804424000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 336,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776869398000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 337,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776869608000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 338,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776869986000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 339,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776870066000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 340,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776928850000,
+   "type": "text",
+   "body": "pizza of chinees"
+  },
+  {
+   "id": 341,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776929164000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 342,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776932688000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 343,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776932901000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 344,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776933081000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 345,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776937379000,
+   "type": "text",
+   "body": "ze slaapt eindelijk"
+  },
+  {
+   "id": 346,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776944646000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 347,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1776944799000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 348,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1776969092000,
+   "type": "text",
+   "body": "eten we vanavond?"
+  },
+  {
+   "id": 349,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777062689000,
+   "type": "text",
+   "body": "lief van je"
+  },
+  {
+   "id": 350,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777116627000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 351,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777130213000,
+   "type": "text",
+   "body": "wat eten we"
+  },
+  {
+   "id": 352,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777130459000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 353,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777146307000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 354,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777146531000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 355,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777146550000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 356,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777183666000,
+   "type": "text",
+   "body": "kan jij de kleine ophalen?"
+  },
+  {
+   "id": 357,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777183852000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 358,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777184246000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 359,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777200850000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 360,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777211100000,
+   "type": "text",
+   "body": "zus komt vrijdag eten"
+  },
+  {
+   "id": 361,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777230928000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 362,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777234698000,
+   "type": "text",
+   "body": "ik ben moe vandaag"
+  },
+  {
+   "id": 363,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777234930000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 364,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777271454000,
+   "type": "text",
+   "body": "auto moet naar de garage"
+  },
+  {
+   "id": 365,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777271575000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 366,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777271624000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 367,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777271738000,
+   "type": "text",
+   "body": "ben om 6 uur thuis"
+  },
+  {
+   "id": 368,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777356937000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 369,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777357262000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 370,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777357601000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 371,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777357915000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 372,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777361556000,
+   "type": "text",
+   "body": "ben om 6 uur thuis"
+  },
+  {
+   "id": 373,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777372776000,
+   "type": "text",
+   "body": "wat eten we"
+  },
+  {
+   "id": 374,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777372977000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 375,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777373282000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 376,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777373575000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 377,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777377210000,
+   "type": "text",
+   "body": "moeder belde, verjaardag zondag"
+  },
+  {
+   "id": 378,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777377417000,
+   "type": "text",
+   "body": "tuin moet nog gedaan worden"
+  },
+  {
+   "id": 379,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777377573000,
+   "type": "text",
+   "body": "zie je straks"
+  },
+  {
+   "id": 380,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777390025000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 381,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777407473000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 382,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777407646000,
+   "type": "text",
+   "body": "wat eten we"
+  },
+  {
+   "id": 383,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777407980000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 384,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777459207000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 385,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777525817000,
+   "type": "text",
+   "body": "ze slaapt eindelijk"
+  },
+  {
+   "id": 386,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777525885000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 387,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777538633000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 388,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777538697000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 389,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777578059000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 390,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777578446000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 391,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777578727000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 392,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777579077000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 393,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777645053000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 394,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777661209000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 395,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777661537000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 396,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777824805000,
+   "type": "text",
+   "body": "pizza of chinees"
+  },
+  {
+   "id": 397,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777824931000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 398,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777829784000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 399,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777830106000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 400,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777830344000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 401,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777831989000,
+   "type": "text",
+   "body": "ik kook wel"
+  },
+  {
+   "id": 402,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777832324000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 403,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777832359000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 404,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777834999000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 405,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777835370000,
+   "type": "text",
+   "body": "jij ook"
+  },
+  {
+   "id": 406,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777835538000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 407,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777838444000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 408,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777838627000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 409,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777838974000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 410,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777888098000,
+   "type": "text",
+   "body": "heb jij nog melk gehaald"
+  },
+  {
+   "id": 411,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777920164000,
+   "type": "text",
+   "body": "heb je de rekening van de tandarts betaald"
+  },
+  {
+   "id": 412,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777920498000,
+   "type": "text",
+   "body": "moeder belde, verjaardag zondag"
+  },
+  {
+   "id": 413,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1777983017000,
+   "type": "text",
+   "body": "ze slaapt eindelijk"
+  },
+  {
+   "id": 414,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777983046000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 415,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1777983246000,
+   "type": "text",
+   "body": "ben om 6 uur thuis"
+  },
+  {
+   "id": 416,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778005315000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 417,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778046300000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 418,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778046605000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 419,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778046785000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 420,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778050369000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 421,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778050731000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 422,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778073083000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 423,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778073318000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 424,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778073548000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 425,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778073620000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 426,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778074035000,
+   "type": "text",
+   "body": "ben er over 10 min"
+  },
+  {
+   "id": 427,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778147111000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 428,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778178579000,
+   "type": "text",
+   "body": "zie je straks"
+  },
+  {
+   "id": 429,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778230273000,
+   "type": "text",
+   "body": "kan jij de kleine ophalen?"
+  },
+  {
+   "id": 430,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778230349000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 431,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778337186000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 432,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778337379000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 433,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778337451000,
+   "type": "text",
+   "body": "nice"
+  },
+  {
+   "id": 434,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778352391000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 435,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778389512000,
+   "type": "text",
+   "body": "zie je straks"
+  },
+  {
+   "id": 436,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778389817000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 437,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778390089000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 438,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778390403000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 439,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778415736000,
+   "type": "text",
+   "body": "lief van je"
+  },
+  {
+   "id": 440,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778415813000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 441,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778416010000,
+   "type": "text",
+   "body": "moeder belde, verjaardag zondag"
+  },
+  {
+   "id": 442,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778416292000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 443,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778476793000,
+   "type": "text",
+   "body": "moeder belde, verjaardag zondag"
+  },
+  {
+   "id": 444,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778477013000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 445,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778477251000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 446,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778577732000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 447,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778577851000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 448,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778587187000,
+   "type": "text",
+   "body": "zie je straks"
+  },
+  {
+   "id": 449,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778587348000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 450,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778617551000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 451,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778617718000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 452,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778617894000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 453,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778618204000,
+   "type": "text",
+   "body": "moeder belde, verjaardag zondag"
+  },
+  {
+   "id": 454,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778652012000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 455,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778652315000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 456,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778692365000,
+   "type": "text",
+   "body": "ze slaapt eindelijk"
+  },
+  {
+   "id": 457,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778692556000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 458,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778692919000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 459,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778751329000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 460,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778751542000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 461,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778760550000,
+   "type": "text",
+   "body": "ben er over 10 min"
+  },
+  {
+   "id": 462,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778760807000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 463,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778761150000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 464,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778781428000,
+   "type": "text",
+   "body": "ben om 6 uur thuis"
+  },
+  {
+   "id": 465,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778790124000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 466,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778790426000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 467,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778790797000,
+   "type": "text",
+   "body": "ben er over 10 min"
+  },
+  {
+   "id": 468,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778833261000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 469,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778833649000,
+   "type": "text",
+   "body": "ff bellen?"
+  },
+  {
+   "id": 470,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778842451000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 471,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778842653000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 472,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778848798000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 473,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778849179000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 474,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778849354000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 475,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778849387000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 476,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778910860000,
+   "type": "text",
+   "body": "zus komt vrijdag eten"
+  },
+  {
+   "id": 477,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778911104000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 478,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778911243000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 479,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778911282000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 480,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778912091000,
+   "type": "text",
+   "body": "ik kook wel"
+  },
+  {
+   "id": 481,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778912453000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 482,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778912615000,
+   "type": "text",
+   "body": "ik haal wel shoarma"
+  },
+  {
+   "id": 483,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778912945000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 484,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778919809000,
+   "type": "text",
+   "body": "eten we vanavond?"
+  },
+  {
+   "id": 485,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778920109000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 486,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778920140000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 487,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1778920229000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 488,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1778932801000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 489,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779000608000,
+   "type": "text",
+   "body": "pizza of chinees"
+  },
+  {
+   "id": 490,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779000650000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 491,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779000998000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 492,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779001041000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 493,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779018066000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 494,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779102244000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 495,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779102304000,
+   "type": "text",
+   "body": "bel je zo"
+  },
+  {
+   "id": 496,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779102626000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 497,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779105500000,
+   "type": "text",
+   "body": "kan jij de kleine ophalen?"
+  },
+  {
+   "id": 498,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779114976000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 499,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779115114000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 500,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779115398000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 501,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779126602000,
+   "type": "text",
+   "body": "zus komt vrijdag eten"
+  },
+  {
+   "id": 502,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779126865000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 503,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779127077000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 504,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779127448000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 505,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779190899000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 506,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779200737000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 507,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779201034000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 508,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779201069000,
+   "type": "text",
+   "body": "ff bellen?"
+  },
+  {
+   "id": 509,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779207985000,
+   "type": "text",
+   "body": "heb je de rekening van de tandarts betaald"
+  },
+  {
+   "id": 510,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779208064000,
+   "type": "text",
+   "body": "lief van je"
+  },
+  {
+   "id": 511,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779208247000,
+   "type": "text",
+   "body": "ben om 6 uur thuis"
+  },
+  {
+   "id": 512,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779221350000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 513,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779223950000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 514,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779224002000,
+   "type": "text",
+   "body": "hahaha nee"
+  },
+  {
+   "id": 515,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779224078000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 516,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779224141000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 517,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779269364000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 518,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779269636000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 519,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779269806000,
+   "type": "text",
+   "body": "wat eten we"
+  },
+  {
+   "id": 520,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779269852000,
+   "type": "text",
+   "body": "see you"
+  },
+  {
+   "id": 521,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779283945000,
+   "type": "text",
+   "body": "kan jij de kleine ophalen?"
+  },
+  {
+   "id": 522,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779284051000,
+   "type": "text",
+   "body": "ben er over 10 min"
+  },
+  {
+   "id": 523,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779284369000,
+   "type": "text",
+   "body": "ze slaapt eindelijk"
+  },
+  {
+   "id": 524,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779284409000,
+   "type": "text",
+   "body": "👊"
+  },
+  {
+   "id": 525,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779297347000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 526,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779372211000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 527,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779372484000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 528,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779469992000,
+   "type": "text",
+   "body": "kan jij de kleine ophalen?"
+  },
+  {
+   "id": 529,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779470279000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 530,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779555205000,
+   "type": "text",
+   "body": "bbq zaterdag?"
+  },
+  {
+   "id": 531,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779555599000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 532,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779555869000,
+   "type": "text",
+   "body": "neem jij de boodschappen mee"
+  },
+  {
+   "id": 533,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779606093000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 534,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779614559000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 535,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779614848000,
+   "type": "deleted",
+   "body": null
+  },
+  {
+   "id": 536,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779615094000,
+   "type": "text",
+   "body": "no worries"
+  },
+  {
+   "id": 537,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779615249000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 538,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779623403000,
+   "type": "text",
+   "body": "ff bellen?"
+  },
+  {
+   "id": 539,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779623487000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 540,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779623628000,
+   "type": "text",
+   "body": "check je mail"
+  },
+  {
+   "id": 541,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779635704000,
+   "type": "text",
+   "body": "is goed"
+  },
+  {
+   "id": 542,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779686472000,
+   "type": "text",
+   "body": "ik ben moe vandaag"
+  },
+  {
+   "id": 543,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779686732000,
+   "type": "image",
+   "body": "<image>"
+  },
+  {
+   "id": 544,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779708767000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 545,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779709045000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 546,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779709442000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 547,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779709672000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 548,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779737256000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 549,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779742569000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 550,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779742821000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 551,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779948432000,
+   "type": "text",
+   "body": "👍"
+  },
+  {
+   "id": 552,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779948764000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 553,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779948975000,
+   "type": "text",
+   "body": "thanks bro"
+  },
+  {
+   "id": 554,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779949008000,
+   "type": "text",
+   "body": "😂😂"
+  },
+  {
+   "id": 555,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779973466000,
+   "type": "text",
+   "body": "hoe laat ben je thuis"
+  },
+  {
+   "id": 556,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779981192000,
+   "type": "text",
+   "body": "zin in friet"
+  },
+  {
+   "id": 557,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779981551000,
+   "type": "text",
+   "body": "serieus?"
+  },
+  {
+   "id": 558,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779981925000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 559,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1779994956000,
+   "type": "text",
+   "body": "eten we vanavond?"
+  },
+  {
+   "id": 560,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1779999754000,
+   "type": "text",
+   "body": "ik ben moe vandaag"
+  },
+  {
+   "id": 561,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780033616000,
+   "type": "text",
+   "body": "kom eraan"
+  },
+  {
+   "id": 562,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1780033791000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 563,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780033919000,
+   "type": "text",
+   "body": "omg"
+  },
+  {
+   "id": 564,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1780034109000,
+   "type": "text",
+   "body": "🙏"
+  },
+  {
+   "id": 565,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780060307000,
+   "type": "text",
+   "body": "lol"
+  },
+  {
+   "id": 566,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780078410000,
+   "type": "text",
+   "body": "top"
+  },
+  {
+   "id": 567,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780151000000,
+   "type": "text",
+   "body": "goed weekend"
+  },
+  {
+   "id": 568,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1780151079000,
+   "type": "text",
+   "body": "gezien?"
+  },
+  {
+   "id": 569,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780151358000,
+   "type": "text",
+   "body": "haha"
+  },
+  {
+   "id": 570,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1780151670000,
+   "type": "text",
+   "body": "ok"
+  },
+  {
+   "id": 571,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780224073000,
+   "type": "text",
+   "body": "vergeet het brood niet"
+  },
+  {
+   "id": 572,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780292432000,
+   "type": "text",
+   "body": "pizza of chinees"
+  },
+  {
+   "id": 573,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1780292692000,
+   "type": "text",
+   "body": "morgen verder"
+  },
+  {
+   "id": 574,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780340702000,
+   "type": "text",
+   "body": "wat eten we"
+  },
+  {
+   "id": 575,
+   "chat_id": 203,
+   "sender": "owner",
+   "timestamp_ms": 1780341081000,
+   "type": "text",
+   "body": "ik slaap al bijna"
+  },
+  {
+   "id": 576,
+   "chat_id": 203,
+   "sender": "Mila",
+   "timestamp_ms": 1780341120000,
+   "type": "text",
+   "body": "nice"
+  }
+ ]
+}
