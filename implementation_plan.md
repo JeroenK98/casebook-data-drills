@@ -289,23 +289,28 @@ A detailed list of all 90 exercises (title, type, datasets, skills, typical erro
 ├── README.md                 neutral description, how to run locally
 ├── LICENSE                   MIT for code, CC BY 4.0 for content and data
 ├── generator/                Python package that builds the fictional world and all datasets
+│   ├── common.py             constants, identifiers, helpers
 │   ├── world.py, telecom.py, vehicles.py, port.py, work.py, money.py, messages.py
-│   ├── storylines.py         injects the storylines and red herrings
-│   ├── quirks.py             export-format noise per source
-│   └── validate.py
+│   ├── story.py              the cast, the storylines and red herrings
+│   ├── build.py              writes every dataset, the codebooks' catalog and ground_truth.json
+│   └── validate.py           checks that every storyline can be recovered
 ├── content/
 │   ├── syllabus.md           all 90 exercises in one overview
-│   ├── exercises/NNN-slug/   task.md, starter.py or .sql, solution.*, check.py, hints.md, explanation.md, meta.json, wrong/*.py (known-wrong answers)
-│   ├── cases/                case-file briefings and steps
+│   ├── exercises/NNN-slug.md one file per exercise: front matter plus sections
+│   │                         (Task, Setup, Starter, Solution, Check, Wrong: ..., Hints, Explanation,
+│   │                          and Model answer / Checklist for writing exercises)
+│   ├── cases/                case-file briefings (A, B, C)
 │   ├── reference/            reference notes
 │   └── codebooks/            one per dataset
 ├── tools/
 │   ├── build.py              compiles content/ into JSON for the site
 │   └── test_exercises.py     runs every solution and every known-wrong answer against its checks
 └── docs/                     the published site
-    ├── index.html, css/, js/, fonts/, vendor/
-    ├── data/                 generated datasets
-    └── exercises/            compiled exercise JSON
+    ├── index.html, sw.js, css/, js/
+    ├── py/casebook.py        runner, checker and shared loaders, loaded into Pyodide
+    ├── data/                 generated datasets and catalog.json
+    ├── exercises/            compiled exercise JSON
+    └── course.json, cases.json, reference.json
 ```
 
 ---
@@ -350,15 +355,29 @@ The feedback moment after step 8 is not a hard stop: I keep building unless told
 - **SQLite as the SQL dialect.** It runs in Pyodide without extra downloads. Where SQLite differs from larger databases (dates, window functions), the Reference notes say so.
 - **This file is renamed** from `implementation.md` to `implementation_plan.md`; the earlier content is merged in here.
 
-## 10. Still open (proposals in brackets; sign-off on this plan accepts the proposals unless noted otherwise)
+## 10. Decided at sign-off
 
-- **D1. Repo name.** [`casebook-data-drills`; alternatives `daily-data-drill`, `veldhaven-data-lab`.]
-- **D2. What counts as a real attempt before the solution unlocks.** [At least three checked runs with changed code, or 15 minutes on the exercise.]
-- **D3. What to show after a missed day.** [The next unfinished exercise, so nothing is skipped.]
-- **D4. Who pushes to GitHub.** This machine has no GitHub CLI and no SSH key, so I cannot push yet. [You create the empty public repo on github.com and set up authentication once, for example by installing the GitHub CLI and running `gh auth login`, or by adding an SSH key. After that I commit and push after every meaningful step.]
-- **D5. Phone number range.** [Use a `+31 6` block I can confirm is not issued; if none can be confirmed, use a visibly fictional prefix and say so in the codebook.]
-- **D6. Pace.** [Five sessions a week for 18 weeks. If less time is available, phases I–II can be compressed.]
+- **D1. Repo name.** `casebook-data-drills`, at github.com/JeroenK98/casebook-data-drills.
+- **D2. Solution unlock.** After three checked runs with changed code, or 15 minutes on the exercise.
+- **D3. After a missed day.** Today shows the next unfinished exercise; nothing is skipped.
+- **D4. Pushing.** Through the existing HTTPS login in the macOS keychain. Commits are pushed after each meaningful step.
+- **D5. Phone numbers.** All numbers use `+31 6 0` followed by seven digits, a visibly fictional range; the README and codebooks say so.
+- **D6. Pace.** Five sessions a week for 18 weeks.
 
-## 11. Status
+## 11. Deviations from the plan
 
-16 December 2026: plan rewritten and expanded from the earlier version. Waiting for sign-off. Nothing built yet.
+- **One file per exercise.** Each exercise is a single Markdown file with named sections instead of a folder of separate files. Easier to read, review and test; `tools/build.py` splits it.
+- **Shared loaders.** From Phase V on, the setup of an exercise may call helpers in `casebook.py` (`load_calls`, `read_kwik`, `read_relay`, `load_messages`) that do what earlier exercises taught, so later exercises start from clean tables.
+- **Extra datasets.** `staff_register`, `tracker_installations` and `cell_dump_vct` (two night windows) were added; bank data comes as two exports in different formats (`bank_a_transactions`, `bank_b_transactions`). 34 datasets, about 49 MB in all; the cell plan has 702 cells.
+- **ANPR period.** 1 March to 20 April 2026, to keep the file size down.
+- **Realism additions.** Reissued phone numbers (one number changes owner in March, several contacts had an earlier owner), rest days after night shifts, tracker logs that match the pings, multi-line chat messages, container numbers written in three different ways.
+- **Case files.** A: the night of 16 April (four sessions). B: the fruit importer (three). C: one person, four numbers (four). The final report in C covers storylines 1, 2, 3 and 5.
+
+## 12. Status
+
+- 16 December 2026: plan signed off.
+- Generator, validation and ground truth: done. `python3 -m generator` rebuilds all data in about 12 seconds; `python3 -m generator.validate` passes.
+- Site: done (tabs Today, Course, Case Files, Data Library, Reference, Progress, About; Pyodide runner in a worker; SQLite; checks, hints, solution lock, Predict and Brief types; progress in the browser with export and import; offline after the first visit).
+- Exercises: all 90 written; every reference solution passes and every known-wrong answer fails (`python3 tools/test_exercises.py`).
+- Case files A, B, C and ten reference notes: done.
+- Remaining: full browser test and publication on GitHub Pages (settings → Pages → branch `main`, folder `/docs`).
