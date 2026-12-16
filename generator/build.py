@@ -210,7 +210,7 @@ def _write_provider_c(df, path):
         other = r.b_number if r.direction == "out" else r.a_number
         ws.append([
             "0" + r.target[3:], r.start_local.strftime("%d-%m-%Y"), r.start_local.strftime("%H:%M:%S"),
-            "uitgaand" if r.direction == "out" else "inkomend", ("0" + other[3:]) if other else "",
+            "uitgaand" if r.direction == "out" else "inkomend", int(other[3:]) if other else None,  # stored as a number: the zero is gone
             int(r.duration_s), {"voice": "spraak", "sms": "sms", "data": "data"}[r.event_type], int(r.cell_id), r.imei,
         ])
     ws.append([])

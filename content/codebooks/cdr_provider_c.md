@@ -11,7 +11,7 @@ Historical traffic data from provider C, delivered as an Excel workbook with a t
 | Datum | Date, `dd-mm-yyyy`, stored as text |
 | Tijd | Time, `HH:MM:SS`, local time |
 | Richting | `uitgaand` (outgoing) or `inkomend` (incoming) |
-| Andere partij | The other number; empty for data |
+| Andere partij | The other number; empty for data. Stored by Excel as a number |
 | Duur (sec) | Duration in seconds |
 | Soort | `spraak` (voice), `sms` or `data` |
 | Celid | Cell of the target |
