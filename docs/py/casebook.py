@@ -335,9 +335,11 @@ def _column_diff(g, e, tol):
         except Exception:
             diff = (g.astype(str) != e.astype(str)).to_numpy()
     else:
-        ga = g.astype(object).where(g.notna(), None).map(_norm_item)
-        ea = e.astype(object).where(e.notna(), None).map(_norm_item)
-        diff = (ga != ea).to_numpy()
+        gn, en = g.isna().to_numpy(), e.isna().to_numpy()
+        ga = g.astype(object).map(lambda x: None if x is None or (isinstance(x, float) and x != x) else _norm_item(x))
+        ea = e.astype(object).map(lambda x: None if x is None or (isinstance(x, float) and x != x) else _norm_item(x))
+        same = np.array([a == b for a, b in zip(ga, ea)], dtype=bool)
+        diff = ~((gn & en) | (~gn & ~en & same))
     idx = np.flatnonzero(diff)
     return int(idx[0]) if len(idx) else None
 

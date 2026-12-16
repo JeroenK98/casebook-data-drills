@@ -48,6 +48,58 @@ def notation(rng, num: str) -> str:
     return num[1:]
 
 
+def _recycle_numbers(subs, cdr, w, rng):
+    """Numbers get reissued. Give a few contact numbers an earlier owner, and transfer one
+    to a housemate in the middle of the period, so that 'who had this number then?' matters."""
+    subs = subs.copy()
+    a = cdr[cdr.provider == "A"]
+    targets = set(cdr.target)
+    seen = pd.concat([a.a_number, a.b_number]).dropna()
+    counts = seen[~seen.isin(targets)].value_counts()
+    single = subs.msisdn.value_counts()
+    single = set(single[single == 1].index)
+    owned = subs[subs.owner_person_id.notna() & subs.msisdn.isin(single)].set_index("msisdn")
+    cand = sorted(n for n in counts.index if n in owned.index and counts[n] >= 4)
+    rng.shuffle(cand)
+    persons = w.persons
+    housemates = persons.groupby("address_id").person_id.apply(list)
+    new_rows = []
+    # one transfer to a housemate within the period, for a number active before and after 15 March
+    t_local = a.start_local.astype(str)
+    for n in cand:
+        owner = owned.loc[n, "owner_person_id"]
+        addr = persons.set_index("person_id").loc[owner, "address_id"]
+        mates = [p for p in housemates.get(addr, []) if p != owner]
+        before = ((a.a_number == n) | (a.b_number == n)) & (t_local < "2026-03-16")
+        after = ((a.a_number == n) | (a.b_number == n)) & (t_local >= "2026-03-16")
+        if mates and before.sum() >= 3 and after.sum() >= 3:
+            i = subs.index[subs.msisdn == n][0]
+            subs.loc[i, "end_date"] = "2026-03-15"
+            row = subs.loc[i].copy()
+            row["start_date"], row["end_date"], row["owner_person_id"] = "2026-03-16", None, mates[0]
+            new_rows.append(row)
+            cand.remove(n)
+            break
+    # earlier owners, before the period
+    pool = persons.person_id.tolist()
+    for n in cand[:6]:
+        i = subs.index[subs.msisdn == n][0]
+        new_start = pd.Timestamp("2023-01-01") + pd.Timedelta(days=int(rng.integers(0, 900)))
+        cur = pd.Timestamp(subs.loc[i, "start_date"])
+        if cur < new_start:
+            subs.loc[i, "start_date"] = new_start.strftime("%Y-%m-%d")
+        else:
+            new_start = cur
+        old = subs.loc[i].copy()
+        old_end = new_start - pd.Timedelta(days=int(rng.integers(90, 240)))
+        old["start_date"] = (old_end - pd.Timedelta(days=int(rng.integers(700, 3000)))).strftime("%Y-%m-%d")
+        old["end_date"] = old_end.strftime("%Y-%m-%d")
+        old["owner_person_id"] = pool[int(rng.integers(0, len(pool)))]
+        old["imsi"] = old["imsi"][:5] + str(rng.integers(10**9, 10**10 - 1))
+        new_rows.append(old)
+    return pd.concat([subs, pd.DataFrame(new_rows)], ignore_index=True)
+
+
 def main():
     t0 = _time.time()
     if OUT.exists():
@@ -81,6 +133,7 @@ def main():
     cells = w.cells[["cell_id", "site_id", "lac", "technology", "azimuth", "beam_width", "lat", "lon", "valid_from", "valid_to"]]
     write_csv(cells.sort_values("cell_id"), "cell_sites.csv")
     subs = tel["subscriptions"].rename(columns={"start": "start_date", "end": "end_date"})
+    subs = _recycle_numbers(subs, tel["cdr"], w, rng_for("recycle"))
     write_csv(subs.sort_values(["start_date", "msisdn"]), "subscriptions.csv")
     write_csv(tel["handsets"].sort_values(["imsi", "first_seen"]), "handset_history.csv")
     cdr = tel["cdr"]
