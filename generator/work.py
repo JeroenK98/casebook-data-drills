@@ -106,6 +106,14 @@ def roster_changes(w: World, s: Story, planned: pd.DataFrame, rng):
             str(rng.choice(["kinderopvang", "kinderopvang", "ruil met collega"])), str(rng.choice(lead_of["VCT"])))
     ch = pd.DataFrame(rows).sort_values(["date", "requested_at"])
     ch = ch.drop_duplicates(["personnel_no", "date"], keep="last").reset_index(drop=True)
+    # nobody works an early shift straight after a night: the planner frees the next day as well
+    changed = set(zip(ch._pid, ch.date))
+    for pid, d, req, appr in ch.loc[ch.new_shift == "N", ["_pid", "date", "requested_at", "approved_by"]].itertuples(index=False):
+        nxt = d + timedelta(days=1)
+        if pl.get((pid, nxt)) == "V" and (pid, nxt) not in changed:
+            add(pid, nxt, "-", req, "rust na nachtdienst", appr)
+    ch = pd.DataFrame(rows).sort_values(["date", "requested_at"])
+    ch = ch.drop_duplicates(["personnel_no", "date"], keep="last").reset_index(drop=True)
     return ch
 
 
