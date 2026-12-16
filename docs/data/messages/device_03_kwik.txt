@@ -1,32 +1,32 @@
 ===== Chat: Tomasz =====
-[15-04-2026, 18:05:36] Tomasz: morgen nacht kan jij?
-[15-04-2026, 18:30:32] Ik: moet ruilen, regel ik morgen met Sander
-[16-04-2026, 11:40:47] Ik: geregeld. nacht
-[16-04-2026, 14:02:48] Tomasz: P heeft hem in de 7 gezet, achterste rij
+[15-04-2026, 18:05:39] Tomasz: morgen nacht kan jij?
+[15-04-2026, 18:30:42] Ik: moet ruilen, regel ik morgen met Sander
+[16-04-2026, 11:40:08] Ik: geregeld. nacht
+[16-04-2026, 14:02:47] Tomasz: P heeft hem in de 7 gezet, achterste rij
 [16-04-2026, 23:34:00] Tomasz: we staan er
 [16-04-2026, 23:36:00] Ik: 5 min
 [17-04-2026, 00:45:00] Ik: klaar. weg nu
 [17-04-2026, 01:17:00] Tomasz: ff wissen dit allemaal
-[21-04-2026, 08:02:17] Tomasz: 2,5 komt via de zaak. omschrijving voorschot
-[06-05-2026, 18:05:38] Tomasz: morgen nacht kan jij?
-[06-05-2026, 18:30:07] Ik: moet ruilen, regel ik morgen met Sander
-[07-05-2026, 11:40:02] Ik: geregeld. nacht
-[07-05-2026, 14:02:20] Tomasz: P heeft hem in de 7 gezet, achterste rij
+[21-04-2026, 08:02:46] Tomasz: 2,5 komt via de zaak. omschrijving voorschot
+[06-05-2026, 18:05:07] Tomasz: morgen nacht kan jij?
+[06-05-2026, 18:30:46] Ik: moet ruilen, regel ik morgen met Sander
+[07-05-2026, 11:40:07] Ik: geregeld. nacht
+[07-05-2026, 14:02:10] Tomasz: P heeft hem in de 7 gezet, achterste rij
 [07-05-2026, 23:47:00] Tomasz: we staan er
 [07-05-2026, 23:49:00] Ik: 5 min
 [08-05-2026, 01:13:00] Ik: klaar. weg nu
 [08-05-2026, 01:45:00] Tomasz: ff wissen dit allemaal
-[12-05-2026, 08:02:01] Tomasz: 2,5 komt via de zaak. omschrijving voorschot
+[12-05-2026, 08:02:27] Tomasz: 2,5 komt via de zaak. omschrijving voorschot
 [12-05-2026, 08:41:07] Tomasz: nieuw nr 607 844 159 oude weggooien
-[27-05-2026, 18:05:01] Tomasz: morgen nacht kan jij?
-[27-05-2026, 18:30:23] Ik: moet ruilen, regel ik morgen met Sander
-[28-05-2026, 11:40:17] Ik: geregeld. nacht
-[28-05-2026, 14:02:03] Tomasz: P heeft hem in de 7 gezet, achterste rij
+[27-05-2026, 18:05:47] Tomasz: morgen nacht kan jij?
+[27-05-2026, 18:30:45] Ik: moet ruilen, regel ik morgen met Sander
+[28-05-2026, 11:40:24] Ik: geregeld. nacht
+[28-05-2026, 14:02:23] Tomasz: P heeft hem in de 7 gezet, achterste rij
 [28-05-2026, 23:44:00] Tomasz: we staan er
 [28-05-2026, 23:46:00] Ik: 5 min
 [29-05-2026, 01:14:00] Ik: klaar. weg nu
 [29-05-2026, 01:46:00] Tomasz: ff wissen dit allemaal
-[02-06-2026, 08:02:02] Tomasz: 2,5 komt via de zaak. omschrijving voorschot
+[02-06-2026, 08:02:39] Tomasz: 2,5 komt via de zaak. omschrijving voorschot
 
 ===== Chat: Liefje =====
 [01-04-2026, 06:43:49] Liefje: kan jij de kleine ophalen?
@@ -233,6 +233,10 @@
 [24-04-2026, 05:17:10] Ik: 👍
 [24-04-2026, 05:23:08] Liefje: gezien?
 [24-04-2026, 09:06:04] Liefje: <Media weggelaten>
+[24-04-2026, 09:52:22] Ik: boodschappen:
+melk
+brood
+pindakaas
 [24-04-2026, 11:23:11] Liefje: ik haal wel shoarma
 [24-04-2026, 11:23:39] Ik: serieus?
 [24-04-2026, 11:28:50] Liefje: 🙏
@@ -348,6 +352,9 @@
 [08-05-2026, 09:55:24] Liefje: <Media weggelaten>
 [08-05-2026, 10:00:18] Ik: heb je de rekening van de tandarts betaald
 [08-05-2026, 10:05:26] Liefje: thanks bro
+[08-05-2026, 15:34:32] Liefje: vergeet niet:
+tandarts 14:30
+pakketje ophalen
 [08-05-2026, 15:55:08] Liefje: lol
 [08-05-2026, 19:08:59] Liefje: auto moet naar de garage
 [08-05-2026, 19:13:27] Ik: see you
@@ -459,6 +466,10 @@
 [23-05-2026, 18:22:10] Ik: 🙏
 [24-05-2026, 09:53:29] Liefje: heb je de rekening van de tandarts betaald
 [24-05-2026, 09:57:14] Ik: nice
+[24-05-2026, 16:33:46] Liefje: nog halen:
+- luiers
+- appels
+- koffie
 [24-05-2026, 18:50:23] Liefje: zin in friet
 [25-05-2026, 11:30:30] Liefje: wat eten we
 [26-05-2026, 12:00:00] Liefje: ik haal wel shoarma
@@ -583,8 +594,8 @@
 [16-04-2026, 06:33:51] Sander: baas zeurt weer
 [16-04-2026, 06:38:19] Ahmed: koffie bij de kantine
 [16-04-2026, 06:41:50] Ik: baas zeurt weer
-[16-04-2026, 10:48:56] Ik: Sander kan ik vannacht de nacht doen ipv laat? persoonlijk
-[16-04-2026, 11:21:08] Sander: is goed, pas ik aan
+[16-04-2026, 10:48:36] Ik: Sander kan ik vannacht de nacht doen ipv laat? persoonlijk
+[16-04-2026, 11:21:32] Sander: is goed, pas ik aan
 [16-04-2026, 12:34:28] Piet: nieuwe collega is wel oke
 [16-04-2026, 12:37:09] Ik: <Media weggelaten>
 [16-04-2026, 12:40:24] Kim: ik ga eerder weg vandaag
@@ -659,12 +670,12 @@
 [06-05-2026, 10:29:23] Ik: top
 [06-05-2026, 10:35:46] Ahmed: see you
 [06-05-2026, 10:36:04] Ik: goed weekend
-[07-05-2026, 10:48:47] Ik: Sander kan ik vannacht de nacht doen ipv laat? persoonlijk
+[07-05-2026, 10:48:39] Ik: Sander kan ik vannacht de nacht doen ipv laat? persoonlijk
 [07-05-2026, 11:06:00] Sander: ff bellen?
 [07-05-2026, 11:11:52] Ahmed: 👍
 [07-05-2026, 11:12:54] Ik: 👍
 [07-05-2026, 11:14:19] Piet: 😂😂
-[07-05-2026, 11:21:10] Sander: is goed, pas ik aan
+[07-05-2026, 11:21:00] Sander: is goed, pas ik aan
 [07-05-2026, 15:49:20] Sander: jij ook
 [07-05-2026, 19:30:29] Ahmed: rooster is weer veranderd
 [07-05-2026, 19:30:44] Ahmed: check je mail
@@ -742,8 +753,8 @@
 [27-05-2026, 18:43:44] Sander: ff bellen?
 [27-05-2026, 18:47:39] Ahmed: ff bellen?
 [27-05-2026, 18:51:50] Ik: kom eraan
-[28-05-2026, 10:48:01] Ik: Sander kan ik vannacht de nacht doen ipv laat? persoonlijk
-[28-05-2026, 11:21:35] Sander: is goed, pas ik aan
+[28-05-2026, 10:48:38] Ik: Sander kan ik vannacht de nacht doen ipv laat? persoonlijk
+[28-05-2026, 11:21:31] Sander: is goed, pas ik aan
 [28-05-2026, 14:43:13] Piet: 👊
 [28-05-2026, 14:49:49] Piet: ff bellen?
 [29-05-2026, 12:42:31] Sander: ben er over 10 min

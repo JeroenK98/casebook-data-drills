@@ -116,7 +116,7 @@ def main():
 
     print("Messages")
     txt = (D / "messages" / "device_01_kwik.txt").read_text()
-    check(len(re.findall(r"[A-Z]{4}\s?\d{6}\s?\d", txt, flags=re.I)) >= 3, "container numbers can be pulled from the chat with a regex")
+    check(len(re.findall(r"[A-Z]{4}[\s-]?\d{6}\s?\d", txt, flags=re.I)) >= 3, "container numbers can be pulled from the chat with a regex")
     js = json.loads((D / "messages" / "device_02_relay.json").read_text())
     check(len(js["messages"]) > 300, f"device 2 has {len(js['messages'])} messages")
 

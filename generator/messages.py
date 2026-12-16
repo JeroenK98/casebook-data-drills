@@ -154,7 +154,8 @@ def build_messages(w: World, s: Story, port: dict):
         # three days before: the supplier gives the green light
         d1_tante.say(T(d - timedelta(days=3), 21, 14), "Tante", "groen licht. 1 stuk, misschien 2")
         d1_tante.say(T(d - timedelta(days=3), 21, 31), ME, "👍 papieren?")
-        d1_tante.say(T(d - timedelta(days=2), 9, 2), "Tante", spaced if rng.random() < 0.5 else box.lower())
+        written = [spaced, box.lower(), f"{box[:4]}-{box[4:]}"][SHIPMENT_DATES.index(d) % 3]
+        d1_tante.say(T(d - timedelta(days=2), 9, 2), "Tante", written)
         if len(boxes) > 1:
             d1_tante.say(T(d - timedelta(days=2), 9, 4), "Tante", f"en {boxes[1][-5:]}")
         d1_tante.say(T(d - timedelta(days=2), 9, 10), ME, "ok ontvangen")
@@ -225,6 +226,14 @@ def build_messages(w: World, s: Story, port: dict):
                                     "when you come over?", "busy busy", "miss you man", "haha true"], 2, replace=False):
                 d2_cousin.say(t, str(rng.choice(["Neef", "Ik"])), str(body))
                 t += timedelta(minutes=float(rng.uniform(1, 30)))
+
+    # a few messages over several lines (shopping lists), which break naive line-by-line parsing
+    lists = ["boodschappen:\nmelk\nbrood\npindakaas", "nog halen:\n- luiers\n- appels\n- koffie",
+             "lijstje voor zaterdag\nchips\ncola\nbier 2 kratten", "vergeet niet:\ntandarts 14:30\npakketje ophalen"]
+    for i, chat, who in ((0, d1_fam, "Schat ❤️"), (1, d1_fam, ME), (2, d1_fam, "Schat ❤️"),
+                         (1, d3_partner, "Liefje"), (3, d3_partner, "Liefje"), (0, d3_partner, "Ik")):
+        day = START + timedelta(days=int(rng.integers(0, (END - START).days)))
+        chat.say(datetime.combine(day, time(int(rng.integers(9, 20)), int(rng.integers(0, 59)), int(rng.integers(0, 60)))), who, lists[i])
 
     devices = {
         "device_01_kwik.txt": ("kwik", [d1_org_t, d1_org_d, d1_org_w, d1_fam, d1_tante, d1_voetbal], 0),

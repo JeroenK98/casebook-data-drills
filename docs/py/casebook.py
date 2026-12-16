@@ -475,3 +475,59 @@ def _build_calls(data="data"):
     })
     calls = pd.concat([A, B, C], ignore_index=True)
     return calls.sort_values(["start_local", "target"]).reset_index(drop=True)
+
+
+KWIK_LINE = r"^\[(\d{2}-\d{2}-\d{4}), (\d{2}:\d{2}:\d{2})\] ([^:]+): (.*)$"
+
+
+def read_kwik(path):
+    """One Kwik text export as a table (the method of 'Reading a chat export').
+
+    Columns: chat, time (as the device's clock showed it), sender, text.
+    """
+    import re
+    import pandas as pd
+    rows, chat = [], None
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            head = re.match(r"^===== Chat: (.*) =====$", line)
+            if head:
+                chat = head.group(1)
+                continue
+            m = re.match(KWIK_LINE, line)
+            if m:
+                rows.append((chat, m.group(1) + " " + m.group(2), m.group(3), m.group(4)))
+            elif line and rows:
+                c, t, s, x = rows[-1]
+                rows[-1] = (c, t, s, x + "\n" + line)
+    df = pd.DataFrame(rows, columns=["chat", "time", "sender", "text"])
+    df["time"] = pd.to_datetime(df["time"], format="%d-%m-%Y %H:%M:%S")
+    return df
+
+
+def read_relay(path):
+    """One Relay JSON export as a table (the method of 'Relay in JSON'), times in Dutch local time."""
+    import json
+    import pandas as pd
+    with open(path, encoding="utf-8") as f:
+        js = json.load(f)
+    chats = pd.DataFrame(js["chats"])[["chat_id", "title"]].rename(columns={"title": "chat"})
+    m = pd.DataFrame(js["messages"]).merge(chats, on="chat_id", how="left", validate="many_to_one")
+    m["time"] = (pd.to_datetime(m["timestamp_ms"], unit="ms", utc=True)
+                 .dt.tz_convert("Europe/Amsterdam").dt.tz_localize(None))
+    m["text"] = m["body"].fillna("Dit bericht is verwijderd").replace("<image>", "<Media weggelaten>")
+    return m[["chat", "time", "sender", "text"]]
+
+
+def load_messages(data="data"):
+    """All four device exports in one table: device, chat, time, sender, text.
+
+    Times are as each device's clock showed them: device_03 is NOT corrected here.
+    """
+    import pandas as pd
+    parts = []
+    for dev, fn, reader in (("device_01", "device_01_kwik.txt", read_kwik), ("device_02", "device_02_relay.json", read_relay),
+                            ("device_03", "device_03_kwik.txt", read_kwik), ("device_04", "device_04_relay.json", read_relay)):
+        parts.append(reader(f"{data}/messages/{fn}").assign(device=dev))
+    return pd.concat(parts, ignore_index=True)[["device", "chat", "time", "sender", "text"]]

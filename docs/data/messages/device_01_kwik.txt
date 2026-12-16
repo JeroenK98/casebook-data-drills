@@ -21,8 +21,8 @@
 [12-04-2026, 20:01:00] Ik: 🙏
 [12-04-2026, 20:02:53] Bolle: ff bellen?
 [13-04-2026, 12:08:11] Ik: gezien?
-[14-04-2026, 19:40:57] Ik: donderdag weer fruit 🍌 regel jij de bus?
-[14-04-2026, 19:52:30] Bolle: komt goed, haal hem do middag
+[14-04-2026, 19:40:34] Ik: do weer bananen. bus regelen
+[14-04-2026, 19:52:17] Bolle: komt goed, haal hem do middag
 [15-04-2026, 08:28:27] Ik: thanks bro
 [15-04-2026, 08:29:11] Bolle: 👍
 [15-04-2026, 08:32:34] Ik: thanks bro
@@ -32,9 +32,9 @@
 [16-04-2026, 12:19:33] Ik: heb jij nog melk gehaald
 [16-04-2026, 12:24:56] Ik: ik slaap al bijna
 [17-04-2026, 00:47:00] Ik: ben onderweg
-[18-04-2026, 11:20:26] Ik: koffie ligt klaar, 15.000. op kantoor
-[18-04-2026, 11:26:13] Bolle: niet alles tegelijk storten toch?
-[18-04-2026, 11:29:15] Ik: nee max 9800 per keer, verschillende dagen
+[18-04-2026, 11:20:44] Ik: koffie ligt klaar, 15. op kantoor
+[18-04-2026, 11:26:26] Bolle: niet alles tegelijk storten toch?
+[18-04-2026, 11:29:13] Ik: nee max 9800 per keer, verschillende dagen
 [18-04-2026, 18:28:03] Ik: kampioen worden we toch niet
 [18-04-2026, 18:30:16] Bolle: ik slaap al bijna
 [20-04-2026, 15:11:00] Ik: vergeet het brood niet
@@ -50,8 +50,8 @@
 [03-05-2026, 20:18:56] Bolle: check je mail
 [03-05-2026, 20:22:37] Bolle: morgen verder
 [03-05-2026, 20:27:01] Ik: check je mail
-[05-05-2026, 19:40:49] Ik: donderdag weer fruit 🍌 regel jij de bus?
-[05-05-2026, 19:52:20] Bolle: komt goed, haal hem do middag
+[05-05-2026, 19:40:46] Ik: do weer bananen. bus regelen
+[05-05-2026, 19:52:39] Bolle: komt goed, haal hem do middag
 [06-05-2026, 14:25:14] Bolle: ik kook wel
 [08-05-2026, 01:00:00] Ik: ben onderweg
 [08-05-2026, 22:45:51] Ik: ik kook wel
@@ -62,9 +62,9 @@
 [09-05-2026, 10:18:09] Bolle: hahaha nee
 [09-05-2026, 10:21:28] Ik: 👍
 [09-05-2026, 10:22:52] Bolle: see you
-[09-05-2026, 11:20:37] Ik: koffie ligt klaar, 15. op kantoor
-[09-05-2026, 11:26:20] Bolle: niet alles tegelijk storten toch?
-[09-05-2026, 11:29:17] Ik: nee max 9800 per keer, verschillende dagen
+[09-05-2026, 11:20:10] Ik: koffie ligt klaar, 15. op kantoor
+[09-05-2026, 11:26:47] Bolle: niet alles tegelijk storten toch?
+[09-05-2026, 11:29:37] Ik: nee max 9800 per keer, verschillende dagen
 [10-05-2026, 15:55:18] Ik: nooit meer penalty laten nemen door hem
 [10-05-2026, 15:57:57] Ik: ff bellen?
 [12-05-2026, 10:41:07] Ik: nieuw nr 607 844 159 oude weggooien
@@ -96,55 +96,55 @@
 [25-05-2026, 12:37:26] Ik: haha
 [25-05-2026, 12:38:44] Bolle: gezien?
 [25-05-2026, 12:45:22] Ik: top
-[26-05-2026, 19:40:33] Ik: donderdag weer fruit 🍌 regel jij de bus?
-[26-05-2026, 19:52:47] Bolle: komt goed, haal hem do middag
+[26-05-2026, 19:40:45] Ik: donderdag fruitdag, bus nodig
+[26-05-2026, 19:52:08] Bolle: komt goed, haal hem do middag
 [29-05-2026, 00:57:00] Ik: ben onderweg
 [29-05-2026, 13:27:29] Bolle: kampioen worden we toch niet
 [29-05-2026, 13:34:03] Bolle: haha
 [29-05-2026, 13:40:42] Ik: ga je mee naar de kroeg voor de wedstrijd
-[30-05-2026, 11:20:22] Ik: koffie ligt klaar, 15k. op kantoor
-[30-05-2026, 11:26:10] Bolle: niet alles tegelijk storten toch?
-[30-05-2026, 11:29:04] Ik: nee max 9800 per keer, verschillende dagen
+[30-05-2026, 11:20:05] Ik: koffie ligt klaar, 15k. op kantoor
+[30-05-2026, 11:26:26] Bolle: niet alles tegelijk storten toch?
+[30-05-2026, 11:29:46] Ik: nee max 9800 per keer, verschillende dagen
 [31-05-2026, 21:32:42] Ik: 😂😂
 [31-05-2026, 21:37:15] Bolle: thanks bro
 [01-06-2026, 15:17:42] Ik: scheids was echt blind
 
 ===== Chat: Emma haven =====
-[15-04-2026, 20:05:39] Ik: morgen nacht kan jij?
-[15-04-2026, 20:30:42] Emma haven: moet ruilen, regel ik morgen met Sander
-[16-04-2026, 13:40:07] Emma haven: geregeld. nacht
-[16-04-2026, 16:02:53] Ik: P heeft hem in de 7 gezet, achterste rij
+[15-04-2026, 20:05:22] Ik: morgen nacht kan jij?
+[15-04-2026, 20:30:30] Emma haven: moet ruilen, regel ik morgen met Sander
+[16-04-2026, 13:40:56] Emma haven: geregeld. nacht
+[16-04-2026, 16:02:07] Ik: P heeft hem in de 7 gezet, achterste rij
 [17-04-2026, 01:34:00] Ik: we staan er
 [17-04-2026, 01:36:00] Emma haven: 5 min
 [17-04-2026, 02:45:00] Emma haven: klaar. weg nu
 [17-04-2026, 03:17:00] Ik: Dit bericht is verwijderd
-[21-04-2026, 10:02:47] Ik: 2,5 komt via de zaak. omschrijving voorschot
-[06-05-2026, 20:05:39] Ik: morgen nacht kan jij?
-[06-05-2026, 20:30:00] Emma haven: moet ruilen, regel ik morgen met Sander
-[07-05-2026, 13:40:04] Emma haven: geregeld. nacht
-[07-05-2026, 16:02:43] Ik: P heeft hem in de 7 gezet, achterste rij
+[21-04-2026, 10:02:15] Ik: 2,5 komt via de zaak. omschrijving voorschot
+[06-05-2026, 20:05:20] Ik: morgen nacht kan jij?
+[06-05-2026, 20:30:25] Emma haven: moet ruilen, regel ik morgen met Sander
+[07-05-2026, 13:40:38] Emma haven: geregeld. nacht
+[07-05-2026, 16:02:47] Ik: P heeft hem in de 7 gezet, achterste rij
 [08-05-2026, 01:47:00] Ik: we staan er
 [08-05-2026, 01:49:00] Emma haven: 5 min
 [08-05-2026, 03:13:00] Emma haven: klaar. weg nu
 [08-05-2026, 03:45:00] Ik: Dit bericht is verwijderd
-[12-05-2026, 10:02:19] Ik: 2,5 komt via de zaak. omschrijving voorschot
-[27-05-2026, 20:05:31] Ik: morgen nacht kan jij?
-[27-05-2026, 20:30:24] Emma haven: moet ruilen, regel ik morgen met Sander
-[28-05-2026, 13:40:42] Emma haven: geregeld. nacht
-[28-05-2026, 16:02:11] Ik: P heeft hem in de 7 gezet, achterste rij
+[12-05-2026, 10:02:20] Ik: 2,5 komt via de zaak. omschrijving voorschot
+[27-05-2026, 20:05:14] Ik: morgen nacht kan jij?
+[27-05-2026, 20:30:33] Emma haven: moet ruilen, regel ik morgen met Sander
+[28-05-2026, 13:40:31] Emma haven: geregeld. nacht
+[28-05-2026, 16:02:01] Ik: P heeft hem in de 7 gezet, achterste rij
 [29-05-2026, 01:44:00] Ik: we staan er
 [29-05-2026, 01:46:00] Emma haven: 5 min
 [29-05-2026, 03:14:00] Emma haven: klaar. weg nu
 [29-05-2026, 03:46:00] Ik: Dit bericht is verwijderd
-[02-06-2026, 10:02:41] Ik: 2,5 komt via de zaak. omschrijving voorschot
+[02-06-2026, 10:02:22] Ik: 2,5 komt via de zaak. omschrijving voorschot
 
 ===== Chat: W J. =====
-[17-04-2026, 09:15:36] Ik: vanavond 2 pallets apart zetten. H19
-[17-04-2026, 15:48:16] W J.: ok nachtdienst gefixt
-[08-05-2026, 09:15:44] Ik: vanavond 2 pallets apart zetten. H19
-[08-05-2026, 15:48:10] W J.: ok nachtdienst gefixt
-[29-05-2026, 09:15:05] Ik: vanavond 2 pallets apart zetten. H19
-[29-05-2026, 15:48:26] W J.: ok nachtdienst gefixt
+[17-04-2026, 09:15:53] Ik: vanavond 2 pallets apart zetten. H19
+[17-04-2026, 15:48:36] W J.: ok nachtdienst gefixt
+[08-05-2026, 09:15:04] Ik: vanavond 2 pallets apart zetten. H19
+[08-05-2026, 15:48:43] W J.: ok nachtdienst gefixt
+[29-05-2026, 09:15:01] Ik: vanavond 2 pallets apart zetten. H19
+[29-05-2026, 15:48:42] W J.: ok nachtdienst gefixt
 
 ===== Chat: Schat ❤️ =====
 [01-04-2026, 08:03:45] Ik: pizza of chinees
@@ -169,6 +169,10 @@
 [05-04-2026, 10:13:26] Schat ❤️: serieus?
 [05-04-2026, 15:44:25] Ik: ik haal wel shoarma
 [05-04-2026, 15:50:18] Schat ❤️: serieus?
+[05-04-2026, 16:14:40] Schat ❤️: boodschappen:
+melk
+brood
+pindakaas
 [05-04-2026, 20:06:28] Ik: bel je zo
 [05-04-2026, 20:11:12] Schat ❤️: serieus?
 [05-04-2026, 20:16:14] Ik: is goed
@@ -405,12 +409,20 @@
 [09-05-2026, 21:37:27] Ik: zin in friet
 [09-05-2026, 21:43:13] Schat ❤️: 👍
 [09-05-2026, 21:47:41] Ik: check je mail
+[10-05-2026, 10:34:26] Ik: nog halen:
+- luiers
+- appels
+- koffie
 [10-05-2026, 11:53:47] Ik: ben om 6 uur thuis
 [10-05-2026, 11:54:20] Schat ❤️: thanks bro
 [10-05-2026, 12:00:28] Ik: serieus?
 [10-05-2026, 12:05:27] Schat ❤️: ok
 [10-05-2026, 19:34:44] Ik: ik kook wel
 [11-05-2026, 10:09:39] Ik: goed weekend
+[11-05-2026, 18:30:19] Schat ❤️: lijstje voor zaterdag
+chips
+cola
+bier 2 kratten
 [11-05-2026, 19:17:00] Ik: kan jij de kleine ophalen?
 [11-05-2026, 19:22:16] Schat ❤️: moeder belde, verjaardag zondag
 [12-05-2026, 09:35:38] Ik: ik ben moe vandaag
@@ -563,19 +575,19 @@
 ===== Chat: Tante =====
 [13-04-2026, 21:14:45] Tante: groen licht. 1 stuk, misschien 2
 [13-04-2026, 21:31:53] Ik: 👍 papieren?
-[14-04-2026, 09:02:41] Tante: vqnu5715980
-[14-04-2026, 09:10:34] Ik: ok ontvangen
+[14-04-2026, 09:02:41] Tante: VQNU 571598 0
+[14-04-2026, 09:10:48] Ik: ok ontvangen
 [17-04-2026, 03:32:00] Ik: binnen 🍌
-[04-05-2026, 21:14:38] Tante: groen licht. 1 stuk, misschien 2
-[04-05-2026, 21:31:10] Ik: 👍 papieren?
-[05-05-2026, 09:02:45] Tante: jqhu1348256
-[05-05-2026, 09:04:39] Tante: en 05560
-[05-05-2026, 09:10:24] Ik: ok ontvangen
+[04-05-2026, 21:14:47] Tante: groen licht. 1 stuk, misschien 2
+[04-05-2026, 21:31:17] Ik: 👍 papieren?
+[05-05-2026, 09:02:38] Tante: jqhu1348256
+[05-05-2026, 09:04:10] Tante: en 05560
+[05-05-2026, 09:10:45] Ik: ok ontvangen
 [08-05-2026, 04:00:00] Ik: binnen 🍌
-[25-05-2026, 21:14:50] Tante: groen licht. 1 stuk, misschien 2
-[25-05-2026, 21:31:45] Ik: 👍 papieren?
-[26-05-2026, 09:02:08] Tante: jqhu7046886
-[26-05-2026, 09:10:18] Ik: ok ontvangen
+[25-05-2026, 21:14:17] Tante: groen licht. 1 stuk, misschien 2
+[25-05-2026, 21:31:10] Ik: 👍 papieren?
+[26-05-2026, 09:02:19] Tante: JQHU-7046886
+[26-05-2026, 09:10:01] Ik: ok ontvangen
 [29-05-2026, 04:01:00] Ik: binnen 🍌
 
 ===== Chat: Zaterdag voetbal ⚽ =====

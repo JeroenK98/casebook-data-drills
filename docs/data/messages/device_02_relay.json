@@ -70,15 +70,15 @@
    "id": 1,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1776188432000,
+   "timestamp_ms": 1776188457000,
    "type": "text",
-   "body": "donderdag weer fruit 🍌 regel jij de bus?"
+   "body": "do weer bananen. bus regelen"
   },
   {
    "id": 2,
    "chat_id": 101,
    "sender": "owner",
-   "timestamp_ms": 1776189142000,
+   "timestamp_ms": 1776189150000,
    "type": "text",
    "body": "komt goed, haal hem do middag"
   },
@@ -94,15 +94,15 @@
    "id": 4,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1776504044000,
+   "timestamp_ms": 1776504049000,
    "type": "text",
-   "body": "koffie ligt klaar, 15.000. op kantoor"
+   "body": "koffie ligt klaar, 15. op kantoor"
   },
   {
    "id": 5,
    "chat_id": 101,
    "sender": "owner",
-   "timestamp_ms": 1776504363000,
+   "timestamp_ms": 1776504404000,
    "type": "text",
    "body": "niet alles tegelijk storten toch?"
   },
@@ -110,7 +110,7 @@
    "id": 6,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1776504586000,
+   "timestamp_ms": 1776504543000,
    "type": "text",
    "body": "nee max 9800 per keer, verschillende dagen"
   },
@@ -118,15 +118,15 @@
    "id": 7,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1778002825000,
+   "timestamp_ms": 1778002824000,
    "type": "text",
-   "body": "donderdag weer fruit 🍌 regel jij de bus?"
+   "body": "do weer bananen. bus regelen"
   },
   {
    "id": 8,
    "chat_id": 101,
    "sender": "owner",
-   "timestamp_ms": 1778003527000,
+   "timestamp_ms": 1778003530000,
    "type": "text",
    "body": "komt goed, haal hem do middag"
   },
@@ -142,7 +142,7 @@
    "id": 10,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1778318433000,
+   "timestamp_ms": 1778318456000,
    "type": "text",
    "body": "koffie ligt klaar, 15. op kantoor"
   },
@@ -150,7 +150,7 @@
    "id": 11,
    "chat_id": 101,
    "sender": "owner",
-   "timestamp_ms": 1778318787000,
+   "timestamp_ms": 1778318780000,
    "type": "text",
    "body": "niet alles tegelijk storten toch?"
   },
@@ -158,7 +158,7 @@
    "id": 12,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1778318950000,
+   "timestamp_ms": 1778318973000,
    "type": "text",
    "body": "nee max 9800 per keer, verschillende dagen"
   },
@@ -174,15 +174,15 @@
    "id": 14,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1779817245000,
+   "timestamp_ms": 1779817218000,
    "type": "text",
-   "body": "donderdag weer fruit 🍌 regel jij de bus?"
+   "body": "donderdag fruitdag, bus nodig"
   },
   {
    "id": 15,
    "chat_id": 101,
    "sender": "owner",
-   "timestamp_ms": 1779817958000,
+   "timestamp_ms": 1779817965000,
    "type": "text",
    "body": "komt goed, haal hem do middag"
   },
@@ -198,7 +198,7 @@
    "id": 17,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1780132839000,
+   "timestamp_ms": 1780132814000,
    "type": "text",
    "body": "koffie ligt klaar, 15k. op kantoor"
   },
@@ -214,7 +214,7 @@
    "id": 19,
    "chat_id": 101,
    "sender": "Baas",
-   "timestamp_ms": 1780133350000,
+   "timestamp_ms": 1780133343000,
    "type": "text",
    "body": "nee max 9800 per keer, verschillende dagen"
   },
@@ -1918,9 +1918,9 @@
    "id": 232,
    "chat_id": 103,
    "sender": "owner",
-   "timestamp_ms": 1776185450000,
+   "timestamp_ms": 1776185441000,
    "type": "text",
-   "body": "na kantoor kom ik"
+   "body": "ben ff naar kantoor, kom later"
   },
   {
    "id": 233,
@@ -2197,21 +2197,13 @@
   {
    "id": 267,
    "chat_id": 103,
-   "sender": "owner",
-   "timestamp_ms": 1776790222000,
-   "type": "text",
-   "body": "ben ff naar kantoor, kom later"
-  },
-  {
-   "id": 268,
-   "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1776797776000,
    "type": "text",
    "body": "bbq zaterdag?"
   },
   {
-   "id": 269,
+   "id": 268,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1776798071000,
@@ -2219,7 +2211,7 @@
    "body": "👊"
   },
   {
-   "id": 270,
+   "id": 269,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1776798451000,
@@ -2227,7 +2219,7 @@
    "body": "lol"
   },
   {
-   "id": 271,
+   "id": 270,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1776798640000,
@@ -2235,7 +2227,7 @@
    "body": "ff bellen?"
   },
   {
-   "id": 272,
+   "id": 271,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1776936733000,
@@ -2243,7 +2235,7 @@
    "body": "zin in friet"
   },
   {
-   "id": 273,
+   "id": 272,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1776936936000,
@@ -2251,7 +2243,7 @@
    "body": "lol"
   },
   {
-   "id": 274,
+   "id": 273,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1776966068000,
@@ -2259,7 +2251,7 @@
    "body": "haha"
   },
   {
-   "id": 275,
+   "id": 274,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1776966165000,
@@ -2267,7 +2259,7 @@
    "body": "serieus?"
   },
   {
-   "id": 276,
+   "id": 275,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1776966265000,
@@ -2275,7 +2267,7 @@
    "body": "hahaha nee"
   },
   {
-   "id": 277,
+   "id": 276,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777046541000,
@@ -2283,7 +2275,7 @@
    "body": "kom eraan"
   },
   {
-   "id": 278,
+   "id": 277,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777046932000,
@@ -2291,7 +2283,7 @@
    "body": "serieus?"
   },
   {
-   "id": 279,
+   "id": 278,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777047148000,
@@ -2299,7 +2291,7 @@
    "body": "🙏"
   },
   {
-   "id": 280,
+   "id": 279,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777047149000,
@@ -2307,7 +2299,7 @@
    "body": "morgen verder"
   },
   {
-   "id": 281,
+   "id": 280,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777047418000,
@@ -2315,7 +2307,7 @@
    "body": "morgen verder"
   },
   {
-   "id": 282,
+   "id": 281,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1777047452000,
@@ -2323,7 +2315,7 @@
    "body": "omg"
   },
   {
-   "id": 283,
+   "id": 282,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777122638000,
@@ -2331,7 +2323,7 @@
    "body": "neem jij de boodschappen mee"
   },
   {
-   "id": 284,
+   "id": 283,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777122743000,
@@ -2339,7 +2331,7 @@
    "body": "🙏"
   },
   {
-   "id": 285,
+   "id": 284,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777198860000,
@@ -2347,7 +2339,7 @@
    "body": "<image>"
   },
   {
-   "id": 286,
+   "id": 285,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777199156000,
@@ -2355,7 +2347,7 @@
    "body": "top"
   },
   {
-   "id": 287,
+   "id": 286,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777199323000,
@@ -2363,7 +2355,7 @@
    "body": "heb jij nog melk gehaald"
   },
   {
-   "id": 288,
+   "id": 287,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777267579000,
@@ -2371,7 +2363,7 @@
    "body": "goed weekend"
   },
   {
-   "id": 289,
+   "id": 288,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777267817000,
@@ -2379,7 +2371,7 @@
    "body": "👊"
   },
   {
-   "id": 290,
+   "id": 289,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777309654000,
@@ -2387,15 +2379,15 @@
    "body": "bel je zo"
   },
   {
-   "id": 291,
+   "id": 290,
    "chat_id": 103,
    "sender": "owner",
-   "timestamp_ms": 1777395026000,
+   "timestamp_ms": 1777395050000,
    "type": "text",
-   "body": "eerst nog ff kantoor"
+   "body": "na kantoor kom ik"
   },
   {
-   "id": 292,
+   "id": 291,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777455530000,
@@ -2403,7 +2395,7 @@
    "body": "wie speelt er eigenlijk morgen"
   },
   {
-   "id": 293,
+   "id": 292,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777475749000,
@@ -2411,7 +2403,7 @@
    "body": "is goed"
   },
   {
-   "id": 294,
+   "id": 293,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1777475991000,
@@ -2419,7 +2411,7 @@
    "body": "ok"
   },
   {
-   "id": 295,
+   "id": 294,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777476290000,
@@ -2427,7 +2419,7 @@
    "body": "🙏"
   },
   {
-   "id": 296,
+   "id": 295,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777476538000,
@@ -2435,7 +2427,7 @@
    "body": "<image>"
   },
   {
-   "id": 297,
+   "id": 296,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777479542000,
@@ -2443,7 +2435,7 @@
    "body": "vergeet het brood niet"
   },
   {
-   "id": 298,
+   "id": 297,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777485828000,
@@ -2451,7 +2443,7 @@
    "body": "serieus?"
   },
   {
-   "id": 299,
+   "id": 298,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777486006000,
@@ -2459,7 +2451,7 @@
    "body": "is goed"
   },
   {
-   "id": 300,
+   "id": 299,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777547489000,
@@ -2467,7 +2459,7 @@
    "body": "ff bellen?"
   },
   {
-   "id": 301,
+   "id": 300,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777547697000,
@@ -2475,7 +2467,7 @@
    "body": "ik slaap al bijna"
   },
   {
-   "id": 302,
+   "id": 301,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777565211000,
@@ -2483,7 +2475,7 @@
    "body": "zaterdag kijken bij jou?"
   },
   {
-   "id": 303,
+   "id": 302,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777565312000,
@@ -2491,7 +2483,7 @@
    "body": "3-1 wtf"
   },
   {
-   "id": 304,
+   "id": 303,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777621050000,
@@ -2499,7 +2491,7 @@
    "body": "zaterdag kijken bij jou?"
   },
   {
-   "id": 305,
+   "id": 304,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777630101000,
@@ -2507,7 +2499,7 @@
    "body": "nooit meer penalty laten nemen door hem"
   },
   {
-   "id": 306,
+   "id": 305,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777631804000,
@@ -2515,7 +2507,7 @@
    "body": "eten we vanavond?"
   },
   {
-   "id": 307,
+   "id": 306,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777631909000,
@@ -2523,7 +2515,7 @@
    "body": "ben er over 10 min"
   },
   {
-   "id": 308,
+   "id": 307,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777662559000,
@@ -2531,7 +2523,7 @@
    "body": "die spits moet weg"
   },
   {
-   "id": 309,
+   "id": 308,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777662941000,
@@ -2539,7 +2531,7 @@
    "body": "check je mail"
   },
   {
-   "id": 310,
+   "id": 309,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777663217000,
@@ -2547,7 +2539,7 @@
    "body": "jij ook"
   },
   {
-   "id": 311,
+   "id": 310,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1777663616000,
@@ -2555,7 +2547,7 @@
    "body": "see you"
   },
   {
-   "id": 312,
+   "id": 311,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777732695000,
@@ -2563,7 +2555,7 @@
    "body": "wie speelt er eigenlijk morgen"
   },
   {
-   "id": 313,
+   "id": 312,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777732741000,
@@ -2571,7 +2563,7 @@
    "body": "gezien?"
   },
   {
-   "id": 314,
+   "id": 313,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777748707000,
@@ -2579,7 +2571,7 @@
    "body": "eten we vanavond?"
   },
   {
-   "id": 315,
+   "id": 314,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777749009000,
@@ -2587,7 +2579,7 @@
    "body": "no worries"
   },
   {
-   "id": 316,
+   "id": 315,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777749308000,
@@ -2595,7 +2587,7 @@
    "body": "ik slaap al bijna"
   },
   {
-   "id": 317,
+   "id": 316,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777749522000,
@@ -2603,7 +2595,7 @@
    "body": "ik haal wel shoarma"
   },
   {
-   "id": 318,
+   "id": 317,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777810471000,
@@ -2611,7 +2603,7 @@
    "body": "zag je die goal gister?"
   },
   {
-   "id": 319,
+   "id": 318,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777816660000,
@@ -2619,7 +2611,7 @@
    "body": "wat eten we"
   },
   {
-   "id": 320,
+   "id": 319,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777816706000,
@@ -2627,7 +2619,7 @@
    "body": "top"
   },
   {
-   "id": 321,
+   "id": 320,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777816987000,
@@ -2635,7 +2627,7 @@
    "body": "morgen verder"
   },
   {
-   "id": 322,
+   "id": 321,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777839175000,
@@ -2643,7 +2635,7 @@
    "body": "ff bellen?"
   },
   {
-   "id": 323,
+   "id": 322,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1777839198000,
@@ -2651,7 +2643,7 @@
    "body": "bel je zo"
   },
   {
-   "id": 324,
+   "id": 323,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777839367000,
@@ -2659,7 +2651,7 @@
    "body": "😂😂"
   },
   {
-   "id": 325,
+   "id": 324,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777841191000,
@@ -2667,7 +2659,7 @@
    "body": "zaterdag kijken bij jou?"
   },
   {
-   "id": 326,
+   "id": 325,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777841233000,
@@ -2675,7 +2667,7 @@
    "body": "kom eraan"
   },
   {
-   "id": 327,
+   "id": 326,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777841504000,
@@ -2683,7 +2675,7 @@
    "body": "lol"
   },
   {
-   "id": 328,
+   "id": 327,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1777841766000,
@@ -2691,7 +2683,7 @@
    "body": "bel je zo"
   },
   {
-   "id": 329,
+   "id": 328,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777877377000,
@@ -2699,7 +2691,7 @@
    "body": "heb je kaarten voor zondag"
   },
   {
-   "id": 330,
+   "id": 329,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1777925940000,
@@ -2707,7 +2699,7 @@
    "body": "morgen verder"
   },
   {
-   "id": 331,
+   "id": 330,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777926097000,
@@ -2715,7 +2707,7 @@
    "body": "ff bellen?"
   },
   {
-   "id": 332,
+   "id": 331,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777926322000,
@@ -2723,7 +2715,7 @@
    "body": "no worries"
   },
   {
-   "id": 333,
+   "id": 332,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777926469000,
@@ -2731,7 +2723,7 @@
    "body": "🙏"
   },
   {
-   "id": 334,
+   "id": 333,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777984619000,
@@ -2739,7 +2731,7 @@
    "body": null
   },
   {
-   "id": 335,
+   "id": 334,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1777984727000,
@@ -2747,7 +2739,7 @@
    "body": "ben er over 10 min"
   },
   {
-   "id": 336,
+   "id": 335,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1777984839000,
@@ -2755,7 +2747,7 @@
    "body": "ik slaap al bijna"
   },
   {
-   "id": 337,
+   "id": 336,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1777997078000,
@@ -2763,15 +2755,15 @@
    "body": "ga je mee naar de kroeg voor de wedstrijd"
   },
   {
-   "id": 338,
+   "id": 337,
    "chat_id": 103,
    "sender": "owner",
-   "timestamp_ms": 1777999835000,
+   "timestamp_ms": 1777999822000,
    "type": "text",
    "body": "ben ff naar kantoor, kom later"
   },
   {
-   "id": 339,
+   "id": 338,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778057273000,
@@ -2779,7 +2771,7 @@
    "body": "heb jij nog melk gehaald"
   },
   {
-   "id": 340,
+   "id": 339,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778057615000,
@@ -2787,7 +2779,7 @@
    "body": "wat eten we"
   },
   {
-   "id": 341,
+   "id": 340,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778057982000,
@@ -2795,7 +2787,7 @@
    "body": "nice"
   },
   {
-   "id": 342,
+   "id": 341,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778095133000,
@@ -2803,7 +2795,7 @@
    "body": "wat eten we"
   },
   {
-   "id": 343,
+   "id": 342,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778095330000,
@@ -2811,7 +2803,7 @@
    "body": "👊"
   },
   {
-   "id": 344,
+   "id": 343,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778095528000,
@@ -2819,7 +2811,7 @@
    "body": "🙏"
   },
   {
-   "id": 345,
+   "id": 344,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778100240000,
@@ -2827,7 +2819,7 @@
    "body": "wat eten we"
   },
   {
-   "id": 346,
+   "id": 345,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778100506000,
@@ -2835,7 +2827,7 @@
    "body": "vergeet het brood niet"
   },
   {
-   "id": 347,
+   "id": 346,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778133330000,
@@ -2843,7 +2835,7 @@
    "body": "scheids was echt blind"
   },
   {
-   "id": 348,
+   "id": 347,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778133635000,
@@ -2851,7 +2843,7 @@
    "body": "😂😂"
   },
   {
-   "id": 349,
+   "id": 348,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778152113000,
@@ -2859,7 +2851,7 @@
    "body": "pizza of chinees"
   },
   {
-   "id": 350,
+   "id": 349,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778152281000,
@@ -2867,7 +2859,7 @@
    "body": "hahaha nee"
   },
   {
-   "id": 351,
+   "id": 350,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778152342000,
@@ -2875,7 +2867,7 @@
    "body": "pizza of chinees"
   },
   {
-   "id": 352,
+   "id": 351,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778152561000,
@@ -2883,7 +2875,7 @@
    "body": "ben er over 10 min"
   },
   {
-   "id": 353,
+   "id": 352,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778178595000,
@@ -2891,7 +2883,7 @@
    "body": "no worries"
   },
   {
-   "id": 354,
+   "id": 353,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778217515000,
@@ -2899,7 +2891,7 @@
    "body": "thanks bro"
   },
   {
-   "id": 355,
+   "id": 354,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778217791000,
@@ -2907,7 +2899,7 @@
    "body": "👍"
   },
   {
-   "id": 356,
+   "id": 355,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778217889000,
@@ -2915,7 +2907,7 @@
    "body": "thanks bro"
   },
   {
-   "id": 357,
+   "id": 356,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778231312000,
@@ -2923,7 +2915,7 @@
    "body": "haha"
   },
   {
-   "id": 358,
+   "id": 357,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778231582000,
@@ -2931,7 +2923,7 @@
    "body": "<image>"
   },
   {
-   "id": 359,
+   "id": 358,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778515820000,
@@ -2939,7 +2931,7 @@
    "body": "goed weekend"
   },
   {
-   "id": 360,
+   "id": 359,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778515930000,
@@ -2947,7 +2939,7 @@
    "body": "😂😂"
   },
   {
-   "id": 361,
+   "id": 360,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778516153000,
@@ -2955,7 +2947,7 @@
    "body": "ik slaap al bijna"
   },
   {
-   "id": 362,
+   "id": 361,
    "chat_id": 103,
    "sender": "Org",
    "timestamp_ms": 1778516184000,
@@ -2963,7 +2955,7 @@
    "body": "goed weekend"
   },
   {
-   "id": 363,
+   "id": 362,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778518833000,
@@ -2971,7 +2963,7 @@
    "body": "ff bellen?"
   },
   {
-   "id": 364,
+   "id": 363,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778520052000,
@@ -2979,7 +2971,7 @@
    "body": "see you"
   },
   {
-   "id": 365,
+   "id": 364,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778523864000,
@@ -2987,7 +2979,7 @@
    "body": "ga je mee naar de kroeg voor de wedstrijd"
   },
   {
-   "id": 366,
+   "id": 365,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778523932000,
@@ -2995,7 +2987,7 @@
    "body": "omg"
   },
   {
-   "id": 367,
+   "id": 366,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1778587381000,
@@ -3003,7 +2995,7 @@
    "body": "wat eten we"
   },
   {
-   "id": 368,
+   "id": 367,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1778587559000,
@@ -3011,12 +3003,20 @@
    "body": "kom eraan"
   },
   {
-   "id": 369,
+   "id": 368,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1778587881000,
    "type": "text",
    "body": "ff bellen?"
+  },
+  {
+   "id": 369,
+   "chat_id": 103,
+   "sender": "owner",
+   "timestamp_ms": 1778604626000,
+   "type": "text",
+   "body": "eerst nog ff kantoor"
   },
   {
    "id": 370,
@@ -3149,13 +3149,21 @@
   {
    "id": 386,
    "chat_id": 103,
+   "sender": "owner",
+   "timestamp_ms": 1779209435000,
+   "type": "text",
+   "body": "ben ff naar kantoor, kom later"
+  },
+  {
+   "id": 387,
+   "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779300132000,
    "type": "text",
    "body": "ik kook wel"
   },
   {
-   "id": 387,
+   "id": 388,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779300422000,
@@ -3163,7 +3171,7 @@
    "body": "serieus?"
   },
   {
-   "id": 388,
+   "id": 389,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779300521000,
@@ -3171,7 +3179,7 @@
    "body": "ik kook wel"
   },
   {
-   "id": 389,
+   "id": 390,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779372645000,
@@ -3179,7 +3187,7 @@
    "body": "bbq zaterdag?"
   },
   {
-   "id": 390,
+   "id": 391,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779372971000,
@@ -3187,7 +3195,7 @@
    "body": "is goed"
   },
   {
-   "id": 391,
+   "id": 392,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779373140000,
@@ -3195,7 +3203,7 @@
    "body": "jij ook"
   },
   {
-   "id": 392,
+   "id": 393,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779378907000,
@@ -3203,7 +3211,7 @@
    "body": "nice"
   },
   {
-   "id": 393,
+   "id": 394,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779379190000,
@@ -3211,7 +3219,7 @@
    "body": "ben er over 10 min"
   },
   {
-   "id": 394,
+   "id": 395,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779379247000,
@@ -3219,7 +3227,7 @@
    "body": "goed weekend"
   },
   {
-   "id": 395,
+   "id": 396,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779379281000,
@@ -3227,7 +3235,7 @@
    "body": "top"
   },
   {
-   "id": 396,
+   "id": 397,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779387014000,
@@ -3235,7 +3243,7 @@
    "body": "heb je kaarten voor zondag"
   },
   {
-   "id": 397,
+   "id": 398,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779452543000,
@@ -3243,7 +3251,7 @@
    "body": "vergeet het brood niet"
   },
   {
-   "id": 398,
+   "id": 399,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779452803000,
@@ -3251,7 +3259,7 @@
    "body": "jij ook"
   },
   {
-   "id": 399,
+   "id": 400,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779453086000,
@@ -3259,7 +3267,7 @@
    "body": "bbq zaterdag?"
   },
   {
-   "id": 400,
+   "id": 401,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779480932000,
@@ -3267,7 +3275,7 @@
    "body": "ga je mee naar de kroeg voor de wedstrijd"
   },
   {
-   "id": 401,
+   "id": 402,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779514822000,
@@ -3275,7 +3283,7 @@
    "body": "nooit meer penalty laten nemen door hem"
   },
   {
-   "id": 402,
+   "id": 403,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779515170000,
@@ -3283,7 +3291,7 @@
    "body": "nooit meer penalty laten nemen door hem"
   },
   {
-   "id": 403,
+   "id": 404,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779534500000,
@@ -3291,7 +3299,7 @@
    "body": "zin in friet"
   },
   {
-   "id": 404,
+   "id": 405,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779534624000,
@@ -3299,7 +3307,7 @@
    "body": "heb jij nog melk gehaald"
   },
   {
-   "id": 405,
+   "id": 406,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779534864000,
@@ -3307,7 +3315,7 @@
    "body": "pizza of chinees"
   },
   {
-   "id": 406,
+   "id": 407,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779607487000,
@@ -3315,7 +3323,7 @@
    "body": "😂😂"
   },
   {
-   "id": 407,
+   "id": 408,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779607675000,
@@ -3323,7 +3331,7 @@
    "body": "serieus?"
   },
   {
-   "id": 408,
+   "id": 409,
    "chat_id": 103,
    "sender": "owner",
    "timestamp_ms": 1779607771000,
@@ -3331,7 +3339,7 @@
    "body": "thanks bro"
   },
   {
-   "id": 409,
+   "id": 410,
    "chat_id": 103,
    "sender": "Dennis",
    "timestamp_ms": 1779812709000,
@@ -3339,20 +3347,12 @@
    "body": "thanks bro"
   },
   {
-   "id": 410,
+   "id": 411,
    "chat_id": 103,
    "sender": "Bilal",
    "timestamp_ms": 1779812801000,
    "type": "text",
    "body": "check je mail"
-  },
-  {
-   "id": 411,
-   "chat_id": 103,
-   "sender": "owner",
-   "timestamp_ms": 1779814227000,
-   "type": "text",
-   "body": "ben ff naar kantoor, kom later"
   },
   {
    "id": 412,
@@ -3510,7 +3510,7 @@
    "id": 431,
    "chat_id": 104,
    "sender": "Rietland Verhuur",
-   "timestamp_ms": 1776243810000,
+   "timestamp_ms": 1776243812000,
    "type": "text",
    "body": "Bevestiging reservering bestelbus, ophalen 16-04 16:00, filiaal Veldhaven Centrum. Rijbewijs meenemen."
   },
@@ -3518,7 +3518,7 @@
    "id": 432,
    "chat_id": 104,
    "sender": "Rietland Verhuur",
-   "timestamp_ms": 1778058226000,
+   "timestamp_ms": 1778058229000,
    "type": "text",
    "body": "Bevestiging reservering bestelbus, ophalen 07-05 16:00, filiaal Veldhaven Centrum. Rijbewijs meenemen."
   },
@@ -3526,31 +3526,31 @@
    "id": 433,
    "chat_id": 104,
    "sender": "Rietland Verhuur",
-   "timestamp_ms": 1779872611000,
+   "timestamp_ms": 1779872638000,
    "type": "text",
    "body": "Bevestiging reservering bestelbus, ophalen 28-05 16:00, filiaal Veldhaven Centrum. Rijbewijs meenemen."
   },
   {
    "id": 434,
    "chat_id": 105,
-   "sender": "Neef",
-   "timestamp_ms": 1775075986000,
+   "sender": "owner",
+   "timestamp_ms": 1775142113000,
    "type": "text",
-   "body": "all good here"
+   "body": "how are you bro"
   },
   {
    "id": 435,
    "chat_id": 105,
-   "sender": "owner",
-   "timestamp_ms": 1775077251000,
+   "sender": "Neef",
+   "timestamp_ms": 1775143638000,
    "type": "text",
-   "body": "send pics of the baby"
+   "body": "haha true"
   },
   {
    "id": 436,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1775248059000,
+   "timestamp_ms": 1775507259000,
    "type": "text",
    "body": "when you come over?"
   },
@@ -3558,7 +3558,7 @@
    "id": 437,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1775249027000,
+   "timestamp_ms": 1775508227000,
    "type": "text",
    "body": "send pics of the baby"
   },
@@ -3566,7 +3566,7 @@
    "id": 438,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1775334076000,
+   "timestamp_ms": 1775593276000,
    "type": "text",
    "body": "when you come over?"
   },
@@ -3574,7 +3574,7 @@
    "id": 439,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1775334648000,
+   "timestamp_ms": 1775593848000,
    "type": "text",
    "body": "all good here"
   },
@@ -3582,7 +3582,7 @@
    "id": 440,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1775676048000,
+   "timestamp_ms": 1775935248000,
    "type": "text",
    "body": "how are you bro"
   },
@@ -3590,7 +3590,7 @@
    "id": 441,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1775677807000,
+   "timestamp_ms": 1775937007000,
    "type": "text",
    "body": "send pics of the baby"
   },
@@ -3598,7 +3598,7 @@
    "id": 442,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1776282910000,
+   "timestamp_ms": 1776542110000,
    "type": "text",
    "body": "miss you man"
   },
@@ -3606,7 +3606,7 @@
    "id": 443,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1776284129000,
+   "timestamp_ms": 1776543329000,
    "type": "text",
    "body": "weather is crazy"
   },
@@ -3614,7 +3614,7 @@
    "id": 444,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1777233488000,
+   "timestamp_ms": 1777492688000,
    "type": "text",
    "body": "miss you man"
   },
@@ -3622,7 +3622,7 @@
    "id": 445,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1777233861000,
+   "timestamp_ms": 1777493061000,
    "type": "text",
    "body": "how are you bro"
   },
@@ -3630,7 +3630,7 @@
    "id": 446,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1777288646000,
+   "timestamp_ms": 1777547846000,
    "type": "text",
    "body": "miss you man"
   },
@@ -3638,7 +3638,7 @@
    "id": 447,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1777290023000,
+   "timestamp_ms": 1777549223000,
    "type": "text",
    "body": "when you come over?"
   },
@@ -3646,7 +3646,7 @@
    "id": 448,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1778932264000,
+   "timestamp_ms": 1779191464000,
    "type": "text",
    "body": "weather is crazy"
   },
@@ -3654,7 +3654,7 @@
    "id": 449,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1778932989000,
+   "timestamp_ms": 1779192189000,
    "type": "text",
    "body": "miss you man"
   },
@@ -3662,7 +3662,7 @@
    "id": 450,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1779460939000,
+   "timestamp_ms": 1779720139000,
    "type": "text",
    "body": "how are you bro"
   },
@@ -3670,7 +3670,7 @@
    "id": 451,
    "chat_id": 105,
    "sender": "Neef",
-   "timestamp_ms": 1779462401000,
+   "timestamp_ms": 1779721601000,
    "type": "text",
    "body": "when you come over?"
   },
@@ -3678,7 +3678,7 @@
    "id": 452,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1779639389000,
+   "timestamp_ms": 1779898589000,
    "type": "text",
    "body": "miss you man"
   },
@@ -3686,7 +3686,7 @@
    "id": 453,
    "chat_id": 105,
    "sender": "owner",
-   "timestamp_ms": 1779640817000,
+   "timestamp_ms": 1779900017000,
    "type": "text",
    "body": "when you come over?"
   }
