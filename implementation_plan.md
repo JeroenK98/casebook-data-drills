@@ -380,4 +380,5 @@ The feedback moment after step 8 is not a hard stop: I keep building unless told
 - Site: done (tabs Today, Course, Case Files, Data Library, Reference, Progress, About; Pyodide runner in a worker; SQLite; checks, hints, solution lock, Predict and Brief types; progress in the browser with export and import; offline after the first visit).
 - Exercises: all 90 written; every reference solution passes and every known-wrong answer fails (`python3 tools/test_exercises.py`).
 - Case files A, B, C and ten reference notes: done.
-- Remaining: full browser test and publication on GitHub Pages (settings → Pages → branch `main`, folder `/docs`).
+- Browser test (local server): every Phase V and VI solution passes in Pyodide in a fresh session; Predict, Brief, Case Files, Reference and the phone-sized layout checked. Fixed along the way: exercises now download every file they need (folders and the shared loaders' files), readable worker errors, scrolling tables on phones, the offline cache named after the data.
+- Remaining: switch on GitHub Pages (Settings → Pages → Deploy from a branch → `main`, folder `/docs`), then check offline use on the live site (the service worker only registers over HTTPS).
