@@ -239,12 +239,23 @@ class Checker:
                                           f"{' (after sorting)' if sort and not order else ''}: got {_short(g[c].iloc[i])}, expected {_short(e[c].iloc[i])}.", tag)
         return self.ok(True, f"`{name}` matches the expected result ({len(got):,} rows).", "")
 
-    def collection(self, name, expected=None, tag="value"):
-        """Compare a set-like answer, order ignored."""
+    def collection(self, name, expected=None, tag="value", ordered=False):
+        """Compare a list-like answer; order ignored unless ordered=True."""
         if self.stop or not self.has(name):
             return False
         got = self.U[name]
         exp = self.S[name] if expected is None else expected
+        if ordered:
+            try:
+                gl, el = [_norm_item(x) for x in got], [_norm_item(x) for x in exp]
+            except TypeError:
+                return self.fail(f"`{name}` should be a list of simple values.", "type")
+            if gl == el:
+                return self.ok(True, f"`{name}` is correct ({len(el)} items).", "")
+            if len(gl) != len(el):
+                return self.ok(False, "", f"`{name}` has {len(gl)} items; expected {len(el)}.", tag)
+            i = next(i for i, (a, b) in enumerate(zip(gl, el)) if a != b)
+            return self.ok(False, "", f"`{name}` differs at position {i}: got {_short(gl[i])}, expected {_short(el[i])}.", tag)
         try:
             gs, es = set(_norm_item(x) for x in got), set(_norm_item(x) for x in exp)
         except TypeError:
