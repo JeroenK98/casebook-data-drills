@@ -1,5 +1,5 @@
 /* Offline support: site files are refreshed in the background; data, Python and libraries are cached once. */
-const VERSION = "casebook-v1";
+const VERSION = "casebook-8427818dd6";
 const SHELL = ["./", "index.html", "css/style.css", "js/app.js", "js/worker.js", "py/casebook.py", "course.json",
   "data/catalog.json", "reference.json", "cases.json"];
 

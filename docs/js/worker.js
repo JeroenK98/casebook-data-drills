@@ -72,6 +72,9 @@ onmessage = async (e) => {
     postMessage({ id, ok: true, data });
   } catch (err) {
     status("Ready");
-    postMessage({ id, ok: false, error: String(err && err.message || err) });
+    const msg = err && err.message ? err.message
+      : err && err.errno !== undefined ? `File system error ${err.errno} while preparing the data.`
+      : typeof err === "object" ? JSON.stringify(err) : String(err);
+    postMessage({ id, ok: false, error: msg });
   }
 };

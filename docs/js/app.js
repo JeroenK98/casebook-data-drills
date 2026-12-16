@@ -276,9 +276,11 @@ async function viewExercise(main, idStr) {
 function dataPanel(ex, catalog) {
   const setup = ex.setup ? `<h3>Prepared before your code runs</h3><pre><code>${esc(ex.setup)}</code></pre>` : "";
   if (!ex.data.length) return `<p class="muted">This exercise brings its own data.</p>` + setup;
+  const seen = new Set();
   return setup + ex.data.map((f) => {
     const c = catalog.find((d) => d.file === f || (d.file.endsWith("/") && f.startsWith(d.file)));
-    if (!c) return `<p><code>data/${esc(f)}</code></p>`;
+    if (!c || seen.has(c.slug)) return `<p><code>data/${esc(f)}</code></p>`;
+    seen.add(c.slug);
     const cols = c.columns ? `<p class="muted">${c.columns.map((x) => `<code>${esc(x)}</code>`).join(" ")}</p>` : "";
     return `<h3>${esc(c.title)}</h3><p><code>data/${esc(f)}</code> · ${c.rows ? fmtInt(c.rows) + " rows · " : ""}${fmtBytes(c.bytes)} · <a href="#/data/${c.slug}">codebook</a></p>${cols}`;
   }).join("");

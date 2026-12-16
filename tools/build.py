@@ -25,6 +25,7 @@ Exercises are Markdown files with a front-matter block and level-2 sections:
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -95,7 +96,47 @@ def parse_exercise(path):
     ex.setdefault("lang", "python")
     ex.setdefault("data", [])
     ex.setdefault("minutes", 20)
+    ex["data"] = data_files(ex)
     return ex
+
+
+HELPER_FILES = {
+    "load_calls(": ["cdr_provider_a.csv", "cdr_provider_b.csv", "cdr_provider_c.xlsx"],
+    "load_messages(": ["messages/device_01_kwik.txt", "messages/device_02_relay.json",
+                       "messages/device_03_kwik.txt", "messages/device_04_relay.json"],
+}
+
+
+def data_files(ex):
+    """Every file the browser must download before the exercise runs.
+
+    Folders in the front matter become their files; files named in the code ("data/...") and the
+    files behind the shared loaders are added, so an exercise works on its own in a fresh session.
+    """
+    root = DOCS / "data"
+    out = []
+
+    def add(name):
+        name = name.strip().strip("/")
+        if (root / name).is_dir():
+            for f in sorted((root / name).rglob("*")):
+                if f.is_file():
+                    add(f.relative_to(root).as_posix())
+        elif name and name not in out:
+            if not (root / name).is_file():
+                sys.exit(f"exercise {ex.get('id')}: data file {name} does not exist")
+            out.append(name)
+
+    for d in ex.get("data") or []:
+        add(d)
+    code = "\n".join(str(ex.get(k) or "") for k in ("setup", "solution", "starter", "code"))
+    for call, files in HELPER_FILES.items():
+        if call in code:
+            for f in files:
+                add(f)
+    for m in re.finditer(r"""data/([\w./-]+\.(?:csv|xlsx|json|txt))""", code):
+        add(m.group(1))
+    return out
 
 
 def build_exercises():
@@ -180,6 +221,20 @@ def build_cases():
     return out
 
 
+def stamp_service_worker():
+    """Name the offline cache after the data, so a regenerated dataset replaces the cached copy."""
+    h = hashlib.sha256()
+    for f in sorted((DOCS / "data").rglob("*")):
+        if f.is_file():
+            h.update(f.relative_to(DOCS).as_posix().encode())
+            h.update(f.read_bytes())
+    for f in ("py/casebook.py", "js/worker.js"):
+        h.update((DOCS / f).read_bytes())
+    sw = DOCS / "sw.js"
+    text = sw.read_text(encoding="utf-8")
+    sw.write_text(re.sub(r'const VERSION = "[^"]*";', f'const VERSION = "casebook-{h.hexdigest()[:10]}";', text), encoding="utf-8")
+
+
 def main():
     idx = build_exercises()
     cat = build_catalog()
@@ -187,6 +242,7 @@ def main():
     cases = build_cases()
     course = {"exercises": idx}
     (DOCS / "course.json").write_text(json.dumps(course, ensure_ascii=False))
+    stamp_service_worker()
     print(f"{len(idx)} exercises, {len(cat)} datasets, {len(ref)} reference notes, {len(cases)} case files")
 
 
