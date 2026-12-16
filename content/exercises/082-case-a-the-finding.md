@@ -30,7 +30,7 @@ On 26–27 March, a night on which another container of the same importer stood 
 
 *Inference.* The pattern is consistent with the container being moved to the fence to be opened from outside, and moved back. The two prepaid numbers are very likely used by one person (successive numbers, identical contacts).
 
-*Limits.* The data do not show that the container was opened. The driver's presence is partly explained by his shift. The cell dump shows phones near the fence, not inside the terminal. ANPR covers only the roads, not who drove. The prepaid's user is not identified by these sources.
+*Limits.* The data do not show that the container was opened. The driver's presence is partly explained by the night shift. The cell dump shows phones near the fence, not inside the terminal. ANPR covers only the roads, not who drove. The prepaid's user is not identified by these sources.
 
 ## Checklist
 
