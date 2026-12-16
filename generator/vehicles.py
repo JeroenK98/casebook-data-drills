@@ -103,7 +103,7 @@ def build_vehicles(w: World, s: Story, actual_roster: pd.DataFrame):
 
     tracked = {s.lead_car: (date(2026, 4, 8), TRACK_END), s.trk_car: (date(2026, 4, 1), TRACK_END)}
     rh_car = w.vehicles.loc[w.vehicles.keeper_id == s.cast["RH_NIGHT"], "plate"].iloc[0]
-    tracked[rh_car] = (date(2026, 4, 1), date(2026, 4, 22))
+    tracked[rh_car] = (date(2026, 4, 1), datetime(2026, 4, 22, 3, 45))
     cast_ids = set(s.cast.values())
     special_plates = {s.lead_car, s.trk_car} | set(s.rental_vans.values())
 
@@ -238,7 +238,7 @@ def build_vehicles(w: World, s: Story, actual_roster: pd.DataFrame):
                                 branch=str(rng.choice(["Veldhaven Centrum", "Veldhaven Centrum", "Oostmeer"]))))
 
     anpr = _anpr(rng, trips)
-    gps = _gps(rng, trips, w, s, tracked, rh_car)
+    gps = _gps(rng, trips, w, s, tracked, rh_car, rentals)
     rent = pd.DataFrame(rentals).sort_values("out").reset_index(drop=True)
     s.truth["tracker_rh_car"] = rh_car
     return dict(anpr=anpr, gps=gps, rentals=rent, trips=trips)
@@ -281,14 +281,16 @@ def _anpr(rng, trips):
     return df.sort_values(["timestamp", "camera_id"]).reset_index(drop=True)
 
 
-def _gps(rng, trips, w, s, tracked, rh_car):
+def _gps(rng, trips, w, s, tracked, rh_car, rentals):
     """Tracker pings: every ~30 s while driving, every ~15 min while parked, with jitter, gaps and battery."""
     devices = {s.lead_car: "GT-4471", s.trk_car: "GT-4472", rh_car: "GT-3305"}
     windows = dict(tracked)
     # tracker GT-3305 is moved from the night-shift worker's car to the van rented for the 7 May shipment
     van5 = s.rental_vans[SHIPMENT_DATES[4]]
     devices[van5] = "GT-3305"
-    windows[van5] = (date(2026, 5, 6), date(2026, 5, 9))
+    # placed on the van shortly after it was rented, taken off just before it went back
+    r5 = next(r for r in rentals if r["plate"] == van5 and r["out"].date() <= SHIPMENT_DATES[4] <= r["returned"].date())
+    windows[van5] = (r5["out"] + timedelta(minutes=25), r5["returned"] - timedelta(minutes=20))
     rows = []
     by_plate = {}
     for tr in trips:
@@ -296,7 +298,8 @@ def _gps(rng, trips, w, s, tracked, rh_car):
             by_plate.setdefault(tr["plate"], []).append(tr)
     for plate, trs in by_plate.items():
         a, b = windows[plate]
-        a_utc, b_utc = local_to_utc(datetime.combine(a, time(10))), local_to_utc(datetime.combine(b, time(10)))
+        a_utc = local_to_utc(a if isinstance(a, datetime) else datetime.combine(a, time(10)))
+        b_utc = local_to_utc(b if isinstance(b, datetime) else datetime.combine(b, time(10)))
         trs = sorted(trs, key=lambda t: t["start"])
         dev = devices[plate]
         battery = 100.0
@@ -341,6 +344,9 @@ def _gps(rng, trips, w, s, tracked, rh_car):
                 spd = km / (seg / 3600) if seg else 0
                 tt = t0
                 while tt < t1:
+                    if tt > b_utc or tt < a_utc:
+                        tt += timedelta(seconds=30)
+                        continue
                     f = (tt - t0).total_seconds() / seg
                     ping(tt, la0 + f * (la1 - la0), lo0 + f * (lo1 - lo0), spd)
                     battery -= 0.012
@@ -349,7 +355,7 @@ def _gps(rng, trips, w, s, tracked, rh_car):
                         rows.append(dict(rows[-1])) if rows else None  # duplicate message
             t = tr["end"]
             pos = tr["end_pt"]
-        while t < b_utc:
+        while t + timedelta(minutes=15) < b_utc:
             t += timedelta(minutes=15)
             battery -= 0.07
             ping(t, pos[0], pos[1], 0.0)

@@ -167,8 +167,8 @@ def main():
     write_csv(veh["anpr"], "anpr_reads.csv")
     write_csv(veh["gps"], "gps_tracker.csv")
     inst = pd.DataFrame([
-        dict(device_id="GT-4471", plate=s.lead_car, installed="2026-04-08 02:40", removed="2026-06-01 09:00", note="placed under rear bumper"),
-        dict(device_id="GT-4472", plate=s.trk_car, installed="2026-04-01 03:15", removed="2026-06-01 09:30", note=""),
+        dict(device_id="GT-4471", plate=s.lead_car, installed="2026-04-08 02:40", removed="2026-06-01 10:10", note="placed under rear bumper"),
+        dict(device_id="GT-4472", plate=s.trk_car, installed="2026-04-01 03:15", removed="2026-06-01 10:25", note=""),
         dict(device_id="GT-3305", plate=s.truth["tracker_rh_car"], installed="2026-04-01 04:05", removed="2026-04-22 03:50",
              note="removed: subject no longer of interest"),
     ])
