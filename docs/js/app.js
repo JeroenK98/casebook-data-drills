@@ -274,8 +274,9 @@ async function viewExercise(main, idStr) {
 }
 
 function dataPanel(ex, catalog) {
-  if (!ex.data.length) return `<p class="muted">This exercise brings its own data.</p>`;
-  return ex.data.map((f) => {
+  const setup = ex.setup ? `<h3>Prepared before your code runs</h3><pre><code>${esc(ex.setup)}</code></pre>` : "";
+  if (!ex.data.length) return `<p class="muted">This exercise brings its own data.</p>` + setup;
+  return setup + ex.data.map((f) => {
     const c = catalog.find((d) => d.file === f || (d.file.endsWith("/") && f.startsWith(d.file)));
     if (!c) return `<p><code>data/${esc(f)}</code></p>`;
     const cols = c.columns ? `<p class="muted">${c.columns.map((x) => `<code>${esc(x)}</code>`).join(" ")}</p>` : "";

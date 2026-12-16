@@ -47,6 +47,8 @@ def front_matter(text):
         v = v.strip()
         if v.startswith("[") and v.endswith("]"):
             v = [x.strip() for x in v[1:-1].split(",") if x.strip()]
+        elif len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+            v = v[1:-1]
         elif re.fullmatch(r"-?\d+", v):
             v = int(v)
         meta[k.strip()] = v

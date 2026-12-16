@@ -235,8 +235,8 @@ class Checker:
             bad = _column_diff(g[c], e[c], tol)
             if bad is not None:
                 i = bad
-                return self.ok(False, "", f"Column `{c}` differs from the expected result, for example in row {i} "
-                                          f"(after sorting): got {_short(g[c].iloc[i])}, expected {_short(e[c].iloc[i])}.", tag)
+                return self.ok(False, "", f"Column `{c}` differs from the expected result, for example in row {i}"
+                                          f"{' (after sorting)' if sort and not order else ''}: got {_short(g[c].iloc[i])}, expected {_short(e[c].iloc[i])}.", tag)
         return self.ok(True, f"`{name}` matches the expected result ({len(got):,} rows).", "")
 
     def collection(self, name, expected=None, tag="value"):
@@ -339,6 +339,14 @@ def _fmt(x):
 
 
 def _short(x):
+    if _is_np_number(x):
+        x = x.item()
+    try:
+        import pandas as pd
+        if isinstance(x, pd.Timestamp):
+            x = str(x)
+    except Exception:
+        pass
     s = repr(x)
     return s if len(s) < 80 else s[:77] + "..."
 
