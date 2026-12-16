@@ -315,6 +315,9 @@ def _gps(rng, trips, w, s, tracked, rh_car):
                 dead_until = ts + timedelta(hours=float(rng.uniform(20, 40)))  # until someone swaps the battery
                 return
             la, lo = jitter(rng, la, lo, 7 if spd > 2 else 12)
+            if rng.random() < 0.004:   # a bad fix: reflections give a position kilometres away
+                la += float(rng.choice([-1, 1]) * rng.uniform(0.015, 0.04))
+                lo += float(rng.choice([-1, 1]) * rng.uniform(0.02, 0.06))
             rows.append(dict(device_id=dev, timestamp_utc=ts.replace(microsecond=0), lat=round(la, 6), lon=round(lo, 6),
                              speed_kmh=round(max(0.0, spd + rng.normal(0, 1.5)), 1), battery_pct=int(battery)))
 
