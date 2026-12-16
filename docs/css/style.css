@@ -222,4 +222,6 @@ footer.site { border-top: 1px solid var(--rule); color: var(--muted); font-size:
   nav.main { gap: 0.1rem 1rem; }
   .weekrow { grid-template-columns: 1fr; }
   dl.facts { grid-template-columns: 1fr; }
+  .prose table { display: block; overflow-x: auto; width: auto; max-width: 100%; }
+  .prose table code { white-space: nowrap; }
 }

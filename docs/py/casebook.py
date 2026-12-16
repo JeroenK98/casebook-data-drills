@@ -107,6 +107,8 @@ def _html(obj):
     except Exception:
         pass
     import html
+    if _is_np_number(obj):
+        obj = obj.item()
     text = repr(obj)
     if len(text) > 3000:
         text = text[:3000] + " ..."
